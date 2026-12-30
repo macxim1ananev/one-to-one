@@ -134,8 +134,8 @@
       "description_hash": "sha256:4e4c1e2c8f316adb10d7b1324e9005cf74350db10e8dcce93b75e35d932338db"
     },
     "java:com.example.onetoone.core.user.interactors.CreateUserInteractor": {
-      "code_hash": "sha256:ba20ccf933d68ea96dde5c9f2e9aca82b318ca1baa6e0919b72c522b1f2acc17",
-      "description_hash": "sha256:6a7f78cfdab104b5df42282510a6d3e35cd1cbff574fee189a4bcf02fc644121"
+      "code_hash": "sha256:04ac79a23a4f551f93e1dbf61b5732979c29778f643079ee4faaf6587032edf2",
+      "description_hash": "sha256:ca1ae578f59839fccb73a0495bc82fd1116975ccf4dc39669d69792270aef89a"
     },
     "java:com.example.onetoone.core.user.interactors.GetUserInteractor": {
       "code_hash": "sha256:d4c1cdca72562c2a13adddca03877a7f75912ef6aa72d2820c73c4070801b94e",
