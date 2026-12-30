@@ -1,0 +1,14 @@
+{
+  "agent": {
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "base_url": "https://api.deepseek.com",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "api_key_file": ".codemap/secrets/deepseek.key",
+    "thinking": "disabled",
+    "max_steps": 24,
+    "max_tokens": 8192,
+    "timeout_seconds": 900
+  },
+  "checks": []
+}
