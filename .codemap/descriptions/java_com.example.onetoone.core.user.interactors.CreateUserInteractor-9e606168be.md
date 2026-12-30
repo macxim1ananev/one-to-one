@@ -9,7 +9,6 @@
   - `password`: `String`
   - `name`: `String`
   - `surName`: `String`
-  - `age`: `int`
 
 ## Выходы
 - `UserResult` — результат создания пользователя, содержит:
