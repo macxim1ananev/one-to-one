@@ -1,0 +1,2389 @@
+{
+  "version": 1,
+  "blocks": {
+    "project": {
+      "code_hash": null,
+      "description_hash": "sha256:9955b24cf52f96546d4005cdd0dac9295a845e06148d0467b07513a8fa37352e"
+    },
+    "service:config": {
+      "code_hash": null,
+      "description_hash": "sha256:2afac186591f9aabaf42d9638c608c639dd2ca9c46d01da819015376b9f7b03c"
+    },
+    "service:feedback": {
+      "code_hash": null,
+      "description_hash": "sha256:7b62de38b9d06c314b167ca8044b4a10bef8b9ab242f6c571d039d4ae698e65b"
+    },
+    "service:inrastructure": {
+      "code_hash": null,
+      "description_hash": "sha256:a85fbbd042b75561eb005ac5115d0cee9890df06a5d4c8516aebf8cc2b65e394"
+    },
+    "service:one_to_one": {
+      "code_hash": null,
+      "description_hash": "sha256:8b6630d7bf657f7e7d32d9c09608dd234f0a52b83900905cb1b7206b66d1fb33"
+    },
+    "service:onetoone": {
+      "code_hash": null,
+      "description_hash": "sha256:01944d97534a610bb618953956d096c15149bcd00a0da5174bd40540a010de05"
+    },
+    "service:presentation": {
+      "code_hash": null,
+      "description_hash": "sha256:76090327b11c720aaa73d542dc9ede3f104b880fc3b6f3d4d8007429b849c3dd"
+    },
+    "service:question": {
+      "code_hash": null,
+      "description_hash": "sha256:24471768d136f2abceb3dbf3045bf903072eec3f11a8928b33ab958c70615e56"
+    },
+    "service:shared": {
+      "code_hash": null,
+      "description_hash": "sha256:168600ff2ec5ebdb9d73876fcc9ab787646b13c428a5e3e104af529a1eff853f"
+    },
+    "service:statistics": {
+      "code_hash": null,
+      "description_hash": "sha256:e5ebdae22e469619523f9dc0d8028122c366ecf6338c92fd443e791b7d54e5b8"
+    },
+    "service:technology": {
+      "code_hash": null,
+      "description_hash": "sha256:8072c5122e9f49c397228de27d9c86922e5a3591e4aeb22478743987ad05170e"
+    },
+    "service:user": {
+      "code_hash": null,
+      "description_hash": "sha256:992aacf784021c52ed21c74168f3802815e13b9f7751984023ed4ea4a2925063"
+    },
+    "java:com.example.onetoone.core.feedback.interactors.CreateFeedbackInteractor": {
+      "code_hash": "sha256:1ccf7e89c0fc9eafd004b897dfcaf3d44d83b5dae50853072f5d3da2664a3b86",
+      "description_hash": "sha256:e2aab22764a57e20c56bf4c74a6a18c2157bf677f97d2664ef23c25ed3b12fdc"
+    },
+    "java:com.example.onetoone.core.feedback.interactors.GetByOneToOneAndRecipientIdInteractor": {
+      "code_hash": "sha256:3a5320557e571726a88b781314bd8960c1efd8d4ffc7d3a768030044deec4e1b",
+      "description_hash": "sha256:f35eb57aa555fc295d3cf1f2afe48ee39245db9bf2cd4f0ff1917e468347b5bd"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.AcceptOneToOneInteractor": {
+      "code_hash": "sha256:a00a52a1cd2d75501c4cf4449189e93ebd29395af90ee7992490bd232f2eb8c3",
+      "description_hash": "sha256:2be10c656a28eeb760ac727eb9d83e55a24c436419c4c5a3c6cefe45c865688e"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.CloseOneToOneInteractor": {
+      "code_hash": "sha256:183fe005cfce30cbf54afb9b924b5f3e3483e19562fde2c142a887a802b9d969",
+      "description_hash": "sha256:3b5ace1bf242ac20ba2f3ea6dac4c4b67a331c3a15bfd7f1f708e5d52d4976c5"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.CreateOneToOneInteractor": {
+      "code_hash": "sha256:3cf5284e02b20cb42750a6d156060f78f85dc505f7466ec0b9a8564438cc1e60",
+      "description_hash": "sha256:e4484a0d411e2813d3dfd41474375138c30824158b4de16767cac48899fb7bc7"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.DeleteOneToOneInteractor": {
+      "code_hash": "sha256:02ae3c4465f62c75fa68c28a44ac3f2fa8d4e0898879f9c2645d4a81e9384e56",
+      "description_hash": "sha256:686a2d69f699d403da4cc486897b8d322d2071481602f0ab81509338afc7b492"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.GetAllUserOneToOneInteractor": {
+      "code_hash": "sha256:88e35d02d58232044ff2e1b8e64643ba00981b61ee085704b8c806b486b7ee81",
+      "description_hash": "sha256:262401996283660dd3110e1505d5fa6e3fc729bdcf2e3ceae360b61cdac874a1"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.GetOneToOneInteractor": {
+      "code_hash": "sha256:bc84ddc5f12dd437297c638413318536d94603b0435aa8485be225c5324d25f0",
+      "description_hash": "sha256:0b963cb8422b800f77e6cec36f7cb4d9dd959d6d16a00fd191e07f8e9e26c2d5"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.GetOneToOneListInteractor": {
+      "code_hash": "sha256:9df0c1f94fc6dac4305161306bb39a19e2e1b42231d83a80d5eb5daedf88bf2c",
+      "description_hash": "sha256:9bbd7a079e9844247673ab822d6e11fa6046abc8a302990a9527caf056480896"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.UpdateOneToOneInteractor": {
+      "code_hash": "sha256:9f1e3d800ab33ac134fe97a6d3c80f547de5dbbf558dbf9255b1b2738385c41e",
+      "description_hash": "sha256:b611ebe4fdb19b51701dacd2531848f22cc055730f8b54be4f98d13c4a7937ec"
+    },
+    "java:com.example.onetoone.core.question.interactors.CreateQuestionInteractor": {
+      "code_hash": "sha256:a0ff5f89e6e94713b2c4f1d7f8d4da9130573bfb1869c923215b30ca620325eb",
+      "description_hash": "sha256:a241915d0ba11928124269cc975fbeabc047516eab9974eefafe16d639143ceb"
+    },
+    "java:com.example.onetoone.core.question.interactors.GetQuestionInteractor": {
+      "code_hash": "sha256:dd22c35cba608171d24d192a024a37af55f0a8eef3a00cd87181e759a99fc350",
+      "description_hash": "sha256:aca538e93b24792ce7008dc0d8f679cc0b06fc03c94a403f349e73f67e823f6a"
+    },
+    "java:com.example.onetoone.core.question.interactors.GetQuestionListInteractor": {
+      "code_hash": "sha256:70c29e3fde15b1de7a496f8ab19e81914e43cfcd38026d7a4c6586e0dfebc562",
+      "description_hash": "sha256:f22e84a66bfde0627f83431068e501c00dcc6c897191cda3f79556035da42c1b"
+    },
+    "java:com.example.onetoone.core.question.interactors.UpdateQuestionInteractor": {
+      "code_hash": "sha256:67a648a46ee78229163405fe60df402079f0e7a9dd56e3d5e0f1cd91bd81b447",
+      "description_hash": "sha256:847b24210b4923ac8a69b512856f029cf39d9b62cd136b55edd220798f2332a5"
+    },
+    "java:com.example.onetoone.core.statistics.interactor.GetAllFilteredAndSortedUserStatisticsInteractor": {
+      "code_hash": "sha256:5dc14425b846962625213e3b0a68a3d7e60263d88b93b07c657c219532c5c6a6",
+      "description_hash": "sha256:9e7d2487809b233f2ceed5dcd922393671cd6ae0c7afbdc84464792692995eeb"
+    },
+    "java:com.example.onetoone.core.statistics.interactor.GetFilteredAndSortedUserTechnologyStatisticsInteractor": {
+      "code_hash": "sha256:368546a971188d84699101d9eeab417fc84cda751ce231fa59a5f0bb9b00a45a",
+      "description_hash": "sha256:2e42a507cf097b897fc3ad0190e5c68886dcc99a16a9f2b06621ad42e9eb239a"
+    },
+    "java:com.example.onetoone.core.statistics.interactor.GetUserTechnologyStatisticsInteractor": {
+      "code_hash": "sha256:1116140670dbd9ced624759f62a4436c613e8c274bbc0c1b6b353d874f705232",
+      "description_hash": "sha256:eedbbe39289d32e9b35226dd9797da3264c20100ab1ee760dfc453825488fae6"
+    },
+    "java:com.example.onetoone.core.statistics.interactor.GetUsersStatisticsInterator": {
+      "code_hash": "sha256:6053a6e83f18e6868173a781df0a79f834dee93fce2eec5ea9f15488a665a93f",
+      "description_hash": "sha256:2cd423c9ab810a8d18b17705c3f36651745f4982aee52a4ab634caf89ec5359e"
+    },
+    "java:com.example.onetoone.core.technology.interactors.AddTechnologyInteractor": {
+      "code_hash": "sha256:4afaf914ccf12a8eb28306103c95e4facffa07cde0cbbb66fcc6f41ed501ac72",
+      "description_hash": "sha256:e14fe636f43cd41547d23208daa2e5098f8f4f741f9dc26e97d38568f033a364"
+    },
+    "java:com.example.onetoone.core.technology.interactors.GetTechnologyInteractor": {
+      "code_hash": "sha256:c59e63c569e8216e35731b6882cdfbe31a6a7807bdf80202057c8fb07a8f5bac",
+      "description_hash": "sha256:b6d5244c9f628eab83c71604c773301c6777c6d27f4bb2f4623dd9a1b73fe1aa"
+    },
+    "java:com.example.onetoone.core.technology.interactors.GetTechnologyListInteractor": {
+      "code_hash": "sha256:54b76b742e56548028537a89eb1e7be9a8fce01a55aaa220bedd9a092b2c4912",
+      "description_hash": "sha256:4e4c1e2c8f316adb10d7b1324e9005cf74350db10e8dcce93b75e35d932338db"
+    },
+    "java:com.example.onetoone.core.user.interactors.CreateUserInteractor": {
+      "code_hash": "sha256:04ac79a23a4f551f93e1dbf61b5732979c29778f643079ee4faaf6587032edf2",
+      "description_hash": "sha256:ca1ae578f59839fccb73a0495bc82fd1116975ccf4dc39669d69792270aef89a"
+    },
+    "java:com.example.onetoone.core.user.interactors.GetUserInteractor": {
+      "code_hash": "sha256:d4c1cdca72562c2a13adddca03877a7f75912ef6aa72d2820c73c4070801b94e",
+      "description_hash": "sha256:1364658ae77df422e98f5f910306868b58b4fd1e199c4da9ccb2ee66ae3ebe13"
+    },
+    "java:com.example.onetoone.core.user.interactors.GetUserPermissionsByCodeInteractor": {
+      "code_hash": "sha256:bbe70fdf258948b90c607886071f9fe8dbdd2376035ea3cb607227f6f3638da4",
+      "description_hash": "sha256:c9250591ac1935aa7976d05437f101c686351b4cee5aab160097a23cf29f40ef"
+    },
+    "java:com.example.onetoone.core.user.interactors.GetUserRoleByCodeInteractor": {
+      "code_hash": "sha256:364572493d383ea19429d1e3ce867955fae13fc28bfdf19bad320d0ad36abc47",
+      "description_hash": "sha256:2cc42db39902e84c5b190dba9a37e72e50e6204e918ec17dc1049ee7e46766b2"
+    },
+    "java:com.example.onetoone.core.user.interactors.GetUserRoleListInteractor": {
+      "code_hash": "sha256:68e219cb46b090131df569eb654dd0f895d240228a9d48a63c459b2e44dc4dce",
+      "description_hash": "sha256:d1904286d17734f1dd271561ba9fba62d014998f528b3abfd2e4305a28a973ad"
+    },
+    "java:com.example.onetoone.core.user.interactors.PreRegistrationUserInteractor": {
+      "code_hash": "sha256:e4db8ede3221fc693157587428ad8b35b4c5768fc5a4336b30e447c77e3de276",
+      "description_hash": "sha256:29eec764e10ba38eac6e902053aefa1dc0af9cee91e91ffbd271882c8f2dcef7"
+    },
+    "java:com.example.onetoone.core.user.interactors.UserRegistrationInteractor": {
+      "code_hash": "sha256:ed2ba8e10c0d28e7b8485b85d41b67737f9891e61b3947ae07b94aa63180035e",
+      "description_hash": "sha256:d493f9d60f80dda01e4ebf9d01fa42a78a5f54e6a2f5c0692176422d7c6299e6"
+    },
+    "java:com.example.onetoone.presentation.AuthorizationController": {
+      "code_hash": "sha256:769b5579f75e2fd2fca2ab331f2297bd71bd34cd296731610877feb779b4e2e9",
+      "description_hash": "sha256:80e20d01bfc3e56b83d0e1823d330dbf7694c79f5203d15a06f6667e4d5f4c2e"
+    },
+    "java:com.example.onetoone.presentation.ExceptionController": {
+      "code_hash": "sha256:50d9b6ebd3bdbfd3945ca6c2f7561fb241072aa1a314a8679317651b23e784d8",
+      "description_hash": "sha256:b1de9c0ecdb888ac92689797420661654452029410f13f1669d7536bc2efb02e"
+    },
+    "java:com.example.onetoone.presentation.FeedbackController": {
+      "code_hash": "sha256:3fbac9f06851b2a8b500808fe8eb681c77f28a6f65b9081e2a1447e2ec047479",
+      "description_hash": "sha256:1c0ecca1d2ada005be60fcd442f2d4c4481f92272375c0ebf868c8da5c876999"
+    },
+    "java:com.example.onetoone.presentation.OneToOneController": {
+      "code_hash": "sha256:a8b05c8fdc43b8209ff0c33a05bb9ed37d3361250191c9e295264bb8ae4123fd",
+      "description_hash": "sha256:e6899d1255070cd05b8846d9f46d8eba8d43d14649ee346abe1ce7d9e0b7e217"
+    },
+    "java:com.example.onetoone.presentation.QuestionController": {
+      "code_hash": "sha256:39624fb925e9f402746198d8cd670c1f7221e8a948d0e118861a0dbb77bf089e",
+      "description_hash": "sha256:2fcbb76fd55157897eaeeb8569ab6f38f7fe1168ae72f98c63c3e9bc7df5cd3a"
+    },
+    "java:com.example.onetoone.presentation.StatisticController": {
+      "code_hash": "sha256:fee2aa894ece7cfdf88857275d730d569d94cb936753046c2ef726442b68f92b",
+      "description_hash": "sha256:a1ca0bce3598d0d76e700669df052eda4197e55d913c4d142d3dfba9175c7152"
+    },
+    "java:com.example.onetoone.presentation.TechnologyController": {
+      "code_hash": "sha256:447bdc513c110cdf2a89662f1950f248e7083175b0ee7fc68c4a6c5868f5a6e5",
+      "description_hash": "sha256:f0f83dd9274c6be9c5a68c6df852f0be767331a62210d2e0a74e788c21dc1f09"
+    },
+    "java:com.example.onetoone.presentation.UserController": {
+      "code_hash": "sha256:e120d09eaa4e907c7051fba7f8811e424a9a541c8135849d8bf059a856c66b68",
+      "description_hash": "sha256:aa9b6dd6260583d256bcce729816d198ccd7744357d0ba1fdce5a987e2cc28e7"
+    },
+    "java:com.example.onetoone.presentation.UserPermissionController": {
+      "code_hash": "sha256:2ca56f9d793f6633a577972b1ca79f1f7a9270ed1ea9fdb87f9af61c856cf2e4",
+      "description_hash": "sha256:7c0ed8018553bbb1c370c96d0b71877896e7cc9ab2ff9e2e72b6c045701fe349"
+    },
+    "java:com.example.onetoone.presentation.UserRoleController": {
+      "code_hash": "sha256:e4e2e0c44015dd6deebbee47033c12a5adafa9bbe70b78449dd0da0d37f8517b",
+      "description_hash": "sha256:3402cb031825dd08cba3bb01509fa84ea1405258281765c8c273898302babc0a"
+    },
+    "java:com.example.onetoone.config.JwtAuthenticationEntryPointConfiguration": {
+      "code_hash": "sha256:c16c76ee2c83db31dcc4038dc3e53702bbc7c9276f2feeb6e25883715481ab37",
+      "description_hash": "sha256:912cc13fe078c87ee9f466b9fda29572f25ffd4d1b212bed019654ca2ce59f58"
+    },
+    "java:com.example.onetoone.config.KafkaProducerConfig": {
+      "code_hash": "sha256:dd9f90c4f760faeed611161b270f06400b9f4758528f168a9e2c49167d0f3f82",
+      "description_hash": "sha256:11e7cb7ef25c423d9d7e6cfb2f4c4bf62fa34786fb0bc5bfebb79b8716207ebc"
+    },
+    "java:com.example.onetoone.config.ServiceConfig": {
+      "code_hash": "sha256:8bec8438618e15d60a01a2c9840e1072504339db204f312d3cde2e096cd7372a",
+      "description_hash": "sha256:be2c9b8d5fca395407bb872a5ad9d3b4000f295fbc950313e32226b44409fad3"
+    },
+    "java:com.example.onetoone.config.WebSecurityConfig": {
+      "code_hash": "sha256:8d410ac5d9d9e69eca208b278756ae414def585d5c91812411019f3a292d95b6",
+      "description_hash": "sha256:13d48fa757a0c46dba3d377191b1e45847ab91ee0e41beaa870a8ab638905b84"
+    },
+    "java:com.example.onetoone.config.security.JwtRequestFilter": {
+      "code_hash": "sha256:92763546bccf66170af8f6713fd0295f86a95292320e956e75c50e5109220739",
+      "description_hash": "sha256:635c3be171bd1f8e1a15e7aa352d8ad8eff67f3638a36820bf59423cff4e4c74"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenResult": {
+      "code_hash": "sha256:655b429f8904bab95bde21e3823da367afebaa5d8fd412cbb8888c93f6af83ef",
+      "description_hash": "sha256:a880534810059387b917c757e960df4c7aa6b0f8078c9ef6142fcadc0e6371c7"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenServiceImpl": {
+      "code_hash": "sha256:5a8920f83b1ef05df2516bb8e32b9c45fc77d5edd5e7bb19e7c3502ff4710075",
+      "description_hash": "sha256:37413577565e4294e6c298aa8ba62f1d7f7b0508d0fc623cbde5a89d9b706045"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenUtil": {
+      "code_hash": "sha256:ca7df9054c88245f6aa3fa3d4d6e08884f9d7438fd3f19a5ba20e458f8cf7eea",
+      "description_hash": "sha256:7862a4e6a80d15c9b3f186a06fd13e68a5ef9e0c03b587719ff37262eca43a4f"
+    },
+    "java:com.example.onetoone.config.security.SecurityManagerAdapter": {
+      "code_hash": "sha256:7b634ed9d23fe48e402e5f0b4167e50366a4309fad3aa86734ce34a3113d96e0",
+      "description_hash": "sha256:6b9d79eb6c0c91fead10098ebf84cb17d09a2481cfd5547f5a5a88ea76c8aae5"
+    },
+    "java:com.example.onetoone.config.security.UserDetailServiceImpl": {
+      "code_hash": "sha256:1aacd6cc33fdcb97027a321d2de05332076a666ef658568f1550acf8f9ddb502",
+      "description_hash": "sha256:50fa9daf81dc42ab528e12eb34023f49a15b8bedcc832a3a09c105c72275a1c1"
+    },
+    "java:com.example.onetoone.core.feedback.commands.CreateFeedbackCommand": {
+      "code_hash": "sha256:c77ccbcd930463c8f8b898d5fd54b8df40be820c21bbbe7814310ea0ba858b2a",
+      "description_hash": "sha256:981d424795c1143b670ad9328a5a08758326214bd540a25528d48e80a9c00ea9"
+    },
+    "java:com.example.onetoone.core.feedback.commands.GetByOneToOneAndRecipientIdCommand": {
+      "code_hash": "sha256:23e0093b8ac3a907f88117a711331cd69676b951faf7aec3257477f95176993b",
+      "description_hash": "sha256:e6a332c2d43502f4373a335b721ecb8a49c7fb60bcf07097cd5147eb2931163d"
+    },
+    "java:com.example.onetoone.core.feedback.commands.UserAnswerRequestModel": {
+      "code_hash": "sha256:3072d8782770a79f3815bf5082b70298db962338491cf3e883e058877d51d9b1",
+      "description_hash": "sha256:123fd362e71a55274300e2c6e85e25faadc3a129b13d8503dde8aea21c8d3ee2"
+    },
+    "java:com.example.onetoone.core.feedback.results.FeedbackResult": {
+      "code_hash": "sha256:12b4b85bb82858757cbf722ca51eacc465910a379ecd8311b709adc3b99153a4",
+      "description_hash": "sha256:41d145953a6e1723986322d83c65b9c1ac8dee7b8308dd66faa43e1d93f6354f"
+    },
+    "java:com.example.onetoone.core.feedback.results.UserAnswerResult": {
+      "code_hash": "sha256:6d5666a871fd574987e286193748841d558be8d4cbc9c6f647db95d3e16efbed",
+      "description_hash": "sha256:2390b2120c1f08dca9fb0f295c9db9333632bc5b423a69e6bbe0f09c4154cb0d"
+    },
+    "java:com.example.onetoone.inrastructure.events.registration.OnRegistrationCompleteEvent": {
+      "code_hash": "sha256:17b1110dded051d376d045507c28467f36b3b18fbd740c11d540d2933b85e506",
+      "description_hash": "sha256:adb281b5cfa61aec4fcb5a0b769f78df4ebe7101c477c937859432e3c092a9fa"
+    },
+    "java:com.example.onetoone.inrastructure.events.registration.UserRegistrationListener": {
+      "code_hash": "sha256:a7634340bc03b72a6334b4409afb24581a67e1cf88feb19e3355281b98a093c8",
+      "description_hash": "sha256:486cee19a55f268cde7e04e77b45d4465ae66e914b6a7e60281219cb37a39484"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.FilteringAndSortingAdapter": {
+      "code_hash": "sha256:207a5a40ea8c61b970cf3529d112a63f16214c06321d3e18a8d9d4cfdf19bf6a",
+      "description_hash": "sha256:63f3d6e04218e6e96b0d411123e2a2c0e862303b50eba1f4ebff062a49ebceae"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.FeedbacksAdapter": {
+      "code_hash": "sha256:f19524580a5d62bf2a4b555c994065df74f7d3d69f1738bf3ad282cf595e0d30",
+      "description_hash": "sha256:89463c6842ca47f7b181028b2fb7ded45529e0631f6bae039a05d06e675b8129"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.OneToOneAdapter": {
+      "code_hash": "sha256:9c15b4d9cd1195ba28d6a1d8266e5fda4f421ec5f48fd253e092f50dcd934e8f",
+      "description_hash": "sha256:89fc5a1201e95ce50b299a3f399369f7db31bf3a79fc35026e130f17d8c030b6"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.QuestionsAdapter": {
+      "code_hash": "sha256:6eed56f4892f0028138a003df96fd100af414e15b9541683111c561126fba4ac",
+      "description_hash": "sha256:c6f8f93de29db824d6f954d47643611d0ba5d10588a58c2d84a99207c9563d8f"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.TechnologyAdapter": {
+      "code_hash": "sha256:9c1676cfd41c54f793e8d9a0985f610d7d11725296059af0424eedce92582362",
+      "description_hash": "sha256:3fd848ead898871446b207862f0ba78b7f1b36c82e1ed22b5b0f030bcdcf9ae8"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserAdapter": {
+      "code_hash": "sha256:6052f93c0ec1bfcf5d2a16560bc530ba026b9c5164ad47217c084a0e7a364b6b",
+      "description_hash": "sha256:974758f13eb56e158507ccc70cacea1954a97625e2d3a5db520c06978293cb45"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserAnswerAdapter": {
+      "code_hash": "sha256:5ad513b2f4a5eb7b81255240216c6562f5774ecaf6787c305938f88250f87710",
+      "description_hash": "sha256:a75d5b6605d74bbd3b15a9a7113fb93c0841e259e31d1068cbd8c18e5efd3c37"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserPermissionsAdapter": {
+      "code_hash": "sha256:962fa0273c535c34527025fbad486c686efd4db4bb912671eaae7c0e73b46581",
+      "description_hash": "sha256:ed4afbfbd44b7ef9193cd28ab7dbcd53da0b81d3c639a177f40e29ee8f4e8c21"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserRolesAdapter": {
+      "code_hash": "sha256:4e45ff0843de5deec943f5f42e96f23e9a8dd49197d3d5d4a24269d71252ba1b",
+      "description_hash": "sha256:6e1bc3fbf5b16f4fc49131167437b721192b1c3f22439a667b0357e0c56ecefe"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UsersStatisticsAdapter": {
+      "code_hash": "sha256:ef1a71afebf8ba82f151aa0ac91bf611d1e0b07eac508dbd68d718182891e50e",
+      "description_hash": "sha256:a0d0195cc75393fb150af85924648036dd48dd1c52e7772bc1d6507076543da7"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UsersTechnologyStatisticsAdapter": {
+      "code_hash": "sha256:620d68aef4c71aa85dea24767d67815e04c3e35ca4f3daffbb98bc894ba54de4",
+      "description_hash": "sha256:b895004615abede6a13fad5afb0600925b70d1067b05c9553ce8a569d2b2b7b4"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.VerificationTokensAdapter": {
+      "code_hash": "sha256:40c2d54b7b3c2e16300f79f72caaea0d99a5f4a9c19b6b2376d7bf9ba7b7ce2c",
+      "description_hash": "sha256:588a20a19ed9bd589e34b08330719a2cfea46dd8a18bf68f8e7dc5811935a73c"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.criteria.GenericSpecification": {
+      "code_hash": "sha256:99e56c8d9ef7edd8fec75e8b31b9db07b14ec3cd97bedf72acace5d1d8ebcd19",
+      "description_hash": "sha256:0627d19e63f148b610739ba80bcf75e85f8e487dc6cd687aac6a2ec8fbc2f9c9"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.criteria.GenericSpecificationsBuilder": {
+      "code_hash": "sha256:4124a358526daafc43be9107a590e5d0b6e43619d588522c1f663ab79c9932e0",
+      "description_hash": "sha256:3477f9ea348baf96031a9e9a48284eb31c09f7dc9918478d262514db7c7f2549"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.models.FeedbackModel": {
+      "code_hash": "sha256:efc704f17dec2ea6f628e588283b694ac5d6d4a83bb1449a267fda54bcf16253",
+      "description_hash": "sha256:e65a2afbc60d57976a5a22bcc08c2a69bb17346801cb9cb6ec427dbd8eb7e0c6"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.models.OneToOneModel": {
+      "code_hash": "sha256:e5cb2baeb7d12f1cab6500290412282361c173403c20cdf15c1ba51ba5f98268",
+      "description_hash": "sha256:394d2e87b2b070522b69fca4493b18fcdfae31e36401ced1249b3357ce0b1038"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.models.QuestionModel": {
+      "code_hash": "sha256:d4c667c6deae6257aaa76f40eb2272770cb4bddc21fb0fbe3532f216dd9aa7aa",
+      "description_hash": "sha256:baa55caef6c3d63b110fc63b9661b51ba51abc25ebd8e3d4e6759d07054badae"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.models.TechnologyModel": {
+      "code_hash": "sha256:49ae4ce495c2b8f2099f6abc40825587a76aecf5779d37fcc547f1903e313bc5",
+      "description_hash": "sha256:f277b91685adbfdfa5ecac1e46129faf6e9ffe71213cdeec41caddf977ad4fc8"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.models.UserAnswerModel": {
+      "code_hash": "sha256:37fba03f1e9d8b8744cb665b6425aa2e39cd90bb420e397955d574adff0d2384",
+      "description_hash": "sha256:2bbeb28ec100d366ce2eef641952d9d2d13007944af9b4424a6a1b91d5adab2b"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.models.UserModel": {
+      "code_hash": "sha256:74752ff756718737cdbbb3a5311926b3327dfdbdd0f88b9fdf15b22579e97979",
+      "description_hash": "sha256:b194ec1281011f76abe3f60d3633f6448dbd09539ec87b4ee31dbc08ccb67c31"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.models.UserPermissionModel": {
+      "code_hash": "sha256:ac4a3720697ba9aaf66d8d416899ee05f379ea2539d2f83f8c496301e2d0d597",
+      "description_hash": "sha256:f86877cd7a0c7ba7889fb71cfc426b3396c873418464e449d81830fec3340de2"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.models.UserRoleModel": {
+      "code_hash": "sha256:49fa9a918d8f285a656122508a7484593c714c61b675ea5d337649897ee0c8d2",
+      "description_hash": "sha256:7c52e6c7cdd4abc3b2143a7d826509df10358e028edbee1f3d1864bd877d4072"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.models.UserRolePermissionModel": {
+      "code_hash": "sha256:e3bf0881d376a13fa9f53cb4ef84a6219a2548dfc7df550201a2264ea41851d4",
+      "description_hash": "sha256:c5de73066cfae056f4fc86b20297cc6de5a58ba79176ada333369789d0462a06"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.models.UserRolePermissionPK": {
+      "code_hash": "sha256:5e636d7a58a9b3211c052e6e5b1c239972e6fb947e48d6fbc706577276f5ddf8",
+      "description_hash": "sha256:11e63a437aa724367936026fda27c9518b4955d277589c484e6e0f10b4184f9a"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.models.UserTechnologyStatisticsModel": {
+      "code_hash": "sha256:ef8fde2ea3edb3d657841f6082613e01b18249274d2b28bd88b60dfd5d278f90",
+      "description_hash": "sha256:a47c211d9b8473b5605b3fdf84dcfc1bbbc259c580db9328feb14f09d8d3661f"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.models.UsersStatisticsModel": {
+      "code_hash": "sha256:8128ccb2a2a88f24a936dcf8239285782e398a6be12cc8f53d9af848305d967a",
+      "description_hash": "sha256:89fbe535c1962cf1e48ac6b9e9141767739c9e0eccc0dae6108bb041f95c9748"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.models.VerificationTokenModel": {
+      "code_hash": "sha256:c52f32cbd3a23b046f984ab1b963073aee16e621cf0d98e3134e1071867a9ff9",
+      "description_hash": "sha256:81b902e46cae598b1e8365153b1734e3f3f35ae7d0864a76281a70d20d9b0d5e"
+    },
+    "java:com.example.onetoone.inrastructure.output.email.MailSenderServiceImpl": {
+      "code_hash": "sha256:4c3cb0316a318cdd66af33a0ae8146fce43104a40f1f75e37e0d3aae57f3f136",
+      "description_hash": "sha256:26ffe835f01957aebedfd9e888b975242978ae97e1228d1ee81121c168fe7db3"
+    },
+    "java:com.example.onetoone.inrastructure.output.email.Message": {
+      "code_hash": "sha256:88f1e6c379f0e1af7d0cbc27329d6ea38217649760a267082ef141d3bde5dc4f",
+      "description_hash": "sha256:690022fc998d6af5c48538d93cb2a2a4977e795552d188dc346c2f88386fb542"
+    },
+    "java:com.example.onetoone.inrastructure.output.producers.kafka.KafkaGatewayImpl": {
+      "code_hash": "sha256:94c66b07fcbffb7a2922decd0536855d73a23e4e676cc3b66586222beb18fe94",
+      "description_hash": "sha256:728d36736a5e79a704cb7bb4e7378bb6aadac2aa47e601c7141a6dca26d44f16"
+    },
+    "java:com.example.onetoone.inrastructure.service.verification.VerificationServiceImpl": {
+      "code_hash": "sha256:2c57f8002a456e883675d36935f380f6f2a457ecdf050d56e326aaea4d799b0b",
+      "description_hash": "sha256:c31163ff3bb1212b135d5ee6f898b038a2ef254b6fe378ce80b125e935848787"
+    },
+    "java:com.example.onetoone.core.one_to_one.commands.AcceptOneToOneCommand": {
+      "code_hash": "sha256:4d391b0570ba50ebaa8e4ad21486b01682ebdac4616dd4a237b38ae4f7b51744",
+      "description_hash": "sha256:68a8c6480ce01e91fb029eacc5a96f57002db8d50623b0c915414a89b051e694"
+    },
+    "java:com.example.onetoone.core.one_to_one.commands.CloseOneToOneCommand": {
+      "code_hash": "sha256:ba292d95495bd407561355ca6dd68fca16428e1dac1e4e62d79709ca4626c32e",
+      "description_hash": "sha256:759728ec17934f0e16cf30ebfd3dc71ff5347fe7370aa68ad27aa36c8ccf35a5"
+    },
+    "java:com.example.onetoone.core.one_to_one.commands.CreateOneToOneCommand": {
+      "code_hash": "sha256:68db95b594fcb2a58edbec8ae4382e01d2aca09fbfb8ce42b7221aaaf9408a77",
+      "description_hash": "sha256:c5684927a1e27c98856f42528396a9f3199f78a00f55b4f552667293c1dc91d0"
+    },
+    "java:com.example.onetoone.core.one_to_one.commands.DeleteOneToOneCommand": {
+      "code_hash": "sha256:5b9b70be41a8be240400c10283f569839d2ac5b8a750d02be8f6b761b8172410",
+      "description_hash": "sha256:7ed6835d4f61e591abf98b55d059bd8463026d471d5010cc0bb4361b938f66a1"
+    },
+    "java:com.example.onetoone.core.one_to_one.commands.GetAllUserOneToOneCommand": {
+      "code_hash": "sha256:a877bac21c5d1af972518501e66b2d33c60b138e8f8c5f7a5badaa16bd0291a1",
+      "description_hash": "sha256:0f86bf3a1267fbb529c809a68ea39645ccb3dab892a504022a6eea5b5cf452d4"
+    },
+    "java:com.example.onetoone.core.one_to_one.commands.GetFilteredAndSortedOneToOneListCommand": {
+      "code_hash": "sha256:05678f21f0e175eae7ada01886dbdf7d352c969658f1ef2269d3f1481ec07ca0",
+      "description_hash": "sha256:794d8b2de1613ee25bc51e5213bb9902df19c5060a9b85a646a6fa5c2580617f"
+    },
+    "java:com.example.onetoone.core.one_to_one.commands.GetOneToOneCommand": {
+      "code_hash": "sha256:e6b4cae665ed521f8af5df7d9069df5cf0438d9581ead0cd7b685e09c92c8af1",
+      "description_hash": "sha256:4591e4aa13d8897eb4e0d259f67cb20887909efc072420dd6cae9177de279844"
+    },
+    "java:com.example.onetoone.core.one_to_one.commands.UpdateOneToOneCommand": {
+      "code_hash": "sha256:781141a60be3b761e7d366bd76c738d0e582992ed95811ff8572e3192d591cf0",
+      "description_hash": "sha256:75eab44cd09a6711bbde03ff8e2c1f8bf7e62f6e9afa10ee7deeede48c2c505e"
+    },
+    "java:com.example.onetoone.core.one_to_one.results.OneToOneResult": {
+      "code_hash": "sha256:f104316c5df3abf0c00345fda3b1e6c74968496a4a8e191846ab95737e811935",
+      "description_hash": "sha256:46f7f007ace44e5d2524a28cbc13861fcab7981ca0b17d3a116917b7eec5ef6c"
+    },
+    "java:com.example.onetoone.OneToOneApplication": {
+      "code_hash": "sha256:6276036bb4e68f34e1988742a07a69cd1db938e8db397608a7a1a525f5ac0a2c",
+      "description_hash": "sha256:0e20dec829ee274736dadfce14dbd7c8ea60a596264bdf5402527b67406f1ee8"
+    },
+    "java:com.example.onetoone.presentation.WebUtils": {
+      "code_hash": "sha256:438058c44525d57094a80762c4e46547eddf7e7be10f9a34559df191e69eb9a4",
+      "description_hash": "sha256:4afc940026d308baab96c26a1f3dcb10e2cb22e2a14990f6053391cab047b0bb"
+    },
+    "java:com.example.onetoone.presentation.request.AcceptOneToOneRequest": {
+      "code_hash": "sha256:09df99c776327a40e0c5077442fbd53fc7e4a3d4d2a9c4581e644628fc04645a",
+      "description_hash": "sha256:3961ea2aa9093d14ef24cd50633e100fc3e694e602e09263f72bd9a98c1d8c26"
+    },
+    "java:com.example.onetoone.presentation.request.AddTechnologyRequest": {
+      "code_hash": "sha256:d584139f3a6f0e1cc2713412136335f6488ea97eb7178be78aba128b5b7bb159",
+      "description_hash": "sha256:b8bbb343c6ffee0e5635f0dcc2b405cd7ee3ddddf5fd6d55ba5357f588ee452a"
+    },
+    "java:com.example.onetoone.presentation.request.CloseOneToOneRequest": {
+      "code_hash": "sha256:d2f8da95bbd06318a3f8a6dddd3ac5229be6eb2f6ff1c06cf4096aa168793c7a",
+      "description_hash": "sha256:5edba4426f408e0cbad418769489588ed48ef89453c2ada1951fde5aa521af58"
+    },
+    "java:com.example.onetoone.presentation.request.CreateFeedbackRequest": {
+      "code_hash": "sha256:6775218bb81fbea251d6c345ee5822bbfe37f86a244986c5d3d55b90d92fd458",
+      "description_hash": "sha256:118effd10b4f7b3b804e3c17d489d85eef86a50b6fb83b00ed9e6cb1759aa73c"
+    },
+    "java:com.example.onetoone.presentation.request.CreateOneToOneRequest": {
+      "code_hash": "sha256:058a01632e86ac7d0ddc845fefd9af32b14a20a180c8d46a88e014f98a90df00",
+      "description_hash": "sha256:bcbfbb30d71412f2660a12cb9acde42913daf1fa6baa03a54a701177549bb96c"
+    },
+    "java:com.example.onetoone.presentation.request.CreateQuestionRequest": {
+      "code_hash": "sha256:4a4cfafbc0813cbc0615f993f5e861a187f7eb742ceea7a51b029bb69b8f3978",
+      "description_hash": "sha256:c2b335797bd15865c41b746af110c3932c02480389c4033b0e591c1d93ceccbd"
+    },
+    "java:com.example.onetoone.presentation.request.CreateUserRequest": {
+      "code_hash": "sha256:31e9984003d30d31014b2f79eec02718d29f3ca11d29225d4be8510f0a0bca93",
+      "description_hash": "sha256:52e6dab9abe0beb033ea7d251e5036e068dcb2e0af3f6c479297d8672c1d83ca"
+    },
+    "java:com.example.onetoone.presentation.request.PreRegistrationUserRequest": {
+      "code_hash": "sha256:06579b6642f8d51db33a961136fd1eca041cf81fc05cb1d7cf7d997d2d567d4f",
+      "description_hash": "sha256:2b0b34a1c1b16cf55160634426569d29cddacc7e0e2b4d922b9a98b873083683"
+    },
+    "java:com.example.onetoone.presentation.request.RefreshJwtTokenRequest": {
+      "code_hash": "sha256:efbbdf405826f604d8c85d1911bba7fff8a61c502cbc5c2da9f3655eaa488584",
+      "description_hash": "sha256:3ffed66f0b2bc6f28fa7486dbfc86b8db87badbb483db287d752b5b017c4909c"
+    },
+    "java:com.example.onetoone.presentation.request.UpdateOneToOneRequest": {
+      "code_hash": "sha256:ad5425934d0f57c32fbf8db2e521753bc8c27da010b37fe5f82c48dbbbff3b35",
+      "description_hash": "sha256:6db1f73ecba1ac969e21bdebeee6628c0ad21b6ffed52c3c3fc0c1d51ef45bb7"
+    },
+    "java:com.example.onetoone.presentation.request.UpdateQuestionRequest": {
+      "code_hash": "sha256:8c224012fe7920223e756dd4049168da81472980e99508b6c64d51b8f696fb8a",
+      "description_hash": "sha256:eaa5eabf3799175e6034decb5dd24b8db888d68a919f06eece6037eaeadf4799"
+    },
+    "java:com.example.onetoone.presentation.request.UserAnswerRequest": {
+      "code_hash": "sha256:5780642b4a25c41f09a4bda3f0d213ee319b5253628409c2f9e1f5f0717fc6e5",
+      "description_hash": "sha256:e3faaf86b236e6a94315e047f93ffa4dc2019b81f08bf1fb77d1979954ae61ba"
+    },
+    "java:com.example.onetoone.presentation.request.UserAuthorizationRequest": {
+      "code_hash": "sha256:c00dc8565bdb8e40c0cb7b0c69b60459212715244d9924c73c342e0aa1d89a66",
+      "description_hash": "sha256:c8dcc1597de177a7cb07562ddf512dc8dfc92ad95ef49ed6ea9a998a1ced8320"
+    },
+    "java:com.example.onetoone.presentation.view.FeedbackView": {
+      "code_hash": "sha256:f527ad9657fe9e077b4a48af33c149673fadf3de4670c318dd45b4a0e8e9cb84",
+      "description_hash": "sha256:702528959997734b5b382868a284a6a1a024fc3149acddb6c7bcbc471fa8276e"
+    },
+    "java:com.example.onetoone.presentation.view.FullUserStatisticsView": {
+      "code_hash": "sha256:c8dff261bc9ca608ff36b8bfbcbb2f85cc678b973dc3fcc5e2c4c49c427e7f2b",
+      "description_hash": "sha256:f003cb2b3b6ee7b90ae592081f481d574e9f6aff564b7b23d04c02ea1c5d11cd"
+    },
+    "java:com.example.onetoone.presentation.view.JwtTokenView": {
+      "code_hash": "sha256:2f7579b32e2d39a6f71481140acddc7ae628daebc374ff9943f20ba27413867e",
+      "description_hash": "sha256:42774a313dd9d6e2caec97e3811d625acf52c49b416d5e410de27c4d021cdfd7"
+    },
+    "java:com.example.onetoone.presentation.view.OneToOneView": {
+      "code_hash": "sha256:d5536723b4df692544f93ac8df5a7c7283aefae1875b445e101b4edb5c14e51c",
+      "description_hash": "sha256:d4565825842e35e03b10979266864047bff29d8d6ccd888b2a1ba3f9c822792e"
+    },
+    "java:com.example.onetoone.presentation.view.QuestionListView": {
+      "code_hash": "sha256:ae06a6ffc456e12c556da35a23dcdf18259bf8810d75d8d5a0bf5ed1d1490730",
+      "description_hash": "sha256:c1f5ce938ddac57f51dacbcabd3b5d50e1282f00b89037790dbd3e35141fb213"
+    },
+    "java:com.example.onetoone.presentation.view.QuestionView": {
+      "code_hash": "sha256:cd84f68de2b6c4508d5adf5e7002f4cd05edd66ca391c9802488886c5167dd40",
+      "description_hash": "sha256:810811d42aa872b1dfae55ec7442af5cd62022604c79a26c142f62d208b5dc48"
+    },
+    "java:com.example.onetoone.presentation.view.TechnologyView": {
+      "code_hash": "sha256:ef654d424cfd809e2d11b61b5576855f0a28baad47b19a46a5848e192a6ad547",
+      "description_hash": "sha256:6d779820ae37a0c9cd798c8f19c17ba5b7e6100423d819184eb9a9d416688d03"
+    },
+    "java:com.example.onetoone.presentation.view.UserAnswerView": {
+      "code_hash": "sha256:c9a9b608ba1ae6ef888d48642b85fb6a56bdfc27fc7c75a88546aa870f82a94d",
+      "description_hash": "sha256:21137dff1e3755ecd6f55ce9c7e5fb43a09d260a677475760c3425ed1b208f8c"
+    },
+    "java:com.example.onetoone.presentation.view.UserPermissionView": {
+      "code_hash": "sha256:656e128e1fb92a5d0b2d1fbe5faec8cfa253d29b9d363a8473975ff22e696962",
+      "description_hash": "sha256:ba51d752941d2c57834e537e3802a2a5eb162876bc19398a59f2e8aba55308f8"
+    },
+    "java:com.example.onetoone.presentation.view.UserRoleView": {
+      "code_hash": "sha256:35a89a8cbd78c4a6a5480f2b8f08508c61ecf8e789cc998b517c9bcb1a262b97",
+      "description_hash": "sha256:7e381f4f26db834c43bf0c6c0ff23d78e89032492ab1583d62611079d0a1ed35"
+    },
+    "java:com.example.onetoone.presentation.view.UserStatisticsView": {
+      "code_hash": "sha256:eac2f734bbbf272e3f5160151b6a07f66de673704b6652740f2067d9daf5bf0a",
+      "description_hash": "sha256:ee5c53875bda55b5930e15358be241b7b6bdc1d882ba002ec02254104c05eebb"
+    },
+    "java:com.example.onetoone.presentation.view.UserTechnologyStatisticsView": {
+      "code_hash": "sha256:beeb165049a4bb05f21b3eaacd04bd5330d588f3abf2cd01d311946833d6e1a2",
+      "description_hash": "sha256:f019cb9dfb980ce21bb2b37fa1513f02e278a70cf98638ef9fcfb7643f169a1a"
+    },
+    "java:com.example.onetoone.presentation.view.UserView": {
+      "code_hash": "sha256:ddb63116d1700c8000f1a998f091d383b6311fee75a2e5220bfeb2e645ce5451",
+      "description_hash": "sha256:7654a6874e0975282caa7e035239173f89a6b39ba5ecdbcaedc4fa766adc7587"
+    },
+    "java:com.example.onetoone.presentation.view.common.ErrorModel": {
+      "code_hash": "sha256:e44564e6d7cb25869188674f30c69925a8441bc6603be4ed1aea2d8c88ac06f9",
+      "description_hash": "sha256:edc5549e1be1e28bfa37e55e93d51c705723b11aa5504facb74406bec756c6f2"
+    },
+    "java:com.example.onetoone.presentation.view.common.ListView": {
+      "code_hash": "sha256:fec2260f0a9d965224a364af47a91090011ad046766ae170c05806a7707c3c5e",
+      "description_hash": "sha256:573d635a822e2c8c5f269f9118c67f19059acb6cf42a1d324b055d61871c2d55"
+    },
+    "java:com.example.onetoone.core.question.commands.CreateQuestionCommand": {
+      "code_hash": "sha256:d37277726900a256873a37a06a204e4e6758fd035918b8b84f15cbbf590e22e0",
+      "description_hash": "sha256:6608701572041b1285cdcca8ebf55d255433fac822fcf803958d9651297079a3"
+    },
+    "java:com.example.onetoone.core.question.commands.GetFilteredAndSortedQuestionListCommand": {
+      "code_hash": "sha256:bf9bf5ddf1932fe75cdfdb7cb0955c68c861ca456a088bab4c5ee1df330bb026",
+      "description_hash": "sha256:1b17be8b36b66bb85acef4f231838b158587b665f4c311595bef9237a8f6eba1"
+    },
+    "java:com.example.onetoone.core.question.commands.GetQuestionCommand": {
+      "code_hash": "sha256:d419a0cdc3c6ee1425ac6baa60f032775e45ab0a92a66f09dd1b3b2605a72b60",
+      "description_hash": "sha256:24d38d57af85a5f7a2f98487526fd7ac8450d6bd73e2be34f73b6ca66c2582fd"
+    },
+    "java:com.example.onetoone.core.question.commands.QuestionRequest": {
+      "code_hash": "sha256:b91af50f8702d53b7a7bf396f1eb545ed57b7da84b8901e9aea9f105753e8b0f",
+      "description_hash": "sha256:5ee8b6ba2198cf36913a771b231f56e7b3084eacd5235d73ddb3962e787a140e"
+    },
+    "java:com.example.onetoone.core.question.commands.UpdateQuestionCommand": {
+      "code_hash": "sha256:a752bafc1c7cfe144bce970bf955a232fa9fd5c3fe802eb5753df31c567ece92",
+      "description_hash": "sha256:25cf7d0150258d0d1c14d867ce01a60c093018b57d40199a4f1ef3b54a3eaeed"
+    },
+    "java:com.example.onetoone.core.question.results.QuestionListResult": {
+      "code_hash": "sha256:a124d0a6bb21c3a56a7256c59f77af001178cadc266d665a96ce7cb9b315dca0",
+      "description_hash": "sha256:58b2222eb235d5fd1e5a2a6c9e94032c95d7b3bae3652bdc75043117db0307f6"
+    },
+    "java:com.example.onetoone.core.question.results.QuestionResult": {
+      "code_hash": "sha256:943c25bce46b44b09ca0b89821881b23e91bd384a56f319129cab190a70888d3",
+      "description_hash": "sha256:7e1a388222a1fa77b2b27ddaeec4af6282f97ae892de7071b7458c638c6f693b"
+    },
+    "java:com.example.onetoone.core.service.command_bus.CommandBusImpl": {
+      "code_hash": "sha256:582f28f958da698fd3fefbe2864f1a677b2b363021391f746832906bd12ddd5e",
+      "description_hash": "sha256:f8508a68f9034c0020292a2214294d3d5cc951a0e208a912f4cd507ab4ba0f93"
+    },
+    "java:com.example.onetoone.core.service.common.EntityList": {
+      "code_hash": "sha256:7d0b7ef993395d38fca1ed194b3f5859a32194b70ec36c81fc8df9334717d0d1",
+      "description_hash": "sha256:ab998d98ce0f0d2a523b75826b722c89bcbed16c7110fef7cec2dc1975ba48d5"
+    },
+    "java:com.example.onetoone.core.service.common.GetFilteredAndSortedListCommand": {
+      "code_hash": "sha256:ea40ce9318df457eac3d2446e4230857a63fc012d9f5ddc1e7d0a7a2827d605e",
+      "description_hash": "sha256:358e06cbf906a3708ed9fa37813ee9c48bb1021c75bd0e8606f7713fba38a169"
+    },
+    "java:com.example.onetoone.core.service.common.GetListInteractor": {
+      "code_hash": "sha256:2aa812f19708f760f0df5c86179d32173a84669970d63784e41913add05d52f6",
+      "description_hash": "sha256:4fbb89ef14b192e15c3f459240e09f322d88b449ad1fcec3bb1e4cf30f8695f9"
+    },
+    "java:com.example.onetoone.core.service.common.ListFilter": {
+      "code_hash": "sha256:65fe08a6b14b5c85e6b8e2a24a7b2d2ca6dadf49a7ff6ce8e879a26d07be46ce",
+      "description_hash": "sha256:279a6dd774e3b9a33826b7d3f32725714b7cbf73f3fa487944706c4ea628c908"
+    },
+    "java:com.example.onetoone.core.service.common.ResultModelList": {
+      "code_hash": "sha256:fc2c13e2ed1aff1b13adb04c98ef419988e69f37b86e9127abe42713c7c6c5c9",
+      "description_hash": "sha256:de06f3c39b4cc7f9122b48853312fd874660a7fd3091b4af401c97d331a6830d"
+    },
+    "java:com.example.onetoone.core.service.common.SearchCriteria": {
+      "code_hash": "sha256:fe73fc8ed95a82ad199f9d0452fc5ce0993a631968b892f517db50c4e85ab315",
+      "description_hash": "sha256:4e4c72cfa5b8513ca31dedcd43accba6f867cbd3238ef45000456769c19fc358"
+    },
+    "java:com.example.onetoone.core.service.common.StaticMessageSource": {
+      "code_hash": "sha256:4360463cd2bba40155a3d0a5d55a4b735d3ca17a7079633612a7fc1ba2b1737e",
+      "description_hash": "sha256:16d7aa339120562a1dfcd79a6358825f5d87c2610c4b9c8fa7c7d7d85811732b"
+    },
+    "java:com.example.onetoone.core.service.error.ServiceException": {
+      "code_hash": "sha256:dbcec892ceebf877e7c3adb57597ccf718dee9c734277bbd67d0d0a42faa4ac7",
+      "description_hash": "sha256:4b8aaab1e1f07cb0056e3fe18ee70f43dd94564596aa53addd7e641755b0d8b2"
+    },
+    "java:com.example.onetoone.core.service.events.BaseEvent": {
+      "code_hash": "sha256:5a3d02219b2691694b339636b2d5e304b79ef05c30c5563a98ea4d8307a0c6e4",
+      "description_hash": "sha256:c8c1b23d3eaf6dddc12182a5ddf874ed537ca650b427e2d97489020ce53831fe"
+    },
+    "java:com.example.onetoone.core.service.events.UserAnswerEvent": {
+      "code_hash": "sha256:654b415c18f82f0487b6e1df2db617fbfa22ff84c6a92cbbefbe0def5733b290",
+      "description_hash": "sha256:1fbedf44f1a8bf756a9c9496976c509400f61e771350a4e22b8faccec47eda63"
+    },
+    "java:com.example.onetoone.core.statistics.command.GetFilteredAndSortedUserStatisticsListCommand": {
+      "code_hash": "sha256:696b6f1f34c893141dd8895a575b8b197bdbff5d1d07e1e715c173a7952dd9ce",
+      "description_hash": "sha256:c5c0e4bd2bb2e19d9a729c22266763161572cb641a24d9d0060c9dc57988d267"
+    },
+    "java:com.example.onetoone.core.statistics.command.GetFilteredAndSortedUserTechnologyStatisticsListCommand": {
+      "code_hash": "sha256:1fbf62788d2ac738ba73aa62a6947999fc5b679ae904aba59ad58d563bdb7728",
+      "description_hash": "sha256:38fed492acc565bf5e031b04b702019503c5aadeae0c270f51e16953cd4ff099"
+    },
+    "java:com.example.onetoone.core.statistics.command.GetFullUserStatisticsCommand": {
+      "code_hash": "sha256:90d6ec51ea1760c2ed50d755bf57018724cab791bc8e8def3047c3d8e9d3b68e",
+      "description_hash": "sha256:49d79010c99eb7adcf4004c73107b2a62e2704a9181d4c572549e0b4df9df5e1"
+    },
+    "java:com.example.onetoone.core.statistics.command.GetUserStatisticsCommand": {
+      "code_hash": "sha256:c4bc6944e9d16dd39fdf2179341589b49564c0b28d6aa29f6f0f619da319480c",
+      "description_hash": "sha256:0cd2c03663e599dbe956686137d022d903fcb26d0523875e92f1762220738e8a"
+    },
+    "java:com.example.onetoone.core.statistics.command.GetUserTechnologyStatisticsCommand": {
+      "code_hash": "sha256:3c4f4a7b07ff470502a5c4c1584b423efff38cf75fe53060c8508f18ac4dedb9",
+      "description_hash": "sha256:6f4f28084f9f8576c72321a84762cac54b99451e381719652a1ca0dbc89846f9"
+    },
+    "java:com.example.onetoone.core.statistics.entity.UserStatistics": {
+      "code_hash": "sha256:c93f6a679835b552cdd144d620a8801c0102d59a43fd92d179d2eccd33f3a55d",
+      "description_hash": "sha256:ee5ff397924fc56b0526b09d72f326aa30a55866aeba40e8c505b6760c30376c"
+    },
+    "java:com.example.onetoone.core.statistics.entity.UserTechnologyStatistics": {
+      "code_hash": "sha256:c36a095c612a9a7b6af23a9fa13be9e7f4d64ff714eaecd36972ddf31468eadd",
+      "description_hash": "sha256:22157b1685e030711991830f041310e3d8f711511292d3d99201ca98bc730c3e"
+    },
+    "java:com.example.onetoone.core.statistics.interactor.GetFullUsersStatisticsInteractor": {
+      "code_hash": "sha256:1d707edc9eb62a3e8d6a5093e63e79e5b2f8be2791bbc5220ee802d40b2dfbdd",
+      "description_hash": "sha256:5212b85f85f80c322887144dfc83b54292a12f0b5d9908c7bf6df7b2a17b6f7e"
+    },
+    "java:com.example.onetoone.core.statistics.result.FullUserStatisticsResult": {
+      "code_hash": "sha256:e9c66286e5b2b5b6b6ddab552ccccd863080ccf985d1a8cb501200fa6621e497",
+      "description_hash": "sha256:f5eaa1977d2c4d15ce1ed69b8c65cd45594750adade805a56e65ecd47c7568b2"
+    },
+    "java:com.example.onetoone.core.statistics.result.UserStatisticsResult": {
+      "code_hash": "sha256:a3d1adfca9bc08f7f0332a430422ec77b3374ef37eade69985572ee54c060339",
+      "description_hash": "sha256:14ef3fa4af4f0b2b66063ae0905e5aba74badb8026f82ca1aea86ce86da652a2"
+    },
+    "java:com.example.onetoone.core.statistics.result.UserTechnologyStatisticsResult": {
+      "code_hash": "sha256:d69587ee46b32dd53e863f9c7828ccd617a61891a762869005252b6fb313d5ee",
+      "description_hash": "sha256:3aa6c9a63ded4712ad3015d97b98075ee5ea5587e66f7ffe767d41d4114a1d6c"
+    },
+    "java:com.example.onetoone.core.technology.commands.AddTechnologyCommand": {
+      "code_hash": "sha256:3d5c408b29bbfb28239d2f79f377d7447c318f5637d2c8ef7b1f17752770ece5",
+      "description_hash": "sha256:64171374a1ed9ab84e1ef83c8e4bdbaa0ba933c40284ccb260c9d19838ab3b09"
+    },
+    "java:com.example.onetoone.core.technology.commands.GetFilteredAndSortedTechnologyListCommand": {
+      "code_hash": "sha256:d145d145dbe5d756985a8a19bd89d9a6f4cf359970404a37ce26b6c7287d7466",
+      "description_hash": "sha256:068ac795fa49c8120d2afc4733e18b190031f44d59dac9dab618eda26057679b"
+    },
+    "java:com.example.onetoone.core.technology.commands.GetTechnologyCommand": {
+      "code_hash": "sha256:c16a7fbd8a54bb1b77de8a1fa2ef2dd55e1858a4d4795d81865273592e3a36b5",
+      "description_hash": "sha256:4f7949348769121c210c3abf33836a4bda83a6768c060e39d76da81bdc385df5"
+    },
+    "java:com.example.onetoone.core.technology.results.TechnologyResult": {
+      "code_hash": "sha256:533cd9879b5fb6837583456e76be469c28aab6557f9c0b150788e7ba9b1e3294",
+      "description_hash": "sha256:67683efe4f793af12247139826b4e4efe47be945545a24652834c2d018265207"
+    },
+    "java:com.example.onetoone.core.user.commands.CreateUserCommand": {
+      "code_hash": "sha256:dba31213d758b22ab664904f9cbc15d7f4654eec1b55e2b8d77015eb8cacff38",
+      "description_hash": "sha256:1ffbe0b47bd28ab52fd81e5ead98abf007bf0e55948eb826a2555c7ec37456bd"
+    },
+    "java:com.example.onetoone.core.user.commands.GetFilteredAndSortedUserPermissionsListCommand": {
+      "code_hash": "sha256:3dd4d45a588d8b22639c98ea0cf0256eb07b4e54d11e5ea82d954510382cf60c",
+      "description_hash": "sha256:cc2c6972165fe32f686d6081d0874dd5c2929b731e43d6a1811ae4a927a6ad01"
+    },
+    "java:com.example.onetoone.core.user.commands.GetFilteredAndSortedUserRolesListCommand": {
+      "code_hash": "sha256:77ea98d465e43ef0447d28e6997be8fe716b460bbc6d57997eaf68a134a524c1",
+      "description_hash": "sha256:77d1e0153f1f8cea6d8fa6c3aedc24a2e02bb602b4697989e2c746171ac64e0d"
+    },
+    "java:com.example.onetoone.core.user.commands.GetUserCommand": {
+      "code_hash": "sha256:d4b9dd574fc8e2fa7e7ad92af42e21b0bd90e00730357fe545706d0c3328ccf9",
+      "description_hash": "sha256:1060abe20cc2b064bb036a7539a77d953a0e356a439f78849bfd1de7cf0a5ace"
+    },
+    "java:com.example.onetoone.core.user.commands.GetUserPermissionByCodeCommand": {
+      "code_hash": "sha256:246d87cbc27f78afbd9cfa8fe5d6aba5bb021f076023fcba4d6e71c4ca86c86f",
+      "description_hash": "sha256:039aab41aae9e36247dce68fc60b5ef5b41fe7410fc8d7215e2590b2399337e8"
+    },
+    "java:com.example.onetoone.core.user.commands.GetUserRoleByCodeCommand": {
+      "code_hash": "sha256:d6baf77771b7ce9c64971ec3f9e768f53c826385317992ab10440cfb4dddb8c3",
+      "description_hash": "sha256:1f3112143b503856353d60b151c5ef8793924df3b0a1db84bc0d7a5d68298760"
+    },
+    "java:com.example.onetoone.core.user.commands.PreRegistrationUserCommand": {
+      "code_hash": "sha256:496df0518e963977c303e80862eb4ff1ace8f0d6f5b203ef459fb2d576e8a5e4",
+      "description_hash": "sha256:1eeb974e2cb450f6e171f1a4d2c96077db53367d4e882226f6a69dee925a57ab"
+    },
+    "java:com.example.onetoone.core.user.commands.UserRegistrationCommand": {
+      "code_hash": "sha256:90b29eb4da9212ac8d2713a715c7a76ad8cd9bd2b22755a980792ee5de33e0b7",
+      "description_hash": "sha256:e2030c77c9bb868dc153a35f54222229b7b006bc3d62e2d27604760dcb7e7de0"
+    },
+    "java:com.example.onetoone.core.user.interactors.GetUserPermissionsListInteractor": {
+      "code_hash": "sha256:bfcda4d197800f6f7005551999b4cb028beff6ce23d02f9a366ae3190f7990bd",
+      "description_hash": "sha256:0f77eb5b837833ce63eb6c46df8bc8a810364ceaaf33e6c6aab363d5a2dcfe29"
+    },
+    "java:com.example.onetoone.core.user.results.PreRegistrationUserResult": {
+      "code_hash": "sha256:c2dd30d93c8d2ae8dbe5f6cacb922a2745c059b12a286a291b30988113c49559",
+      "description_hash": "sha256:56421935efacde82a77520075f4266b50e756fdb8bbf52e83a235d86422f68f5"
+    },
+    "java:com.example.onetoone.core.user.results.UserPermissionResultModel": {
+      "code_hash": "sha256:08d07493a910803d93352ae808b67e66f09f393620c441d2575e1c6e01001874",
+      "description_hash": "sha256:175379fd9a17d137c30f11272794286bd31585f32c82b064123ddc008cc064c8"
+    },
+    "java:com.example.onetoone.core.user.results.UserRegistrationResult": {
+      "code_hash": "sha256:8a36ec66d4cf9b94ceb87b0a3791582bdc98bbb23b136e22a765b25e3999b6a5",
+      "description_hash": "sha256:7862ff76f63a96057b02fa792844bf1d4179bbb76aa57cfb0c829b04c761f397"
+    },
+    "java:com.example.onetoone.core.user.results.UserResult": {
+      "code_hash": "sha256:58ad5818a2862ff8b8ec90fe1eeeb11913c1993b25f6888441841459f6d71750",
+      "description_hash": "sha256:47aad5985311983a4d67e8d2cd7248d16eee975298b17288cbec3c93cf24da4c"
+    },
+    "java:com.example.onetoone.core.user.results.UserRoleResultModel": {
+      "code_hash": "sha256:2f01f8f2bf71f4ac5726db1cbb9e1516ce9ba629a7b027ceebdb8d74a1adccd5",
+      "description_hash": "sha256:d1fc2cc51586addc532e359205da09f4ec045b55c487c5c99a8d7da01fe509ff"
+    },
+    "java:com.example.onetoone.core.feedback.entities.Feedback": {
+      "code_hash": "sha256:f81f4a09c4a753a1ba28d9ddaf8ec3c0be95be7a164701b47a3e610b1bdff9b5",
+      "description_hash": "sha256:d7c2a25a458b6be6193cfe035c788faef08c4ec984a390a6f9a519b50bb555bd"
+    },
+    "java:com.example.onetoone.core.feedback.entities.UserAnswer": {
+      "code_hash": "sha256:3d0c17c81fd7db7d5e8a4e931e1b4ca994c4ddf1c2bd25e44eee21266c4d5fd7",
+      "description_hash": "sha256:310f3d30a6268642583e89c58df53fd7216be3a8e7c656ef0454d3fe53af27cc"
+    },
+    "java:com.example.onetoone.core.one_to_one.entities.OneToOne": {
+      "code_hash": "sha256:c1ebbe997d00ef99dec1f140007909b7aeddb5b25ccf6e5f2043c5c449af18a7",
+      "description_hash": "sha256:76545adc1c9bc7650ee837abc58819d82f11e77d7ff0e2e26265db9429ae6eea"
+    },
+    "java:com.example.onetoone.core.question.entities.Question": {
+      "code_hash": "sha256:1ca14d4477df26d2a40f4743179a12342dd85d0e3eb2ac7b8fe38ff8a7ba0151",
+      "description_hash": "sha256:715922352584c2e33e48948f107075a7f90a241e5c28115344a98dedae23bd32"
+    },
+    "java:com.example.onetoone.core.technology.entities.Technology": {
+      "code_hash": "sha256:bd9dfb702c66f61939967fc5e2ae84c00379c15152acaa7ebc2b10a9c497ff2a",
+      "description_hash": "sha256:15142b864ba71d25a11da5a2a1b283bb01b3bc0b23901f8205f869f60806d774"
+    },
+    "java:com.example.onetoone.core.user.entities.User": {
+      "code_hash": "sha256:fd6e5aadeb2ba0e6ee0bc4d069bde8351df89b2d45309e40a9f6de3d3d7e09c7",
+      "description_hash": "sha256:93658f9a4b6f83733cca3023b8c9f7871add7e32d29905bfc1e1d4f348bdeb01"
+    },
+    "java:com.example.onetoone.core.user.entities.UserPermission": {
+      "code_hash": "sha256:cbfe86bb3d8b1b8dc0a2319394133a95e9c0bfd6cb6267ae7c6045d4f025fe45",
+      "description_hash": "sha256:8064a071cea2f68cc11f8750b41168654e7045a69cc6398f17ca332abe85ad76"
+    },
+    "java:com.example.onetoone.core.user.entities.UserRole": {
+      "code_hash": "sha256:f1857cf5ce9c6170cd54dcee17a65a3a458eca394b90e87bc06f1fd294184244",
+      "description_hash": "sha256:b3dc08153f8524a2714c707fa3c026982b68adc90fe967f838ee195bf07dc422"
+    },
+    "java:com.example.onetoone.core.user.entities.UserRolePermission": {
+      "code_hash": "sha256:3ba16eb443fcf2f68faf3453f4820eaa38e3c5032e837512144c44eb07d9db92",
+      "description_hash": "sha256:2b1776146426205b8def5bf7c319790dce3e246ea62983b39950497395335720"
+    },
+    "java:com.example.onetoone.core.user.entities.VerificationToken": {
+      "code_hash": "sha256:e5a155b7b53289cbbf8b9f3836653a1d6a7568267601194a18e3b789c4687d0d",
+      "description_hash": "sha256:ad7960bcc6e3803d43921a113617e0fd762ddd99aa055dd3e0ee66093332ce57"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenService": {
+      "code_hash": "sha256:4c0e9af9f9cf27f459a1ff929209aa9958965ebe2c926a5dee3b2a089381449e",
+      "description_hash": "sha256:8eb09db6191416870d26358f5430c49e3cfa739e87837ecdd1b20478d356d107"
+    },
+    "java:com.example.onetoone.core.feedback.FeedbackMapper": {
+      "code_hash": "sha256:2e43d247ecc3832994c87d650fde9bffa87f557aaaba81af4bcf33331542308b",
+      "description_hash": "sha256:61c3f269220aa5707588ad0b1ecaafa1b855b3075440668331ffa103daeffe3d"
+    },
+    "java:com.example.onetoone.core.feedback.UserAnswerMapper": {
+      "code_hash": "sha256:9459beecbbe23b616da387737ac8569a306041a7986d6475d659323c6364cb46",
+      "description_hash": "sha256:7ec3e7805a1b2c33dbab9f87b2c2cc5312cebfe51b49cb015db951770f890d9a"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.BaseModelMapper": {
+      "code_hash": "sha256:587a364e70c2d982d32a4e85a2195c8f85de90fa4aaeb9036216656704b60f47",
+      "description_hash": "sha256:2b4758fb65f16706afccdded9089b491dc88f8e89e46836394072db2f291e610"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.FeedbackModelMapper": {
+      "code_hash": "sha256:218e968e309d72edf9738e6223fcfc447ffbcaebe24ad2af7230c731d6dd6308",
+      "description_hash": "sha256:b119c0debe97c9fc2db2db11e6a02def724559c88234ca569e9d54e889ad9350"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.OneToOneModelMapper": {
+      "code_hash": "sha256:7e20c3802c1070781024c6024200def0ecb497c8eb7ef018cd96d551497135ce",
+      "description_hash": "sha256:022b6685bcb594982bdbd57c95c0cc9adaa54d20e5c92dcd4cf3a78a5ac38ee0"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.QuestionsModelMapper": {
+      "code_hash": "sha256:57a8a6ed8f9de99292b525c98e5295debbab2047d38cddb0d07b485fb90ccb51",
+      "description_hash": "sha256:a23531beab63b66f841428d8c52034a35da5a206d95832a5ac72387ab90bbce3"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.TechnologyModelMapper": {
+      "code_hash": "sha256:1fda4e9c9e3ea7a03d861db77733f62aaf26358cb7b6d22d21e3e5e4a8e3b679",
+      "description_hash": "sha256:d6b1e43b3581257019576c1df4f0d1a828db9abcbfaf2eab367b16d8c90c0272"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.UserAnswerModelMapper": {
+      "code_hash": "sha256:584a900eccd499f0d29ca270a9839c3e1f11566f5302319ea7a8f2c356b5ad65",
+      "description_hash": "sha256:0bdfde2ec07eead28c9eb2481977f64397c649246399b010370b7d4d4fb3ccba"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.UserModelMapper": {
+      "code_hash": "sha256:d078d0bd9b8a953845dcd326a38471aa5382e32f8f36cf76bbb381dc17f2f078",
+      "description_hash": "sha256:05e573003f5387457a398aa880bf098c692bde939aae2b5c8d6297f89a99ce6a"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.UserPermissionModelMapper": {
+      "code_hash": "sha256:7cd461c635f779da660a416dd49192637767b373a434f23db76838cf33b3051c",
+      "description_hash": "sha256:0db85052c601bb134607ef2f0a148e9005cc73af7fc0200a7d5534f94d03dcd6"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.UserRoleModelMapper": {
+      "code_hash": "sha256:fea8f280a8a841cb44d2a32038195afb5117754482badc40930c9cf2f30c74f8",
+      "description_hash": "sha256:e03106999e8b55d5c35c29d722bd39bc055d93ef65f12055545bbcb8c380c4cf"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.UsersTechnologyStatisticsModelMapper": {
+      "code_hash": "sha256:db793e86389f50333f6ca73929952764dc9f75d7a69f58b813ac8793df82e6f4",
+      "description_hash": "sha256:e9c5e9dce7d21beb9825921d02184c9d10cacccef4c3b73461502049c4cee012"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.VerificationTokenMapper": {
+      "code_hash": "sha256:a3fe3e64e0552f828a092182ca9806ca689bcc42968da257d3898448c61b5951",
+      "description_hash": "sha256:26414ee3d3266d3f91c5346e68fec8ba1a7fae12142bc03dbccf2fe425513a30"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.FeedbackRepository": {
+      "code_hash": "sha256:f678331f9fbea21af6b182bcf5bd227a44c0014a0d9c6107ec9e689742ae5c3a",
+      "description_hash": "sha256:c26c5acaeab7d9830f3a4ffa7557c8dada6a354878ad39379b07a6e0ac8f4175"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.OneToOneRepository": {
+      "code_hash": "sha256:dbfbc2e0ea90c8dda5087f622bea44477260d33086ed40cfb231f1ca1fdee019",
+      "description_hash": "sha256:7ab6321638a7c516090df5c835c1ec67a0635d5018a83170107988540f6cffb6"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.QuestionsRepository": {
+      "code_hash": "sha256:ef7d3e7e8e3b05984379469c2ba03bf66a07735c5279e93f25781edeefa60c3e",
+      "description_hash": "sha256:a42146f0fd8cfced1998fbbcd4eae9969feeb26e5dfff6774f5a7b1113df6916"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.TechnologyRepository": {
+      "code_hash": "sha256:51176b1b4106a2f3334a7c639624c7b72cfb14e11ae792eb74621ddbdce21998",
+      "description_hash": "sha256:0965cd9da27a7148dd4cec5acf1c51a01371e7b3116c563193befb3becaf98ad"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UserAnswerRepository": {
+      "code_hash": "sha256:ff19465d89ad8cf507b942ac9845efeb72d1dd704e792e4586678b7583756a11",
+      "description_hash": "sha256:c69c6f9cded6bcfa22f42a523b5059ff3dd8f174e215195075a28e287110985d"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UserPermissionRepository": {
+      "code_hash": "sha256:5ba2f1dc86fccf1b78cd3d8fae5766821405b0333736dd1492e3a43e1a1ce0cf",
+      "description_hash": "sha256:cc49208ff3629cfffa40432d922b6edbf1e5a2aa0ce28c27cc9622b719f116d1"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UserRepository": {
+      "code_hash": "sha256:3c15025b8d96df47301648ab564fb9844666208321650d11ad6606428adbd054",
+      "description_hash": "sha256:868b9c99e000f23ef3fe9837dd6190d1230a7b22641faca5a365eb083b945d2d"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UserRoleRepository": {
+      "code_hash": "sha256:6b902a65082346995b3d2d7c60978109b065421e08c29f6fce1c77a485723465",
+      "description_hash": "sha256:aa4575b731772a19fef889b987c4ff01d7cba6ea072b8509043555311a481218"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UsersStatisticsRepository": {
+      "code_hash": "sha256:4d89dbdac6b304f4512a806a483281d03292fe7051c1f655b4987b4155d75215",
+      "description_hash": "sha256:4e784156056b9082341c478e0c3ac244a88fadff34440e98d4c743ed8d0abb04"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UsersTechnologyStatisticsRepository": {
+      "code_hash": "sha256:f3759f0e8e65f9dfa64619475aa88b653c6ca67d07468c55f69065ca5d07cca9",
+      "description_hash": "sha256:4fc38b73d51f3764ce3ac187c74205e0c802f531fa82127463e340afda736e8f"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.VerificationTokenRepository": {
+      "code_hash": "sha256:846331953160f2fdd5a52b975dae0e0b27e874114e18714f0b43c4f7e77f8eec",
+      "description_hash": "sha256:fe98ef9c1021b045da5e8339543fa03d4dacd5ff6ad20dfa90647759cb87eb4b"
+    },
+    "java:com.example.onetoone.inrastructure.output.email.MailSenderService": {
+      "code_hash": "sha256:f13a80e94bf8ec7f94108aa1037653ade2f29aeacf5cc34f37950f990d4268ea",
+      "description_hash": "sha256:07e95fd8be92c1d5fbc132fb1f865d6f70b63da0080b2e4c7d5b4d10a1d1a501"
+    },
+    "java:com.example.onetoone.inrastructure.service.verification.VerificationService": {
+      "code_hash": "sha256:9e15048715dadd14656aa342f9d5dcc7c6a92a81f1237b10b572e610ad7a6894",
+      "description_hash": "sha256:a278fa54f41184d9d38032260e9450651e6283f89ae18c8b0c0fe3f0ce4b4978"
+    },
+    "java:com.example.onetoone.core.one_to_one.OneToOneMapper": {
+      "code_hash": "sha256:ae81b76e4f1dd5e3141748436b9f46347fbf4b079d52db0a22a9ae8ee625fb23",
+      "description_hash": "sha256:9e210c8d8cd1006a28425eb00489c39fdac9c2b88591d01c1b017b1f42f5a547"
+    },
+    "java:com.example.onetoone.presentation.mapper.BaseViewMapper": {
+      "code_hash": "sha256:44d32c39aa3e62d1bc55bca30906643f4f53de6c946d6e5a57ed1fc0eb50f7d8",
+      "description_hash": "sha256:08b13acbad82ceb09519657749ec614bae79a2c196a914a73be2abd7d387c910"
+    },
+    "java:com.example.onetoone.presentation.mapper.FeedbackRequestMapper": {
+      "code_hash": "sha256:5af183b1aa2deb3ce93cb192a9de285d7649703ee33d74d9a94af0e4e15a278a",
+      "description_hash": "sha256:ff4caa3252e3afee714e51c8a98287d9d39e673c91d2eb32c3518a92971b5c3b"
+    },
+    "java:com.example.onetoone.presentation.mapper.FeedbackViewMapper": {
+      "code_hash": "sha256:60e5367767f862497ce54b20579f98eb43debe33544077a4278974e31ea21bba",
+      "description_hash": "sha256:c7931f521c0157778632b3827093b0298e68f0ec69bc812aba52186b7d4c9d57"
+    },
+    "java:com.example.onetoone.presentation.mapper.FullUsersStatisticsViewMapper": {
+      "code_hash": "sha256:5ae7207c16ac1bc6e9c8bdf8e6a499cdd66457b93df60ad8e06189a79be70362",
+      "description_hash": "sha256:556848c93fdf7624254e5a9ac5f28b13e72b20a9082d48e10c22fc9b34a52316"
+    },
+    "java:com.example.onetoone.presentation.mapper.OneToOneViewMapper": {
+      "code_hash": "sha256:e38c3215ec61badf1a8b7b737ef6e527ef40287f89cd8fb311061460ea342987",
+      "description_hash": "sha256:02dbeaffc1a8c823adb984b66c6c1e2e152975e5b7d9410687d8940af7eaa34f"
+    },
+    "java:com.example.onetoone.presentation.mapper.QuestionViewMapper": {
+      "code_hash": "sha256:c22ee1b36f6dcfb19752a06785bde9dc22f95d2a42cb42465280838596abd5ca",
+      "description_hash": "sha256:7639920a05621b23e264957b35bffcdeb95c78b0075853e6c6d64ee020b01fc6"
+    },
+    "java:com.example.onetoone.presentation.mapper.TechnologyViewMapper": {
+      "code_hash": "sha256:d0a676ba9fd92bb8261dabf6aac20166c1e1ad7fdfd9e4bce5698fd6e525777f",
+      "description_hash": "sha256:fe627b252446aec5e64555785617337e543b984e33306fc3656486ecfd4f2684"
+    },
+    "java:com.example.onetoone.presentation.mapper.UserPermissionViewMapper": {
+      "code_hash": "sha256:7bbdbf732350336d2019deaa7c7e432d506caa861026880b6281bc00067d3b82",
+      "description_hash": "sha256:96403dcb0267aa3fd0afcdb898169efcd6b9be935b3417ac1a82a7bc5ff1da6d"
+    },
+    "java:com.example.onetoone.presentation.mapper.UserRoleViewMapper": {
+      "code_hash": "sha256:9bbcf6d9442e2c5959eaf36199ed659b6908593af009e5c62231ee9938661f96",
+      "description_hash": "sha256:016e94db40b1147204b65701be0c590865d8256d17f98c3c63c0db38fe7b61a2"
+    },
+    "java:com.example.onetoone.presentation.mapper.UserViewMapper": {
+      "code_hash": "sha256:f57ec4a7b762a61dceecf10e22364712e500c44d3d89f995b2d4079edb2730ca",
+      "description_hash": "sha256:9080104713b63d8433f8f3dd856f1e9c1a899bc1bb961d9726b50292b2685e38"
+    },
+    "java:com.example.onetoone.presentation.mapper.UsersStatisticsViewMapper": {
+      "code_hash": "sha256:696c4670419e211b2667f6972d8da2dc2a0b7d7ff28f4e366c8877b78e460b7e",
+      "description_hash": "sha256:0e1c129e1e4702369ba9b76aa2b4789232f28b68e1ff115e00d6d18cf45212ff"
+    },
+    "java:com.example.onetoone.core.question.QuestionMapper": {
+      "code_hash": "sha256:0b0353b92b2b4728ad0b135eca4d84e066fc09461e723077428f9b5d2cd060b7",
+      "description_hash": "sha256:636dabdda9fde04dcb1a4648a24227d7991afb1c6ad907c11b8700c26f5413fa"
+    },
+    "java:com.example.onetoone.core.service.command_bus.Command": {
+      "code_hash": "sha256:48f4cad729433c28d11d7455276df7a70aec3c8457b613466e085f930711ef2c",
+      "description_hash": "sha256:8bd6a4a1b2a6df001834247d42c356118e075d80529dfaa034b7ecc14148099e"
+    },
+    "java:com.example.onetoone.core.service.command_bus.CommandBus": {
+      "code_hash": "sha256:d1d05574328002cfd5e2160b4f46b6dc1fa32891c887bf93012f2dd3a856f5f0",
+      "description_hash": "sha256:7ce1ef39235c7506d1785cc4369ffbad3cf3da9f1186fcb7314a374fbba67ba8"
+    },
+    "java:com.example.onetoone.core.service.common.Interactor": {
+      "code_hash": "sha256:4ba8888714a4eaf3a571541cabea84df61c8c8836287de03037bd66b1c1df449",
+      "description_hash": "sha256:65191d352ab8fa84839cb56e1ade6c49c14c91dd97f7c3a95df49d4546b2bd8c"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Feedbacks": {
+      "code_hash": "sha256:a9bf619735d34e56e0ece400c59804823733f5136eb82adc1348da5d15ebac19",
+      "description_hash": "sha256:49e438988c2910170ae6cc7bf7e158b815aad225d1940e621a220ee74a3acb6a"
+    },
+    "java:com.example.onetoone.core.service.interfaces.KafkaGateway": {
+      "code_hash": "sha256:62e3516d78d006d1761396a2faaddd99c56083780ee9f3654d58ef60b2f7dfd4",
+      "description_hash": "sha256:e2d30da386416c3800ab8ac2102a935307f6e4142fc9f9bb8c491477b3564046"
+    },
+    "java:com.example.onetoone.core.service.interfaces.OneToOnes": {
+      "code_hash": "sha256:7410f12aa267164f2076d9c4914d29ea6cde802fa494405d286de81822870d9d",
+      "description_hash": "sha256:4691256fefa6846a0263c29e9f8c0fcfedff65c3e84b00527de517d6e08ad055"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Questions": {
+      "code_hash": "sha256:f7a5aae23bf70b28a729c08b0aed1bd81313aa245fe35a31d1d49eb6903bb685",
+      "description_hash": "sha256:33fe47ac684ca6dcd766c203f8f3a42041205310fcb883c66b1125533e990924"
+    },
+    "java:com.example.onetoone.core.service.interfaces.SecurityManager": {
+      "code_hash": "sha256:bf0eae1d7933a8d3c4d9aebcc29bace505c390c6556a8f549b7acdf2bfff67a8",
+      "description_hash": "sha256:174cacff377f2072407ebf9be89c15b05faa0a21409c2b67a7f57f8816a1e815"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Technologies": {
+      "code_hash": "sha256:ed387d1ca580d03dbf9075cd2e0ac3e53d2a75e95953ee825477d2870176f054",
+      "description_hash": "sha256:07823b05636b695ec37eb816d7d0dadd70b40a603b3a1219a3fd8c78c3b528cf"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UserAnswers": {
+      "code_hash": "sha256:b3d3f588cbb53771767827a006170fdda7a9f8f7d79b48bdc33e06217acea339",
+      "description_hash": "sha256:4f7ed600f0c472722b4ab95106bc017dc663401baa175eb1640d74bf6d34e5f0"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UserPermissions": {
+      "code_hash": "sha256:9c35fd369ed7696681f372b12739c5c1b55784667edbf394a2db912b4741757e",
+      "description_hash": "sha256:aa8f0d555479a0b7b1ff78ae697dec1a1a02311ffec8fc9480e74e6c860356d6"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UserRoles": {
+      "code_hash": "sha256:3ccc870c90fc170256862436d323bd3a00a920bf9cf74ad2d96c9cacc8dc4e3f",
+      "description_hash": "sha256:c26c41462fd8c1710a31fdb43241c88c75036f015201bb0c42c927e4546747e7"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Users": {
+      "code_hash": "sha256:84d9ad504b20d840236671d8d07bf391020ca45b11e9fc2ff95349d23ab7df99",
+      "description_hash": "sha256:5b70d4879f0854028d9a4044eeef51233905828d0255a5e9568add7d1e42baa7"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UsersStatistics": {
+      "code_hash": "sha256:6be78335c6a9cb73f037b9ec04ab0dd6b079923c9071af7bcce137a0eb90166d",
+      "description_hash": "sha256:d86d8482d8e31a8bd0997edc1ee2c75532aba881c0eb65198519048d025cca54"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UsersTechnologyStatistics": {
+      "code_hash": "sha256:31bd1aef8e952d8bf2691d4e6aa14ceb316bb777ad15d826d77e294535704f2f",
+      "description_hash": "sha256:20fca662410abb3e6c28e0875e1802fbfe4db2c7971ec6fe0694e6eacf0c57ae"
+    },
+    "java:com.example.onetoone.core.service.interfaces.VerificationTokens": {
+      "code_hash": "sha256:566f0aa84631fec4870c47976119c045c756771cd7c2e049412ec52a86b06b18",
+      "description_hash": "sha256:f04e6c61ac0fdf814212081e9a2f3e42956a9650d0c67eee4902caf62d737e4b"
+    },
+    "java:com.example.onetoone.core.statistics.UserTechnologyStatisticMapper": {
+      "code_hash": "sha256:5b43627ee04e0abb58cfb25d7f7823209d7fbd538219efe2effa396dba4189e5",
+      "description_hash": "sha256:39caa096806820dc1febd7317037edd7b1c6ca75686cb15d528943a36013512a"
+    },
+    "java:com.example.onetoone.core.statistics.UsersStatisticsMapper": {
+      "code_hash": "sha256:a8c9c3c5d42d8687b0354ed413646c78547e4c6ff927bb4a773ba9b09dd1c639",
+      "description_hash": "sha256:f53dcfaff44682c2931caa7b53a694e53c0bdc93dbc1301d018af88839d6a468"
+    },
+    "java:com.example.onetoone.core.technology.TechnologyMapper": {
+      "code_hash": "sha256:7f6f2b4f926ddf6a62619bae082b3bd14cc3ae4117fde91eab43e0d4cbf49889",
+      "description_hash": "sha256:e2d2f8001f3eca371f1d58166d6ca5ee069863432bc6987623d25ef63a770f0c"
+    },
+    "java:com.example.onetoone.core.user.UserMapper": {
+      "code_hash": "sha256:9cf38f362c43b276c17b3b4e88a8dbfd61cd29d764574e7d5370fd998c7fd6ef",
+      "description_hash": "sha256:59f9c68882385d444aae18bb5197fdf762f671b3fe53d5731e13d8173dfa9f1d"
+    },
+    "java:com.example.onetoone.core.user.UserPermissionsMapper": {
+      "code_hash": "sha256:0516733bacb1ec9e6e517d7bfa6be5d52b811e01d8412a08395a70238039dd87",
+      "description_hash": "sha256:99724f989a6976de855a0c5a3f44d80e2c4eeb8bc641d05db3c4865196f76388"
+    },
+    "java:com.example.onetoone.core.one_to_one.entities.FeedbackStatus": {
+      "code_hash": "sha256:071099d409ab7e4e97a737529b6aa0b3b288b1d333ee41b2018e2d72482ff394",
+      "description_hash": "sha256:338d0d9a556297a2951a7a4f7d01f1298e4996493aa77843dff924517a1bc04d"
+    },
+    "java:com.example.onetoone.core.one_to_one.entities.OneToOneLevel": {
+      "code_hash": "sha256:a9f09d385b5f72e54ec6debece9744482041e1b065735c1b8514d0bb139321b5",
+      "description_hash": "sha256:0eb72ec3de8b2ab52cfaf4c5df3d650aa94d1411cde003ec4a9f7cce76e818c1"
+    },
+    "java:com.example.onetoone.core.one_to_one.entities.OneToOneStatus": {
+      "code_hash": "sha256:885026f36604e7e8f6b8085639892370933795caf8da47aad749bfdcadd58c27",
+      "description_hash": "sha256:80a22c60072afb201c0176a349c0d443f520ad2dd05bdf60b79b2e6722be8125"
+    },
+    "java:com.example.onetoone.core.one_to_one.entities.ProgrammingLanguage": {
+      "code_hash": "sha256:3a11fb111fed3ef0cc098b249fa49bf0e368e70856f93c3c655bbe66f207ce22",
+      "description_hash": "sha256:23ff7e1c902032535245561192e1f165282b1b0d91f6d49f756f62973e9206ae"
+    },
+    "java:com.example.onetoone.core.user.entities.Permissions": {
+      "code_hash": "sha256:4ffade5191f416fa87f0f91eb7c7fc7828f409b24080d25efe53d91d79218c0f",
+      "description_hash": "sha256:648dc825f6c63d02360c4293ab3e7e3238143a1c032a06bcb6096f2bd73ab79e"
+    },
+    "java:com.example.onetoone.core.user.entities.Roles": {
+      "code_hash": "sha256:4e2560db4b458d980df3d620666f7504bd0f58042d1c33aa07fe80fd0daefd55",
+      "description_hash": "sha256:87e03021112f18e5973d23c9b2ca9162cf50ddc7c57e1ca713b0daa757ea360d"
+    },
+    "java:com.example.onetoone.core.user.entities.UserStatus": {
+      "code_hash": "sha256:ebbce40b1081699b9b27981f7f38dd7eb7516a86ee40792176f7dfdf1c720c82",
+      "description_hash": "sha256:15ce9c4c0f8bdfcee09c149473e824cef951f8a154bb3cf6c69eac0488fd4c96"
+    },
+    "java:com.example.onetoone.core.user.UserRoleMapper": {
+      "code_hash": "sha256:31b2ddf97f0dd33367e7ac0cf4cc12ae6731ba12aee578da016c8f9b71a7c41e",
+      "description_hash": "sha256:a2d894905adff3df747ed8156dd5d882cb76aea1d2d8d9362e7c29a65599e3e8"
+    },
+    "java:com.example.onetoone.config.JwtAuthenticationEntryPointConfiguration#commence(HttpServletRequest,HttpServletResponse,AuthenticationException)": {
+      "code_hash": "sha256:1fbec4cea4327f87cee966ca8d04a856421c77669b2ed0b341d0f216825fed6c",
+      "description_hash": "sha256:7d75f9e45b90ac094be8b454326e3107957dca687948a24c62e13abc0f71f9af"
+    },
+    "java:com.example.onetoone.config.KafkaProducerConfig#admin()": {
+      "code_hash": "sha256:159191cec24b2403ddb2b9a47a03a0bd3cbb1de6d0743d6807de20ea0a22c8d8",
+      "description_hash": "sha256:e18414fdc8c48d38de79fbc3665475c01e1cd30190427c9adc8a5a47b7950737"
+    },
+    "java:com.example.onetoone.config.KafkaProducerConfig#declare()": {
+      "code_hash": "sha256:a4103763fb07cbb04b0077cbf2f51245114baee69900d7a4be97090787779a20",
+      "description_hash": "sha256:ebd495da4144af0dd8d7f74415f2a03924aec452c6f39de8cc664040efaf5822"
+    },
+    "java:com.example.onetoone.config.KafkaProducerConfig#kafkaTemplate()": {
+      "code_hash": "sha256:5559b4a876afd3f44094e2557c62e188924b5452446eec6f8e907a75e14201f5",
+      "description_hash": "sha256:64cbb572eeeb2b8880261622608f52291ae38be1878a3e642113c8296e2c169c"
+    },
+    "java:com.example.onetoone.config.KafkaProducerConfig#producerConfigs()": {
+      "code_hash": "sha256:1af668c939c9915cd76833f24f2a3ab3a98dd65a272f27b21a9389420ca99c11",
+      "description_hash": "sha256:6ba51d498af31d3ea37cceb57da5eed1e07d833e5daf4b3dff86f66169f16209"
+    },
+    "java:com.example.onetoone.config.KafkaProducerConfig#producerFactory()": {
+      "code_hash": "sha256:61a278428f8fdc72d12006e782805c276c0ec4a2ea06ae21d534f96c5b77acd3",
+      "description_hash": "sha256:b5c60c26a5aac994e57db4cc499ddca377305c880ea0a2720fa087e2aaf6450c"
+    },
+    "java:com.example.onetoone.config.ServiceConfig#messageSource()": {
+      "code_hash": "sha256:8efd7af03acbc42e99fe613094272961377e7a7b950fd0f844b03ca29633553f",
+      "description_hash": "sha256:ef9d7dc72772310329bce57494b9c5bfc71df610748bde26f99db29a8310eafa"
+    },
+    "java:com.example.onetoone.config.WebSecurityConfig#authenticationJwtTokenFilter()": {
+      "code_hash": "sha256:e4d526393a4b8acf285b4d2cd4ec7c45b737463b99459cde7a678c7f7a8b6a3d",
+      "description_hash": "sha256:44937d189c76a69db26dd82cf1cddd6915697d59cf4a845624f86f6db09a3fac"
+    },
+    "java:com.example.onetoone.config.WebSecurityConfig#authenticationManager(AuthenticationConfiguration)": {
+      "code_hash": "sha256:379f5d7f17553b6fd66d226d601e6cb49e51954e053a46d378dea8a89a9519c6",
+      "description_hash": "sha256:3dc24738ed44b5f2b09604d682f180b63bd792b6924ecfe75319734776b3a3b5"
+    },
+    "java:com.example.onetoone.config.WebSecurityConfig#authenticationProvider()": {
+      "code_hash": "sha256:d2422f464c42c77b6ec04cbeff852fea1bc7e099508f6f14cdbcdafb969451e8",
+      "description_hash": "sha256:4b340424b4992d08290cb409b0aa5c688af236b4c1f9117f2570128785eabe87"
+    },
+    "java:com.example.onetoone.config.WebSecurityConfig#corsConfigurationSource()": {
+      "code_hash": "sha256:04f2350f7baa7d1b9e9e1d51328a8813f10417a7f939a28cfc3cc87647298d4f",
+      "description_hash": "sha256:a2892728beb37e6c4615e8efea9a4faf1d542894f1bdef0656abdfadbd834ad5"
+    },
+    "java:com.example.onetoone.config.WebSecurityConfig#filterChain(HttpSecurity)": {
+      "code_hash": "sha256:21d15ef647ab11053e9978310e1a2577c669a08ee4d030ce4a7827cea8c77119",
+      "description_hash": "sha256:2d619eb5d18d61a971b446fe5fe915e20f0cde119f82eff447f358becc55ae7a"
+    },
+    "java:com.example.onetoone.config.WebSecurityConfig#passwordEncoder()": {
+      "code_hash": "sha256:ecda078f021ab751d98f1f2b95c62c1c3d54c1a752e353ce8d2f1e571666af07",
+      "description_hash": "sha256:a9b07d4b50c2c93b006644e1952eef24e9939a8283aeffb8023d253ca6602846"
+    },
+    "java:com.example.onetoone.config.WebSecurityConfig#webSecurityCustomizer()": {
+      "code_hash": "sha256:7cc59cd2153f9b8921f0dd28c035bc23cb99390cbbf94fb592f9d99cdad8b331",
+      "description_hash": "sha256:d5f99f6e84d18a8e9c2d18bd464ecc7b2c0c3b61d072caee749ce52a0fe469ba"
+    },
+    "java:com.example.onetoone.config.security.JwtRequestFilter#allowForRefreshToken(ExpiredJwtException,HttpServletRequest)": {
+      "code_hash": "sha256:34d6b0b3b781433115e7d8c27d1a1bda9a5d69896e6c799d3fe2286f4da93ff3",
+      "description_hash": "sha256:5baa2a56a0c09a7460832aaa833c21f8658bcf976ff66611dffec14c47d3fb52"
+    },
+    "java:com.example.onetoone.config.security.JwtRequestFilter#doFilterInternal(HttpServletRequest,HttpServletResponse,FilterChain)": {
+      "code_hash": "sha256:80b33aab912d3c8619d8366c94ab413d604da6e1c73046c37f6b49239f0d99e8",
+      "description_hash": "sha256:8c22e2e25ec355e6c6f4c172c344e202899d46f34448618697de9d2384fb12a2"
+    },
+    "java:com.example.onetoone.config.security.JwtRequestFilter#extractJwtFromRequest(HttpServletRequest)": {
+      "code_hash": "sha256:532788e8fc31ee3b46e60bd7e966c448c4db13bd842e0005fcf1777b5178cf33",
+      "description_hash": "sha256:e030693b157442e68dad4f5f07900e567b52cddfe29504032a41977a5b997ff5"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenService#authenticate(UserAuthorizationRequest)": {
+      "code_hash": "sha256:d61eccab9bf6b0d4b69f28ceeab4e16f1cc86efca3fcfe46d30156d8bf42901e",
+      "description_hash": "sha256:196c27477dbaeef0b1eff91fb9ae780eeacdb4b37c7f6c9d302a520cf0323a76"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenService#refreshAccessToken(String)": {
+      "code_hash": "sha256:8f53f2ca78d0a57875841d9d573518a9c3a20b8e96565fb2ab90a05b00abcd0a",
+      "description_hash": "sha256:ca36e6845c82f88a98abd2254366253098bf93a80d735b2619094dae9e318ba1"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenServiceImpl#authenticate(UserAuthorizationRequest)": {
+      "code_hash": "sha256:9dfce5e9bcdab19af2fcf4c233fc7a9696e487dc0445b6408626788f8561606d",
+      "description_hash": "sha256:765da159c31b6541936e467f75ca34bd41ba766f8f81f380ee2130e97f40ce4e"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenServiceImpl#refreshAccessToken(String)": {
+      "code_hash": "sha256:e92b0c6b9322a3a6b37f71181dcee6fd97b65404a760e76743802c78a1cf11c6",
+      "description_hash": "sha256:8b6f33a5d2d39a80b39cf823cb347725754dd35554fdbb645d139e90d2f0060e"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenUtil#<init>(String,String,int,int)": {
+      "code_hash": "sha256:409fbd3f525e25496b1fc30d9c1b6bfc4de2976dac0e5826e8fdea854638e8b1",
+      "description_hash": "sha256:c20f21f79860b9c2ad6a299b59620feaa95cbd779f245b75d415abf47dc80e49"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenUtil#generateAccessToken(User)": {
+      "code_hash": "sha256:b4fd0b93bf982b2587e436bd78e37b1ff4612e967a6a45b741b32c717cc6562b",
+      "description_hash": "sha256:ce419988d94eabe4b9fe19d57bf3e74bd818ebe4f7f4bbde1a40abe30986499e"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenUtil#generateRefreshToken(User)": {
+      "code_hash": "sha256:0bf8f0ca668d3722b5db0d57b230bde234fd36548579b2345b60d3e2a6e7feaf",
+      "description_hash": "sha256:a76f60768a216f686fc11fa70de7380692931a94665911b6c122260f0e8d9e04"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenUtil#getAccessClaims(String)": {
+      "code_hash": "sha256:35ca12cae30cf6688e1a5ba7ee17243028bb287afec7a130098673ca030e598e",
+      "description_hash": "sha256:daa4ef27c454436ab2a0177ad0b6777311a0fecb606439d30cca43c1b3379936"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenUtil#getClaims(String,String)": {
+      "code_hash": "sha256:f49f9f102b5d7ab3dc5d85050b7411f8bcff8530f816a88d7de41617e9de58d1",
+      "description_hash": "sha256:3b9d884772a78df5712f7a75cbecacc952942a328de08f16672945b0aba71ede"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenUtil#getEmailFromRefreshToken(String)": {
+      "code_hash": "sha256:b93a0bdeffca2fd78678c0710539890c94c4f93f110e297256ba0c0b802b8b23",
+      "description_hash": "sha256:2ec180efe8427a8b85bc91a85b69c844195d7abc8d0e765c63c8fa6abc93e22d"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenUtil#getEmailFromToken(String)": {
+      "code_hash": "sha256:ad253dfc78fc46b2784c2a2266c9d1a68d33db129bf40c81e91048c7b954b6f9",
+      "description_hash": "sha256:cb5766f62625f269f5f2d8d5bac235c6eb68b167abfc9bcad48c55019bbe428e"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenUtil#getRefreshClaims(String)": {
+      "code_hash": "sha256:ba93a61fa630e7dd4c6f45405d161f33b88a8f4c5746b56a4071983ef6503e55",
+      "description_hash": "sha256:ddb2518289b3cdd335fd67db4f7b3b76739696667cf2b7dcc1590b0a004ba470"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenUtil#isValidRefreshToken(String)": {
+      "code_hash": "sha256:c8f393acfa303ceae3bc890f2d5f338701dc3792b6b72815c08892cf588d5699",
+      "description_hash": "sha256:543815da05f168c77a0605ec9ae38726fb9a427dadb4a4c823fc006de41f207a"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenUtil#validateAccessToken(String)": {
+      "code_hash": "sha256:059d6d3c79b38dc5bd2c1461056c72eb9532dce6eee8aba81e06c8a5e75c29f0",
+      "description_hash": "sha256:bc2599b8b12acaa567e946f40a023bad6aa47c197ccbf991c760e469526c3b46"
+    },
+    "java:com.example.onetoone.config.security.JwtTokenUtil#validateToken(String,String)": {
+      "code_hash": "sha256:09629c447031e8d250888126a5cda0f95637656362e809ba2fdd465af7a76605",
+      "description_hash": "sha256:486c937bddc754a6ce33bdcef27971f76e2466ecaf69facd709f065b9ef9089b"
+    },
+    "java:com.example.onetoone.config.security.SecurityManagerAdapter#hasPermission(String)": {
+      "code_hash": "sha256:5f92dc694e3cf6dad3284e9eb90a54a3c4144e26d3bf59844179c67cd0ba952a",
+      "description_hash": "sha256:2b1205335dfa3a70c5ad3a3ff4e0f570aec059f6179d2330a6387bd8b6fbe1a4"
+    },
+    "java:com.example.onetoone.config.security.UserDetailServiceImpl#loadUserByUsername(String)": {
+      "code_hash": "sha256:9cc730d78e779a76c1b24e20cc50d1cf70cd877a099ec152602666bc6890bed6",
+      "description_hash": "sha256:be59057046985b7b548bc094c43cb114f0a19e4bfaf9fd4375acb5c50a032369"
+    },
+    "java:com.example.onetoone.core.feedback.FeedbackMapper#toEntity(CreateFeedbackCommand,User,User,OneToOne)": {
+      "code_hash": "sha256:b9bcca60e98d58a8283aa45690d8e977b032094b98a94b3e5f7cf3329dd40834",
+      "description_hash": "sha256:53ab3345fb3f2245b6f2991aaf6cd9ae417fdc412ef8386741d748b05ee40bd6"
+    },
+    "java:com.example.onetoone.core.feedback.FeedbackMapper#toResult(Feedback,List<UserAnswer>)": {
+      "code_hash": "sha256:66f82443861044c97ab2c514ec7c608558925018426cd059003f7b050299f2a7",
+      "description_hash": "sha256:a34251627c1ff0043799766480cde927c745ec2da4495a8a7eb7ba7ba3fcc431"
+    },
+    "java:com.example.onetoone.core.feedback.UserAnswerMapper#toEntity(UserAnswer,Long)": {
+      "code_hash": "sha256:a7539b579a1869bd486f41ecbb31ce024885eaa0550d64418eb1b047fe5276f7",
+      "description_hash": "sha256:a72511f1ff0566700d0571e42e853b457b6ebccb82144b47151bb5d944870d0b"
+    },
+    "java:com.example.onetoone.core.feedback.UserAnswerMapper#toUserAnswer(UserAnswerRequest)": {
+      "code_hash": "sha256:b8b220ae24f78338129641c219e51cad15fcbe609dc306c7693260fa7eccdc87",
+      "description_hash": "sha256:d289c96170b222180ea6a54f2727b43c027b7e9587e467db282c4fe5ce2a64a8"
+    },
+    "java:com.example.onetoone.core.feedback.entities.Feedback#isValid()": {
+      "code_hash": "sha256:317c4f08f0787a1230761c1861f2cfe3f9fbd6648d1da43e5bd8ab28501ff75c",
+      "description_hash": "sha256:5e2e87a159436aee7a6c7330b8f791483b4bda5798215fdbc3e8ec3f0ecf262e"
+    },
+    "java:com.example.onetoone.core.feedback.interactors.CreateFeedbackInteractor#execute(CreateFeedbackCommand)": {
+      "code_hash": "sha256:6687a2a3e3e931bcbcba2ae4ee1166e105a97c80acf69c2d3771b1051c9ad73c",
+      "description_hash": "sha256:712b3a5c9af501e668308ed6827ebc6111b39a473ee7bc83e304844db01277fb"
+    },
+    "java:com.example.onetoone.core.feedback.interactors.CreateFeedbackInteractor#getFeedback(Feedback)": {
+      "code_hash": "sha256:e9bd4653dbdcb90e746292fae870801a240a014386fd79b3264ab28dd6a49601",
+      "description_hash": "sha256:b420c4e3411241b6b93d3f75bb554a70c5f214f55fe2cd80220da28700335174"
+    },
+    "java:com.example.onetoone.core.feedback.interactors.CreateFeedbackInteractor#saveUserAnswer(List<UserAnswer>,Feedback)": {
+      "code_hash": "sha256:f9a694e1aa71c6d56d6563f3a04a041908f0d7d4b3a2d973cb5a90690a80ce17",
+      "description_hash": "sha256:b654d9a57b4d598344db6b00ddb3b4dd178c45ac220b58602a7572884ca3dfa4"
+    },
+    "java:com.example.onetoone.core.feedback.interactors.CreateFeedbackInteractor#setFeedbackStatus(OneToOne,User)": {
+      "code_hash": "sha256:95e8091638ffd7c8908643c444cccaccab1a870abe891a3aac4a91b26ac7b63e",
+      "description_hash": "sha256:9aa02d4fc4ceb98982a53715462af977cc9af1e9f35b81df4603917b30f11258"
+    },
+    "java:com.example.onetoone.core.feedback.interactors.CreateFeedbackInteractor#toUserAnswer(List<UserAnswerRequest>)": {
+      "code_hash": "sha256:1f4b8b1de777f46c5743b73e3e5249e74f2ddfa4cc8c67cec9bc5577fdaed0b3",
+      "description_hash": "sha256:aa18f51eab7339d3d930c1aa9a2f0b29870868a2ee4a4ce1685f8989a596d875"
+    },
+    "java:com.example.onetoone.core.feedback.interactors.GetByOneToOneAndRecipientIdInteractor#execute(GetByOneToOneAndRecipientIdCommand)": {
+      "code_hash": "sha256:12ce4cd79a1aa915e1125ba483363b6726b637ea68d14cd2062e58104ef2f109",
+      "description_hash": "sha256:285bdce03f125059bc3f19287f5d7e937840242323d1113ed8a828aad683ca94"
+    },
+    "java:com.example.onetoone.inrastructure.events.registration.OnRegistrationCompleteEvent#<init>(UserResult)": {
+      "code_hash": "sha256:d335f55444547e42d6f6fbc95bf5745551bd27aa998b73ffe0c9d95d59faf3f5",
+      "description_hash": "sha256:1bbcf48dcf0500458e1ce4ce4c36d71c29ec8a5e2b71de3ef7ced04fe7827e6d"
+    },
+    "java:com.example.onetoone.inrastructure.events.registration.UserRegistrationListener#confirmRegistration(OnRegistrationCompleteEvent)": {
+      "code_hash": "sha256:94c1a39f17b54c6793a38f89aae747275f13bb2551ff75408cdd01d582d2f7bb",
+      "description_hash": "sha256:4a08c66aaaf56686e803d2b8354ff5f20eca172c1cd31d32b034801c627e7f8f"
+    },
+    "java:com.example.onetoone.inrastructure.events.registration.UserRegistrationListener#onApplicationEvent(OnRegistrationCompleteEvent)": {
+      "code_hash": "sha256:eda35788cd0d873d4a55466edac64e1678be26b42515f1b42f28409fe8cae521",
+      "description_hash": "sha256:fae343a3e640e5eb43a7be5e59943b88441e1082633183d2696b2db7a38ef341"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.FilteringAndSortingAdapter#getPageable(ListFilter)": {
+      "code_hash": "sha256:e77c79620f519a23aa46d8faf29fd5758458db7173bd77e311b7a4b9633b10a3",
+      "description_hash": "sha256:0d412ca5633e67f3c3a6ea6adda39c5468fcffdd10cd5309c18c9fe80609c555"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.FilteringAndSortingAdapter#getSortedBy(ListFilter)": {
+      "code_hash": "sha256:0b2d74f6430474af7377d2037cf7438fa2ff1bbd597eb83824a22785610855c2",
+      "description_hash": "sha256:1aceeb2448fbb7a5faf2588dfc4a906bcff9a95ba50548491fa71fb54950886a"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.FilteringAndSortingAdapter#getSpecification(ListFilter)": {
+      "code_hash": "sha256:76abdd3a491b4215b375aa09e55c23343b299f9b64391ee5827485d0cc49bc65",
+      "description_hash": "sha256:332ebacf857a809193bfaffade05b0c983c9bdb4ea867901ca8644813e1fb827"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.FeedbacksAdapter#get(Long)": {
+      "code_hash": "sha256:39c9599315c141995a67820684e3ff16f8d8499781b14b2c1d07d001e62cb93d",
+      "description_hash": "sha256:cff8696fd1757c40826ba3c1904c7ddf2aaaea5398350dd2b5468e372734c78c"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.FeedbacksAdapter#getByOneToOneIdAndAuthorId(long,long)": {
+      "code_hash": "sha256:5e4a9c6b8e48b634b44795b58c0e120a7795c001928f6fbf699f888777604765",
+      "description_hash": "sha256:9692bc4993f94d94c3ce2869a236643a73f86a976f398a4e4e446f4fd308c184"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.FeedbacksAdapter#getByOneToOneIdAndRecipientId(Long,Long)": {
+      "code_hash": "sha256:7ae431aa4ca258a0deb28393b7e4eae9908a7d4cfd28683114b1579d48640409",
+      "description_hash": "sha256:4c78215832ddfc95846e1be720564bdadcabb2c41463c54ecfd8c775c004f45b"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.FeedbacksAdapter#put(Feedback)": {
+      "code_hash": "sha256:4f6db0ed040f7df945547625f9981ee33053bc9c3d64b723ca092a684f5fc980",
+      "description_hash": "sha256:5dc80152605f37e09bcbb211d11c66bb6540c99b1acbc3922675a12d8151539b"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.OneToOneAdapter#delete(OneToOne)": {
+      "code_hash": "sha256:cccc667f1d0d10b8453714b81fac0cb7bc4b7b30f3557fe00ddab9789b8b2829",
+      "description_hash": "sha256:2d05cc8f9d71964908898b3d6518ad7918228f9f3b59d1f810feec74f09ed8a6"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.OneToOneAdapter#get(long)": {
+      "code_hash": "sha256:880a5bde5cc565b4b760a52bdd2ee22a8ad8af7bec6b7c2daf5be7ad19170a7b",
+      "description_hash": "sha256:e1beb00bef0a2a3f21f72104581f3b96cf7bf3e5614dfdcb5a93afd6069fa004"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.OneToOneAdapter#getAll(ListFilter)": {
+      "code_hash": "sha256:d9d2a7c8addefbe69d3a722f46bef3cc3128cd2343d5475531d11c9e8b2b35b2",
+      "description_hash": "sha256:5acd9650f4770d1dd30c457aeffa38203480fb9ba72dcd15883c7a3c760be6b6"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.OneToOneAdapter#getAllOpen(Integer)": {
+      "code_hash": "sha256:4d1017c5d33dfbd03e8968d386f715e9bba9e8cfed5cdfb463cd7d3af68b0632",
+      "description_hash": "sha256:711db71a752eca74d5d901fb2445e22a0e3f7098ea33c3dcb7cd456c74cdfd92"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.OneToOneAdapter#getAllUserOneToOne(Long)": {
+      "code_hash": "sha256:90f3e6f70ea7ac8b054a028d24d907b42a1850fb3bac1030941a7166e4568a94",
+      "description_hash": "sha256:1e4941732a8e5553f64706616e6e6b8240fbd6a50e4c07f6088d513031dcfa61"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.OneToOneAdapter#getAllUserOpenOneToOne(Long)": {
+      "code_hash": "sha256:dfe757e07faefa266e63a0564d48caf835ed96a9f06c0373a7771e245568634d",
+      "description_hash": "sha256:a83ad6cb8404fcfdcc724b6ad5ff15942437963c9b8496e8e50f71b9d888f6cf"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.OneToOneAdapter#getCountByUserId(Long)": {
+      "code_hash": "sha256:6620904b334fabc5abf811b284e9b9e963f669426f1757fdaafba19f099e8c8a",
+      "description_hash": "sha256:74e74f100c06fac60bc6358708523af49d53cfcf97dacc88bce2a11d8c7cd4a3"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.OneToOneAdapter#put(OneToOne)": {
+      "code_hash": "sha256:c79943d671e69b2436dda89108e7fef811c752a247322a44936147467c036610",
+      "description_hash": "sha256:371c1990f76e5c219be83fd0661b426af1338adf48e145cae978c99898b97cf4"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.QuestionsAdapter#getAll(ListFilter)": {
+      "code_hash": "sha256:527d3529d040298e8dd1e962b2c1336372e4b6999574327d7df81f35e79715cb",
+      "description_hash": "sha256:6845d5692eb699d525f6f08127111ae4265861594333ea9d707d32a9f74c1fe3"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.QuestionsAdapter#getAllByUserId(long)": {
+      "code_hash": "sha256:b1e1207492dfecc9d5a4e45e7fbcbfa97951604c02c62952928a7175057a2383",
+      "description_hash": "sha256:d1c11a24df3babcaba6e2bde125fb80bc5ee2347149ace135431fb747727a854"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.QuestionsAdapter#getById(long)": {
+      "code_hash": "sha256:10b0bdf177967ab0c0d373c4c30ba92e74c30303c1d309614556923ab18cf08f",
+      "description_hash": "sha256:69ff38e3c12ae99bd0af588026d0e56048d10de8f44ba973c5fc6915a328f6bc"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.QuestionsAdapter#put(Question)": {
+      "code_hash": "sha256:3ac9eacec0d605bf9a6801729cd070a43abb070c59ff0e4a86554b8b3f76cf12",
+      "description_hash": "sha256:600f43443a00f5b36ccd3276b086dd99327007c6817273a616838e87bb5ad039"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.TechnologyAdapter#get(Long)": {
+      "code_hash": "sha256:60ce3384f103b8ffd2892e0a0ee3743e000e6975744a6f9e2de2dcd8ce59ec32",
+      "description_hash": "sha256:35631c2633ffaf0522b94154dcbcbe00cd38d7d0148b2fdfd58d30a7df69274b"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.TechnologyAdapter#getAll(ListFilter)": {
+      "code_hash": "sha256:7dd614c74bba7d5ea4bb2adb67279bd8a1280ea05324f5d7813b48552e14ee99",
+      "description_hash": "sha256:664af65af693759d6fc747ab79022fbc9e3d799426284ec588cda9cc02acb7e6"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.TechnologyAdapter#put(Technology)": {
+      "code_hash": "sha256:7d1631ad8b68bd6f0470addafe5cd6bb0eabf5af2775686bcf1481395dfe5beb",
+      "description_hash": "sha256:1c94cdc07441e6392eecdbca5b7c43144e9f24039f598a7601fbd4b7683f3392"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserAdapter#get(long)": {
+      "code_hash": "sha256:7269a8dfbdeb3761ad384db5b5e44a874ba7667f9aaf6fbe93956e3bd11d2345",
+      "description_hash": "sha256:c4b77310dcce42ee27366c24f7ee3debd5c537275b381342f34439cf354b6a4f"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserAdapter#loadUserByEmail(String)": {
+      "code_hash": "sha256:1c939caccd940abd8b07a534bbbc01e1a9bde76c1a5688272375404bdb239ce0",
+      "description_hash": "sha256:327b766cf4511fa252e34a7e1ee7a6d5541acdec961e8f4ed4bcb78d106afd06"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserAdapter#put(User)": {
+      "code_hash": "sha256:ab4872433669b18b7d79606022787040f593e3c904ea364b53a7e1d485321f4a",
+      "description_hash": "sha256:a878e089c9fa26551c82ad0b1cb85a7e6761d6a8c7767bdb723737488dc317ca"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserAnswerAdapter#getAllByFeedbackId(Long)": {
+      "code_hash": "sha256:c1404adc9dff10372a18610eb75aa9de8be21aef8618b5be5d5079a9f72ae21f",
+      "description_hash": "sha256:41fb645101b9c5f4b51dac978ae96165577c5f0d0dcdc95dee525aa832599d7a"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserAnswerAdapter#put(UserAnswer)": {
+      "code_hash": "sha256:b610649fbb1e2ba7a8c360d4ce73215a3e83df78befa2dd9c52461beba0b452d",
+      "description_hash": "sha256:52f54f9e15a651c74eecf80ad1a28383b582c94e4070c2d68b3e50372ef16687"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserPermissionsAdapter#findByCode(String)": {
+      "code_hash": "sha256:ce6f92564509cea64785fce5beb6e8293462740cbb58ff09394ece0e54af0428",
+      "description_hash": "sha256:b647fb5eb761c13ca91c9e7ee9d6648fd4731af1e62516575ffb84aeb1cb9ff8"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserPermissionsAdapter#findById(Long)": {
+      "code_hash": "sha256:e3f8d856ed3486e7e324118f748758701982b170ec5b2a43a12e195c3c631309",
+      "description_hash": "sha256:65c00d8bc86e7307c26cfba4593cfde3490f26691548f0cf9c915d00177058a4"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserPermissionsAdapter#findByRoleCode(String)": {
+      "code_hash": "sha256:60533178a4796f7f3101fc53633272d6dd0955ea282c048cc9f97e4ff8484cbc",
+      "description_hash": "sha256:4546e809a8ec868ec2f87743012a8329e084dc78c14c12b3af260832c84d49cf"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserPermissionsAdapter#getAll(ListFilter)": {
+      "code_hash": "sha256:a60f72e949a57214b5beed23843311c2098540a185ede30a5fe2e783af85321d",
+      "description_hash": "sha256:d89bf33ce81486472de7d17b9b17d85242556d1a98e29a956383387de63135d2"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserRolesAdapter#findByCode(String)": {
+      "code_hash": "sha256:801ac1476c62cd0632b8873bba44679f560791f51dd881c81c38cbddae1b1255",
+      "description_hash": "sha256:76aa20d1c4be3beb9f684b86b34904e61e8050caef0d21c254ff9ec99db3d233"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserRolesAdapter#findById(Long)": {
+      "code_hash": "sha256:18f15f24e987cb7bf4146f10b4ead1fd723a7368f8deb9ca7f9ad55fef2fdf90",
+      "description_hash": "sha256:6b2a5261b9e6bbab9e71b6fc477cce027613e100157b38904f814c7b2fc494f8"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserRolesAdapter#getAll(ListFilter)": {
+      "code_hash": "sha256:b8d156c368a5a0f581ad41b6ef2cfc2b863c89cd3e974bdb61da7b8815c48039",
+      "description_hash": "sha256:3b0ea624c9907674e5d167c034d5d9a85eda095097a3c600aa7bcdc975d343dc"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UserRolesAdapter#getSimpleUserRole()": {
+      "code_hash": "sha256:881443ac1abfaf3fb4c8f98253d452c3f0847ee7ffc5a0750c48d6b00dd7834e",
+      "description_hash": "sha256:72adf4701ec808096751f24982a1942b1b5130828b260127a2852b20fc036ca0"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UsersStatisticsAdapter#get(Long)": {
+      "code_hash": "sha256:54430087454d0830b7a540adc93c11e99f048c572e7a3f0ea3fba4efe6008d6d",
+      "description_hash": "sha256:bb74b9dfadbb0f5c3d57a793dce3eab3543d4742aac079afee8c9b845b58c7a5"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UsersStatisticsAdapter#getAll(ListFilter)": {
+      "code_hash": "sha256:1f48a54af21e30c747f78584e19f8747c9f526ef8dd22f3bf1d44c7c93b9ac1e",
+      "description_hash": "sha256:747e5c239b6a3c9958528e086e2662bae47d7c00bb0704d2df42ad4ce6a24884"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UsersStatisticsAdapter#save(UserStatistics)": {
+      "code_hash": "sha256:78af952b4133c8db605e88f92b0ce53dad010914b6dd4a20d75460e3753463b6",
+      "description_hash": "sha256:0c8a72c388e5beea7e683055d6392ee1e29137efb9aed8c5b22a178ed4413222"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UsersTechnologyStatisticsAdapter#getAll(ListFilter)": {
+      "code_hash": "sha256:f04ef1e4831ade5b3062291f9da0e233e6a4ef4aba1a51536d19bc3f9ca764bb",
+      "description_hash": "sha256:b4fba8bef82d05c8ea5bfc3013e49190a6567c7f27bd8a5a1b100044d17139f1"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UsersTechnologyStatisticsAdapter#getById(Long)": {
+      "code_hash": "sha256:b923cc605ccb7d4127483cafe2144cf0dcb90e70e61d73c90707ef9e61f1aed3",
+      "description_hash": "sha256:00d1090ed6a150099b7dd8c0a6c72bbece684f38ba74b2c5b60be7da05439907"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.UsersTechnologyStatisticsAdapter#save(UserTechnologyStatistics)": {
+      "code_hash": "sha256:97ff33c26acc3a278b635145a0685c465f72e816583bcbb380658af3e7077c40",
+      "description_hash": "sha256:e2d1feb84a6702002f313f422df93f05cfb22679b90eb9d8ddc94e611fec470f"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.VerificationTokensAdapter#getUserVerificationToken(String)": {
+      "code_hash": "sha256:f11a5a437fdaee0e23175ff7158039e8c5b41f7728af6bad63eb0b90d3c05f3c",
+      "description_hash": "sha256:9e8f0643635b5e9d0fb9a46f46fccdf77f8b3a14332392b76289c7abbc95e74d"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.adapters.VerificationTokensAdapter#save(VerificationToken)": {
+      "code_hash": "sha256:1465702eaa0991a221d16b67b4bec155ef93de911792d7df091dea7dad0fa5e5",
+      "description_hash": "sha256:6cfe64592a943af262e87ff28c9ebb006290f81eac6c27813ee295deee59c094"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.criteria.GenericSpecification#<init>(SearchCriteria,Class<?>)": {
+      "code_hash": "sha256:3b4e298c057aa267fd58a439383ef71a9bd0201ef3b0bbea2519faefbe1001db",
+      "description_hash": "sha256:7812c1ab53762f96b878b2420eb4fd04e6f2543d771f544852f328fa61d60c8c"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.criteria.GenericSpecification#getAllFields(Class<?>)": {
+      "code_hash": "sha256:df3b1cfebea14745f40da39606169b4a0bb72adae9c35a3769550481995dc7dd",
+      "description_hash": "sha256:8a37d25f1e3888df0808d2035cc0af29b4084a98ef05974cc5eaa14a96c3bc1c"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.criteria.GenericSpecification#getPath(Root<T>)": {
+      "code_hash": "sha256:7424e32a7b4f9c86cc28a6f2a3d9a308bc20f8c40ef91d937544618f78e27063",
+      "description_hash": "sha256:fdd2ea92ad53de2740b9579a7b184b20203cd2d2bc5c33acbb07aad1b3e9313c"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.criteria.GenericSpecification#getValue()": {
+      "code_hash": "sha256:6010a35397562c50312217d0dfebcfca353897ca21bf3406609c7836dfe2f288",
+      "description_hash": "sha256:f15f014d79da63ec828de75942831161c49f0c50c3f165990d1f66c9ebd930d7"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.criteria.GenericSpecification#searchField(String)": {
+      "code_hash": "sha256:5ae5b95523687c3afba5f4c44d505640a91d0cba927313b1e48072923598bb77",
+      "description_hash": "sha256:933a2d6c8e57b153c9940ac7d8ab9b9315118df2e956e28fca378c55a2b6bfbe"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.criteria.GenericSpecification#searchField(String,Class<?>)": {
+      "code_hash": "sha256:da7993705aa03e14470823c7615d4988e4afa8b98a4d020651ba40755ed90c7b",
+      "description_hash": "sha256:9b2a720e3237b07b20d2d313806fe2275fe0d355ce32ddf576c6454f5206d988"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.criteria.GenericSpecification#toPredicate(Root<T>,CriteriaQuery<?>,CriteriaBuilder)": {
+      "code_hash": "sha256:88eae3da458c93328227efa46569fa63dee8310039e35cfdb9cd5ee1acc0018f",
+      "description_hash": "sha256:c4af21ea7b53c7a3be886b5b1e5d544ede198ce096bdf4bb31972a904a4ae6c9"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.criteria.GenericSpecificationsBuilder#build()": {
+      "code_hash": "sha256:6cb13eb3a1b74862fc96c24e926301eba4e14f2ed5553b153c1d42cb5aa1171e",
+      "description_hash": "sha256:5ee7243329bc221f37412cb1fe946edc12911ffee2a9747abad00681327a4781"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.criteria.GenericSpecificationsBuilder#getSpecification(Map.Entry<String,List<SearchCriteria>>)": {
+      "code_hash": "sha256:25009f65185c061691fd6d64dfd38dad92aeb209e9a57a07d01a06f2c456e41c",
+      "description_hash": "sha256:17cf325cc8374ead51094dc3b5e6b9b088b402a84ac7f44cc36c989bcd4b56ad"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.criteria.GenericSpecificationsBuilder#isRestriction(String)": {
+      "code_hash": "sha256:d66a942ed96b28ee166a0df6fdd3fed9f94656e9cfba0facdf12e3a682afede8",
+      "description_hash": "sha256:bf6d9dd71b2fc303667cf5602be1611b32870bcbd05e211f6c149abf4813aa40"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.BaseModelMapper#toEntity(M)": {
+      "code_hash": "sha256:769ec9c50db954933986ed080da1d607255c7a9827ffdd09decf11ac99e85cf4",
+      "description_hash": "sha256:3b83a87d34ca5d67581bda090323a7eb2cdf25ce1b234e29928105e662297847"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.BaseModelMapper#toEntityList(List<M>)": {
+      "code_hash": "sha256:7c908041fe6e24f2fe6275a5799a27e90dcc79ae8dec2a910a4d5fcef380c0df",
+      "description_hash": "sha256:4622f374bc2ed0d95d3a9812426ffe8e68ba35034603fe8a687e99f0bf451326"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.BaseModelMapper#toModel(E)": {
+      "code_hash": "sha256:5aae8e4e2ca7ba7dd55a5e0a53da70fd701bb810f91125f667dc1541c9cbacd7",
+      "description_hash": "sha256:b74d7da8f3328bceb1e8d2e13310a470c5e65d17380e72530cdb40e6b98309ce"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.FeedbackModelMapper#toEntity(FeedbackModel)": {
+      "code_hash": "sha256:ca9bdb9affeea72557880ba2931aa703c77de52d47eaf33d4ebc7dbe2ba714cd",
+      "description_hash": "sha256:90a468d9c6bdbf3ac1457721af00c70154739f423ffbdb6860f2edcf1ff4e10e"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.FeedbackModelMapper#toModel(Feedback)": {
+      "code_hash": "sha256:6d9b0948854dd8fc9a5aaee141794739bd50409416befcf518db4ab005ba4113",
+      "description_hash": "sha256:46d64ea3c71fc05a9cf68d62752da12d835da1743fa3388d8af8f173798afb42"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.OneToOneModelMapper#toEntity(OneToOneModel)": {
+      "code_hash": "sha256:f282f380ed902986e312c3818117c8d35005b24e369872cba625d1b01d7b7c59",
+      "description_hash": "sha256:4e2a2a1f1a2132574121cc8f9138c854cafc0803a3d0c186b48ec4b98d0bf6c6"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.OneToOneModelMapper#toModel(OneToOne)": {
+      "code_hash": "sha256:17e29133b0ed18fe916c7edb2905dba21f95e9dd34bfd4a54aa6530b6610522b",
+      "description_hash": "sha256:47e59a1b08c311bdd50787b38b84089c24610f37421aa8a1207e2913ec93bbeb"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.QuestionsModelMapper#toEntity(QuestionModel)": {
+      "code_hash": "sha256:478ce828a7e808596d7c306028a0e96ca8d1181396dd6bbc6b643d019b8990ce",
+      "description_hash": "sha256:57431bf16bd6c31c49967a23114fd3c44eda8865eedcf8139fe099b93c65446c"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.QuestionsModelMapper#toModel(Question)": {
+      "code_hash": "sha256:9ba60e089bf5e8e96582eac94dd8c6412bb9a2fab0a86d91dbff6ebc3d9d3417",
+      "description_hash": "sha256:4ac99996d53427bdaabfd2ff14c8ef4ba740f1ed37450cceba2f38ae5b4bbcc1"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.TechnologyModelMapper#toEntity(TechnologyModel)": {
+      "code_hash": "sha256:903fa9c42bbc6defaa3865ee474be2d01d53decbd39325172cf7b83e3611bd60",
+      "description_hash": "sha256:64c86b241f1c12682942f72a6f3aa505f7ef2cb9b75600bc2d7c013738448ee9"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.TechnologyModelMapper#toModel(Technology)": {
+      "code_hash": "sha256:4ac755b08f8f48f4e12b61ead0bec04b25b1cda5e423e74c4bb49764a30c2ac3",
+      "description_hash": "sha256:62f3eea6ce8501f5a440d4316eb85d0d87fa93934bcc691da1070c97de749b4f"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.UserAnswerModelMapper#toEntity(UserAnswerModel)": {
+      "code_hash": "sha256:05d99e4a216f24b6d418e97aebd81a83133166c6f5e752989e0a2f505244a80e",
+      "description_hash": "sha256:25a32ab0f46bd59e1526f94c8c97a1532b386d93910d0329b4dbccdb517e8211"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.UserAnswerModelMapper#toModel(UserAnswer)": {
+      "code_hash": "sha256:20bd978b429786605a248e1d5666202e54ed76ff1a241a33672921160d71a78b",
+      "description_hash": "sha256:a00cf1af0703b44026b0c6337bfd15130309aa3fcdeea6bf06fd5028962b11de"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.UserModelMapper#toEntity(UserModel)": {
+      "code_hash": "sha256:b13377a42c9d119d81ee1f88aa4c23a9a9df813198fea3d8be19c9eb82cef525",
+      "description_hash": "sha256:0422ad23cfeb0a242d6b688a2e497b63a57d4cdbd32f11c38fa2295a237c9ac8"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.UserModelMapper#toModel(User)": {
+      "code_hash": "sha256:f0d36ca5a6a917e634d98ad98ccb2b407bee9e0909ab61a721f32a59d5e7db38",
+      "description_hash": "sha256:b6c3da864685d43efb75c298e583d50b2a70d5929c0806039c11ed95ac430625"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.UserPermissionModelMapper#toEntity(Set<UserPermissionModel>)": {
+      "code_hash": "sha256:81c7ecc828ecf99198af6ccb4a471fa9aceba4d47ef08b2e6a02b8a3294df39e",
+      "description_hash": "sha256:a2eece1c99bdc9bb6915f9f235fe3937c46d3c0388c01b27593875be46074572"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.UserPermissionModelMapper#toEntity(UserPermissionModel)": {
+      "code_hash": "sha256:66565d3128ea3d89933f0148cdbe12951b4b8d012d7027e77251f0ebef9e8c84",
+      "description_hash": "sha256:555ed005b96b81d364aa0e1cf274058b988fb9a7b7bd7884abee75e32c6bec38"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.UserRoleModelMapper#toEntity(Set<UserRoleModel>)": {
+      "code_hash": "sha256:c6f1c6198982085de9bb07c68bf871afef0644a0c7b0a5d432b14556164aac70",
+      "description_hash": "sha256:eed4d24203487a33dd0bc24a425b4902ba38e69ebf8b87d44276de3f6423918a"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.UserRoleModelMapper#toModel(UserRole)": {
+      "code_hash": "sha256:76b5d5bedd34d957be9fa8a0c2e1d42e0560f9999a5cc2abaa1d927fb3d0030b",
+      "description_hash": "sha256:d68d703f2e7923243fe0a74ae5af2e6898a0a52fbd0e88f93978b9ed0c03bb2e"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.UsersTechnologyStatisticsModelMapper#toEntity(UserTechnologyStatisticsModel)": {
+      "code_hash": "sha256:02cd46e74bb8cb34137c20aa0a602440d312b0a2211981946edf3c7a42f6c768",
+      "description_hash": "sha256:f0dc12a835150c051e12817616a4d555574e58911076e3fd0372e62c0a1c983c"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.UsersTechnologyStatisticsModelMapper#toModel(UserTechnologyStatistics)": {
+      "code_hash": "sha256:fc5dec0a1ca752f777e75842a2f3113d7ae4d379775555af1adfb275604b49d2",
+      "description_hash": "sha256:9faee12dd1e4b764cb3782505c89407e5882377d149064af38c9d42755b41689"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.VerificationTokenMapper#toEntity(VerificationTokenModel)": {
+      "code_hash": "sha256:028f29e64976aba5e60b0a530af83ae3b66eaeb6737978b2cbba3893afd82e0f",
+      "description_hash": "sha256:68917a3694f6f639245ceea63140cade46802214259cb853158515e5a5821180"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.VerificationTokenMapper#toModel(VerificationToken)": {
+      "code_hash": "sha256:d8c1789dfa500c1b2fcf1c77874f0840b70ea08a06a737a046c5bfc99b389f3e",
+      "description_hash": "sha256:7a6367c745c177cb6fda10f1e58c2846b32b4883714e934badea570603253f3c"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.mappers.VerificationTokenMapper#toVerificationToken(Long,String)": {
+      "code_hash": "sha256:10681432f2a594ad8f153c51e670102bb070de76ca761b5a355b5d4901e64359",
+      "description_hash": "sha256:879db05b66fe3e674ee7cb217e8815213dd1724c96efb9cb09b3627aabe7ab0e"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.FeedbackRepository#getByOneToOneIdAndAuthorId(long,long)": {
+      "code_hash": "sha256:cc8682e0b30ddba680e604749d5017783193b08882e9737f458461a8be4e9d83",
+      "description_hash": "sha256:18f7a09ce43111ab3e9a56aa7bb1e3d45141789bba7889e987451aa3a66bd1b4"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.FeedbackRepository#getByOneToOneIdAndRecipientId(Long,Long)": {
+      "code_hash": "sha256:1fb0ab1cb783eff358f4d38559313ea0091a6505bad1cb27added1179ffdc8cb",
+      "description_hash": "sha256:982bd24a4faf78b26373b1accbada6afa72a599ad451d4d0b2f9de6c0a10f372"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.OneToOneRepository#countByOpponentId(Long)": {
+      "code_hash": "sha256:8f5beac2fe9263346de826bbd573bb80b1302d95aa073be5c334c112da86a9d6",
+      "description_hash": "sha256:cfaf96705c0080212e3af988ee539de56833e84eb12209431df085df49321441"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.OneToOneRepository#findAll(Specification<OneToOneModel>,Pageable)": {
+      "code_hash": "sha256:ae01b1d6bc6f7c7ef961dab39efa35ba5bdc070b2ab50d13c286771cc32f00cf",
+      "description_hash": "sha256:8a921fd5eaab091132556f2768a581734b44cfde9158cd06126a2244dbac507a"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.OneToOneRepository#findAllByInitiatorIdAndStatusId(Long,Integer)": {
+      "code_hash": "sha256:0b76e0b50c185221614d89c57cdce3d401517069209f38b66e985eb73b3dc144",
+      "description_hash": "sha256:d8f02619df2f6c335d8c6b5f538a25104f769e4306bdea356f24afa93e94f588"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.OneToOneRepository#findAllByInitiatorIdOrOpponentId(Long,Long)": {
+      "code_hash": "sha256:ba07e7ae43f7d3a038a652c51de969d78d090b47b9d18aec8fc5421a0dd2ac29",
+      "description_hash": "sha256:d65c04b5acc8cfe0788911be27429e49613540ca837b3f0e3a0c407dd406d581"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.OneToOneRepository#findAllByStatusIdOrderByDateTimeAsc(Integer)": {
+      "code_hash": "sha256:4521dc9e27bd3234a6cf4861044bfab9369543a91944598914d73d1bcb75088d",
+      "description_hash": "sha256:2bbdea46c4363d492042ac62e2920f50b7e59f068fbb3e6794e6aff77dd10cf5"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.QuestionsRepository#findAll(Specification<QuestionModel>,Pageable)": {
+      "code_hash": "sha256:a95fc77d03c6d978004d3664b7cddbb8acf238787264ec0f3601a7abcfe07ea3",
+      "description_hash": "sha256:c140832795d7d643ac1b2fa7fcacd6b6783d879edb1f1689d2ea8956aaf0b351"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.QuestionsRepository#findAllByUserId(Long)": {
+      "code_hash": "sha256:e2fa1091c9b3cd9b8484142dc3a00ccfd0ebe1c06e15ef96fad1426f1cc29b21",
+      "description_hash": "sha256:015b716d83a663a7cba10ddc0087ffcd583a6a4edca602038345453c0c7c327a"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.TechnologyRepository#findAll(Specification<TechnologyModel>,Pageable)": {
+      "code_hash": "sha256:c72ab318488226f56274e73e6b144f7bbd5efdf6fb1a3f95668956731e0f74cf",
+      "description_hash": "sha256:c526d773fc6bebf22be8fd3923d7df9c032e7856f28a80ef79a8da5996a5e7d8"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.TechnologyRepository#findById(Long)": {
+      "code_hash": "sha256:d741ca799240b4b2fd8597e91403c3f01f111ab0852d1945e6ed9d8f277d0403",
+      "description_hash": "sha256:a21c09b12ff925c97cf7bd9ff3d47ae147e5efbb0d909665d01cd50579be7a40"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UserAnswerRepository#getAllByFeedbackId(Long)": {
+      "code_hash": "sha256:b2382605142db935b26735f7890f813e28da7da47d91e185ecac29d3de35d8d9",
+      "description_hash": "sha256:acf9ab05c31a96e158b2f539386f7c41ffa7032fd08bf946751a503cec8ad453"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UserPermissionRepository#findAll(Specification<UserPermissionModel>,Pageable)": {
+      "code_hash": "sha256:b3777cd5b5cfeefdae5398eee8e0ae3ca0948b97604bac2df1ffeb8eb449ab80",
+      "description_hash": "sha256:9e861b747bd14102e31b14156141688f45c27382e321910e0ceaf94d1715a44b"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UserPermissionRepository#findByCode(String)": {
+      "code_hash": "sha256:78763778affbb6c19a049d814d6d9881ba469ebab8448c1cc6e63132b6a1a29d",
+      "description_hash": "sha256:a6fa87de0f75c4ac6e0433885ae372cb44336a939c7e9a915624e071d8ed4f7c"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UserPermissionRepository#findByRolesCode(String)": {
+      "code_hash": "sha256:4f8db6a19589392aaba6b11dcecb04458daf68c00db6d78d01c85115cf3049f5",
+      "description_hash": "sha256:8b8b7e31d46625b4c1fed55caec9c3b07676d010618a1b164a7212242381ef97"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UserRepository#findByEmail(String)": {
+      "code_hash": "sha256:7a87f9be03c342ce2ce1d6ece79203649f0950efadf743c0a71b95adff8ae41b",
+      "description_hash": "sha256:0436614a593e295c970e01d06411b5d713d25a9c325c7669d7df72a844024b04"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UserRoleRepository#findAll(Specification<UserRoleModel>,Pageable)": {
+      "code_hash": "sha256:aaa35b965ec0ae280965b674382f5ea21df03318ed8c1e65214d83656b52c462",
+      "description_hash": "sha256:535269d613a307c1b90f725e12782cccc6b0cb8e99c7bc5a9ad09115550b9c84"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UserRoleRepository#findByCode(String)": {
+      "code_hash": "sha256:89209948e130221317848815f406771ac55f0a8ffbe9e2372f026432fc1f4c92",
+      "description_hash": "sha256:6e0b1f716572797fabdb3b979b0d06ee5dfefcfa0dc915c66ec0a0e036595d67"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UsersStatisticsRepository#findAll(Specification<UsersStatisticsModel>,Pageable)": {
+      "code_hash": "sha256:7d42503acd2a3de557c8046945de928a21f31d8fff0e46831268964e3a4a01cf",
+      "description_hash": "sha256:3e2624b4b2c953ab56b5b85faf746357bcea900ff2ed38169341e7cbf0a809ba"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UsersStatisticsRepository#findByUserId(Long)": {
+      "code_hash": "sha256:eb4e0a029879a5a1c9b5a6208d8ddf741d79cd55021a295bc461f998ac7aa233",
+      "description_hash": "sha256:3c649078567c833ef5325811506cf82904d0b72ee25bfe8c69313cbeec9e78ac"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UsersTechnologyStatisticsRepository#findAll(Specification<UserTechnologyStatisticsModel>,Pageable)": {
+      "code_hash": "sha256:539eb6bcc6fab0706ea771b218dc0840c21e9f581aa9911b783bacf84c7eab96",
+      "description_hash": "sha256:8fc13594bfee6c5016b86ff8665885004093b2feca8dabbe6faea656d508048f"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.UsersTechnologyStatisticsRepository#findAllByUserStatisticsId(Long)": {
+      "code_hash": "sha256:66f6edd86b43e029b4e46c7c6c4d3411bf4d0a8bdf62da3dc413e6c9103bd664",
+      "description_hash": "sha256:ff11eba6a57fd869580cc694fdb57f25a7ac854612c6fc7957f52076bdbfec4a"
+    },
+    "java:com.example.onetoone.inrastructure.output.data.repositories.VerificationTokenRepository#getUserVerificationToken(String)": {
+      "code_hash": "sha256:cb9a90b30d3158ab98392a9afa0c02c190cb351c49215c6de584acb641183f9c",
+      "description_hash": "sha256:46f12ea6043b9125ea37e15c5b7f71e005022e68bfb9a3d5c3295b4f955abba4"
+    },
+    "java:com.example.onetoone.inrastructure.output.email.MailSenderService#send(SimpleMailMessage)": {
+      "code_hash": "sha256:5f7c1497326793f2a0d347a9fe2067a104366adb6f40be92a7aa04106466f5b2",
+      "description_hash": "sha256:947dbf81bc4d7941de4d217225b763f3be35e67bc79e6a2af1a33906892e7d46"
+    },
+    "java:com.example.onetoone.inrastructure.output.email.MailSenderServiceImpl#send(SimpleMailMessage)": {
+      "code_hash": "sha256:cc20810895b0b786436348f35b631bb7883a32b079bab1f1c384a6e3a071c0ba",
+      "description_hash": "sha256:6625628cb534fd7479cd5535b95773afc5e550577d5a34da5e35236fcf3c7954"
+    },
+    "java:com.example.onetoone.inrastructure.output.producers.kafka.KafkaGatewayImpl#sendUserAnswerEvent(UserAnswerEvent)": {
+      "code_hash": "sha256:bf5e54dd8481536f8f1dca68ca5d47c4b74a3ee417a3468501249947855f5980",
+      "description_hash": "sha256:25b332f9e4ded19da6d6e3521bb5f819ad8770cb8daa839516e2913503af8b37"
+    },
+    "java:com.example.onetoone.inrastructure.service.verification.VerificationService#confirmationUserRegistration(String)": {
+      "code_hash": "sha256:e2ab455df16bbb664bfbdee130cb489f0d79047d667911cd962c8ddd14931b8d",
+      "description_hash": "sha256:f92a6d4b6ce7a9cd71900c5cc2059594c9909076e79608bb8d68aeb02fdee59d"
+    },
+    "java:com.example.onetoone.inrastructure.service.verification.VerificationService#createVerificationToken(Long,String)": {
+      "code_hash": "sha256:54880b562fa80c12a6c7650823fcd81457b9acc276ad7d678280ff9c3bc75eb8",
+      "description_hash": "sha256:a9d162f7ea417948c21349d74338f7f5624756d0f8361acdab63da163c9bcd6c"
+    },
+    "java:com.example.onetoone.inrastructure.service.verification.VerificationServiceImpl#confirmationUserRegistration(String)": {
+      "code_hash": "sha256:297f3f40cfda27f7c8578bef67d4361ba25c12a6d962ee3e65846c4bf0b0d392",
+      "description_hash": "sha256:308488492ba4e1a59344165eb48c69212b0bb7bd238d875ff0bd09c4d9be72c8"
+    },
+    "java:com.example.onetoone.inrastructure.service.verification.VerificationServiceImpl#createVerificationToken(Long,String)": {
+      "code_hash": "sha256:f806b1f8a67c1a704ae284b77029a301867fa9ba2bfd693c445d338d0527d1df",
+      "description_hash": "sha256:45f011004cf4ba9b49c19a18ed84cb3d88d9c692cd2228411ddea717455ba3a6"
+    },
+    "java:com.example.onetoone.inrastructure.service.verification.VerificationServiceImpl#getVerificationToken(String)": {
+      "code_hash": "sha256:d4f9aa57a81d2d06caf43c146dbff1f08a839defaf849f84ee62d9d36f165790",
+      "description_hash": "sha256:6bbfad47fecb69eb3373c1a56e700237af9536564c2667ef651081a74a5db525"
+    },
+    "java:com.example.onetoone.core.one_to_one.OneToOneMapper#toEntity(CreateOneToOneCommand,User,Technology)": {
+      "code_hash": "sha256:6667b422bac9019626e230bec17c1b9369a5fc4af0643a7fc15559f31d60c7b0",
+      "description_hash": "sha256:def650878c79213bc076a385e35a640ac49a9825e7791b5e257aad011e6391c8"
+    },
+    "java:com.example.onetoone.core.one_to_one.OneToOneMapper#toResult(OneToOne)": {
+      "code_hash": "sha256:29ae82114c93a77967a5df5f2057bf14522f25a6921f4e09520e9f7fea557477",
+      "description_hash": "sha256:7652bdacfbc128f2eeeb254bcfb12dbb93d8068f986adcec142a97deaf174ead"
+    },
+    "java:com.example.onetoone.core.one_to_one.OneToOneMapper#updateEntity(OneToOne,UpdateOneToOneCommand,Technology)": {
+      "code_hash": "sha256:43d2a931247dbd1c72d9fdcb05e03356989245507f99b55757860b698983c7a6",
+      "description_hash": "sha256:f8bb35d8e088896bf26a34f78ceed2db7944c307e24532708c79d300ff4df8e3"
+    },
+    "java:com.example.onetoone.core.one_to_one.entities.OneToOne#validate(long)": {
+      "code_hash": "sha256:463049fdfaf1a620405b4d1fe0105d25b02d471aa985dd907e904749a1fffd2e",
+      "description_hash": "sha256:809e4599a955ac9a309dac617034958f923ddd865b4952db8c43b5c823258fb7"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.AcceptOneToOneInteractor#execute(AcceptOneToOneCommand)": {
+      "code_hash": "sha256:2609666ed62d45a21ce545cd45ca259b14284aa16e08ee753a8c0e3b7605e41a",
+      "description_hash": "sha256:3dc8ae418582d898c57b4438bdfa9ed734549592ad74e0f13078b4862d09d675"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.CloseOneToOneInteractor#execute(CloseOneToOneCommand)": {
+      "code_hash": "sha256:75b9a17c27c01e6756dc9cbe366238ac8a6fa8a2e17fbea99b435317193c762e",
+      "description_hash": "sha256:3346591709d720434f939ba462197830dd3c5dacd70da9c10fffca1fbb804177"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.CreateOneToOneInteractor#execute(CreateOneToOneCommand)": {
+      "code_hash": "sha256:e032ba4fdb451bca3cede03f943c6ae1ff20b749bb1378f003e7b7598dde8efa",
+      "description_hash": "sha256:1e5ab4d7eb0dc099e4cc393b03df6efb82fc2f7bbc3a555a21aa1de7d12e7805"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.DeleteOneToOneInteractor#execute(DeleteOneToOneCommand)": {
+      "code_hash": "sha256:0183899eac039a47a4c82db21f00bcccff9d57d516869b5f2e2bff6e82323a0d",
+      "description_hash": "sha256:adeb7409bc515e94c6afdc4ef67d6a7f78739dd6d38423130cf042c7b62f9f01"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.GetAllUserOneToOneInteractor#execute(GetAllUserOneToOneCommand)": {
+      "code_hash": "sha256:509e58e396bb8c1196a920c14e60be122705f0c345f08720ba2ae79b0a0c17e7",
+      "description_hash": "sha256:72b97935a64d031120fa88eee6c6d0733057b551fe27125e677f918ac7cccde6"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.GetOneToOneInteractor#execute(GetOneToOneCommand)": {
+      "code_hash": "sha256:a7fdf638d6e05d0331f59fd7635c04c5d6b108f1d6708304b15f011d390a5f22",
+      "description_hash": "sha256:3eb89dde615f6d7c55117266c765c67c6ffe40db5887b2e77c4c565de178f7f0"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.GetOneToOneListInteractor#execute(GetFilteredAndSortedOneToOneListCommand)": {
+      "code_hash": "sha256:f87dbfcacdb4d0be6ce1c8a4193402e7f88ecffe38910526bf9c5c6ad9f3594f",
+      "description_hash": "sha256:08e34f19cff75b948b20458343a53b5589658bdc9833d32096591610f975a425"
+    },
+    "java:com.example.onetoone.core.one_to_one.interactors.UpdateOneToOneInteractor#execute(UpdateOneToOneCommand)": {
+      "code_hash": "sha256:3d529e074d41341c01f943084c51f2881e24e642f2daaef0c19f883acf617a98",
+      "description_hash": "sha256:a1b11f657c8ba6fe5571c54cc9bac973cfd58c6dc3a6bd89f0d07509ed3b902a"
+    },
+    "java:com.example.onetoone.OneToOneApplication#main(String[])": {
+      "code_hash": "sha256:3ec59eaa929e628736576104294b239462436826e6a230ded889395afb89c505",
+      "description_hash": "sha256:dafc2971d3ded4f6c633ba463b7ca56304ab85687c7706e1dfc7083ffab3b8d9"
+    },
+    "java:com.example.onetoone.presentation.AuthorizationController#oneTimeAuthorization(UserAuthorizationRequest)": {
+      "code_hash": "sha256:7ae34a15e75c7efaf215c0f5da6b8e75df0dd8d84d98f29668e7fe2f7d11c297",
+      "description_hash": "sha256:d09249e5314bcc6c3f0af4b172b1f8eaf18cc2a8b9fbbd546faf83a9e4a318bf"
+    },
+    "java:com.example.onetoone.presentation.AuthorizationController#refreshJwtToken(String)": {
+      "code_hash": "sha256:f1b625d34e0da9d5c8ece43600b8453bf78e2f1d6a3e9e1c7e683d5cc0ba0033",
+      "description_hash": "sha256:6cb8d09bfaef74cbc4ee56a0a9850cc15cae086906f3f922a388f792b11e0b7e"
+    },
+    "java:com.example.onetoone.presentation.ExceptionController#handleCoreExceptions(ServiceException)": {
+      "code_hash": "sha256:9a74a0cdde8ef69caf0b4fe8f812df9c0459df0dc7d91037b6625eedf23f503d",
+      "description_hash": "sha256:ee9560b89f3db6e869069837a928aa14b0b6bf930ddf35884f7892740ac844dd"
+    },
+    "java:com.example.onetoone.presentation.ExceptionController#handleValidationExceptions(MethodArgumentNotValidException)": {
+      "code_hash": "sha256:116fbd22a443f39de345cdce9db71c02cfeda259e645e728788234ee2a4aa9bf",
+      "description_hash": "sha256:b296646af87ced9a2d7028512ac061adefd749d6be8483e19b3256cfcf5efac3"
+    },
+    "java:com.example.onetoone.presentation.FeedbackController#create(CreateFeedbackRequest)": {
+      "code_hash": "sha256:7a140f7dcdb0b9bd0fa42c71336d783ae577a94d0287f9f7cec53e5a78d5b93a",
+      "description_hash": "sha256:11bc0bd1937efb91d5f380698163e580c2c4817b5ab909b2746341918ccaa2b3"
+    },
+    "java:com.example.onetoone.presentation.FeedbackController#getByOneToOneAndRecipientId(Long,Long)": {
+      "code_hash": "sha256:41319e4f468ea62a944eb3aa3c19f56fccf23b1fd2173af44aea0a5cbd4b95ad",
+      "description_hash": "sha256:5fc9a9f9946c1b8555a404651a22b24081432c0ae954dba6faf123d481c9bf45"
+    },
+    "java:com.example.onetoone.presentation.OneToOneController#accept(AcceptOneToOneRequest)": {
+      "code_hash": "sha256:def0156a30d7ee847afecadafec23214d6e364fe82c1531400179c16fd937f20",
+      "description_hash": "sha256:1ae83717d83275fe8448289caea2d582ae62cac48665157f60596adba1853ad7"
+    },
+    "java:com.example.onetoone.presentation.OneToOneController#close(long,CloseOneToOneRequest)": {
+      "code_hash": "sha256:a98adca3eac297104fe5ea4ecde4127a5fd78327e13e01666f487bf25d8bb1e6",
+      "description_hash": "sha256:4596e53940036442db46ddef1b344378ac7b75d0ecdd1fe6f26b68908a0b1561"
+    },
+    "java:com.example.onetoone.presentation.OneToOneController#create(CreateOneToOneRequest)": {
+      "code_hash": "sha256:3e3a4939ae55d495694ce95556c98d29b12e76a03a4cf43ea52a96e7195f4d9e",
+      "description_hash": "sha256:d741232aac7cec2cdf9eff543ea83484830281f2531a705d57adc8c612097c54"
+    },
+    "java:com.example.onetoone.presentation.OneToOneController#delete(long)": {
+      "code_hash": "sha256:fe39ef00a6b47aa0de3217676bc6513a2a370af3be4c776b123221ac1e974f54",
+      "description_hash": "sha256:f5e094eb3c3efa6652a4565d84bd8489b3a97540c51b9e5bd3993a63e3464b12"
+    },
+    "java:com.example.onetoone.presentation.OneToOneController#get(Long)": {
+      "code_hash": "sha256:09c52764c8e6b20cf90944a166db0a3a2894194240f2df0b2962adede9b40fde",
+      "description_hash": "sha256:d4670a851e1584645fd752de2b9dad9e2a23a9d8da2c7c3d73a19d9f436a7dbb"
+    },
+    "java:com.example.onetoone.presentation.OneToOneController#getAll(int,int,String,String)": {
+      "code_hash": "sha256:a868153a42dca6372169bee0a1c4e464f22c31a9fc3d655a83e0ecac31d5829c",
+      "description_hash": "sha256:b10ec53c3bbe51376b25b298ec3eef378a53a8e2c165fb017de78d30b6d6cab1"
+    },
+    "java:com.example.onetoone.presentation.OneToOneController#getAllUserOneToOne(Long)": {
+      "code_hash": "sha256:a9d0765d8eea1e80e01c117f8ba7ed0dc8714903bab739e9ad7ddc9adebb2517",
+      "description_hash": "sha256:023a4f4b60bf96acfab2350f61411cf3955ccf334907ff1403f18efc0de02643"
+    },
+    "java:com.example.onetoone.presentation.OneToOneController#update(UpdateOneToOneRequest)": {
+      "code_hash": "sha256:3f971b7f2b2a9292c06ae5a23bed011c16fa31d6f22a0eefddd4e9a8b018248e",
+      "description_hash": "sha256:3454ce834f1e2d51fe98d5787db7919919a33c817dcbe232508a66ba0bb61fad"
+    },
+    "java:com.example.onetoone.presentation.QuestionController#addListQuestions(Long,CreateQuestionRequest)": {
+      "code_hash": "sha256:16d73e26dda629de03c05230badaf9dac6e33995e273d0b0251e2caad6b63bfc",
+      "description_hash": "sha256:d9e4d73c34273256a6547e7314b174cce26d329dc67b8c2155237d0b214a647c"
+    },
+    "java:com.example.onetoone.presentation.QuestionController#addUserIdCriteria(long,Set<SearchCriteria>)": {
+      "code_hash": "sha256:c76e36cf5662ac0db71b0e193a12d2c30915a69d8198717a79be7ee852774a2c",
+      "description_hash": "sha256:14c7783e7ac49ca9ee10b90530bfc7a8b263210b61cb99929451b5647d091eb7"
+    },
+    "java:com.example.onetoone.presentation.QuestionController#get(Long)": {
+      "code_hash": "sha256:2dbfc1ae81e07077edc8f59a7f520866f7627c93f1fd32b96dedc764af1f565c",
+      "description_hash": "sha256:cd55daeab6482e149c772eac61645ca525fc801548935193328a1dc59f3b2f3a"
+    },
+    "java:com.example.onetoone.presentation.QuestionController#getAll(Long,int,int,String,String)": {
+      "code_hash": "sha256:01debbab946ab4c516866b680d55aaef028573047804a5d0f299f735e667c133",
+      "description_hash": "sha256:85b629fd2f4f43d6687e12d0dccbdb7065bd0a30462ba8919950ef5ae42c9abc"
+    },
+    "java:com.example.onetoone.presentation.QuestionController#update(Long,QuestionRequest)": {
+      "code_hash": "sha256:8805c346c53b181440ed7753c7c8b12828fe981c5bfa084994ac8b34239c8da6",
+      "description_hash": "sha256:c474710c3efb86df2074246db5756c57f46fed26d4f0843a3c8fdc2bdb71046b"
+    },
+    "java:com.example.onetoone.presentation.StatisticController#getAllUserStatistics(int,int,String,String)": {
+      "code_hash": "sha256:3bf6dfb88a6c8f61eea5635d15469586c87d2e52b7d799ffdf1a11c0582a83d9",
+      "description_hash": "sha256:9e09074b5838ac804712306b113b24a58cf7a2f5c2db9abb6d9bb0671e414259"
+    },
+    "java:com.example.onetoone.presentation.StatisticController#getAllUserTechnologyStatistics(int,int,String,String)": {
+      "code_hash": "sha256:4f3277d0e7e1edc471d51ce904ab4e9433ed796a218b27b9c1dfcfcb6af348ce",
+      "description_hash": "sha256:fcd0478bc6975b4c85229b1485de4899c21ea7a2af41c92d78fc8cee508f55e7"
+    },
+    "java:com.example.onetoone.presentation.StatisticController#getFullUserStatistics(Long)": {
+      "code_hash": "sha256:944f8a6e5ac924a4e13401d533b4bfaca3de3fbd11799fe914f56ebf08cc066e",
+      "description_hash": "sha256:8d6db20e7368529a5438fd31d7fe7c3d15e7815f4c8ef94998c1d473ca69c2ca"
+    },
+    "java:com.example.onetoone.presentation.StatisticController#getUserStatistics(Long)": {
+      "code_hash": "sha256:e1ce65dd0d12633fb0677b5f5cd44ed15a28e8b89628f160f4c1285570519f8e",
+      "description_hash": "sha256:0be8238d3b4f39e8e289fa94f841bf52b4105fb5c7cb6ac1ead6730bb292dba5"
+    },
+    "java:com.example.onetoone.presentation.StatisticController#getUserTechnologyStatistics(Long)": {
+      "code_hash": "sha256:e49706d57194cbb2f62e851261f7e5e05bfba23eb648d010c601a58008806c4a",
+      "description_hash": "sha256:d3c4e37d8da55e860d1b140c4a71af259cbcedfcdd257ddee76c8888b8e3e1c9"
+    },
+    "java:com.example.onetoone.presentation.TechnologyController#add(AddTechnologyRequest)": {
+      "code_hash": "sha256:2f9b405c256a397ac5d14afd1f74e7633adf6ec9be3badeeff289c3ffaca443d",
+      "description_hash": "sha256:7bf97547033532d3bb356604f31b2a5f7a777bf5e7b53df315d38783f160eb4c"
+    },
+    "java:com.example.onetoone.presentation.TechnologyController#get(Long)": {
+      "code_hash": "sha256:37b45d260b23ee633a48fa3cb9ac104da744918a272927a1ab74af2befe61f2d",
+      "description_hash": "sha256:5281094af2ac4507ad128b0009b3545be0e47e3c465272d29d88dd0ff56f119b"
+    },
+    "java:com.example.onetoone.presentation.TechnologyController#getAll(int,int,String,String)": {
+      "code_hash": "sha256:2b299d94c35d365bce55645230e0d445d8c338530c77dab2db0be8d7164e1a53",
+      "description_hash": "sha256:1361f8fb69166b421f3eed2eef0b21b488e91861c71ebaf4c8c0d61372186035"
+    },
+    "java:com.example.onetoone.presentation.UserController#confirmUserRegistration(String)": {
+      "code_hash": "sha256:65ff5e1f1bc4414280bf7cda23121ce306ebccbb00aad5c105f0c91bd5acd4fc",
+      "description_hash": "sha256:199224b31840f1be506b35a5770a1e29e39b9d95e32d63ef9be5c3c62f904a19"
+    },
+    "java:com.example.onetoone.presentation.UserController#create(CreateUserRequest)": {
+      "code_hash": "sha256:7263cdc00a66b011ab6edc86d0abd0b5dfb90e8e30e73c0b6449189d2a26fcb0",
+      "description_hash": "sha256:af55efd56bd0f9f7f4831e6c8f60b8a9f0905da3d0796c6823cc5b3a1b705b2e"
+    },
+    "java:com.example.onetoone.presentation.UserController#get(Long)": {
+      "code_hash": "sha256:0553fd29e1f84d719382289ae1edfa30d885023fbb78a316ac28cc8bd04a9d18",
+      "description_hash": "sha256:ad47288eec84d18e663ac7c356813fa45b6c38e6cfd4c9b298282457059119dd"
+    },
+    "java:com.example.onetoone.presentation.UserController#preRegistration(PreRegistrationUserRequest)": {
+      "code_hash": "sha256:38942517569741d40e4b9a490ad132d581df8f0acd76a8fcc819c6eaae0e64a1",
+      "description_hash": "sha256:8a147c0f2cce9ac6ce858f5f1cc4ec008a078b0b82bd505d9bafc8dc2eec1a48"
+    },
+    "java:com.example.onetoone.presentation.UserPermissionController#get(String)": {
+      "code_hash": "sha256:2a47e3e0c0b281e3c24f22f373dea0637dd83e440062b3a96db44b351e80e33c",
+      "description_hash": "sha256:74c999d392e3bfabb6a1869b887ee81c4710b5c9569999b3a29affe6b70dc1af"
+    },
+    "java:com.example.onetoone.presentation.UserPermissionController#getAll(int,int,String,String)": {
+      "code_hash": "sha256:f0db27f2ad794919036b6a6a99c16417380d30b5607355f6a253d1ef1b105637",
+      "description_hash": "sha256:29de09688efc5f86571c780fcd7e4179e4b95737b7646bc3768724edbb14448f"
+    },
+    "java:com.example.onetoone.presentation.UserRoleController#get(String)": {
+      "code_hash": "sha256:15214a4f83846fce7ea121ec3a98e2fa7d3f183924beeaf6c44acca8ac93f414",
+      "description_hash": "sha256:b08d9de37143f7e51e78031626d7baabd765f5cbbc561356b878b4deb827fa3b"
+    },
+    "java:com.example.onetoone.presentation.UserRoleController#getAll(int,int,String,String)": {
+      "code_hash": "sha256:c24f09b1c9643e36f96a4c52c411a9253396c87b066eb1ef4a82211a1d60d25d",
+      "description_hash": "sha256:bb9d31d8e3c22dc4f9e5bce705e97206e3821e1397ba6eb356ab4a821f042f03"
+    },
+    "java:com.example.onetoone.presentation.WebUtils#getCriteria(String)": {
+      "code_hash": "sha256:e42ab9e31596435ebdf3cc5e8e26b6648ed6ae624144b2cc05d205c29ae413d5",
+      "description_hash": "sha256:593b294a7499db76de5eff16d9c43f03dbefe49eef6bdc35b7fa37763317de4c"
+    },
+    "java:com.example.onetoone.presentation.WebUtils#getHeaders(String)": {
+      "code_hash": "sha256:137a4e49d60d64e42c386cf491d7dccee89524c107336be04aaa3b0ad81afdfa",
+      "description_hash": "sha256:d07390d0141802694858d1e0bfc9a20d48e24aa3f923959882a914793bf7655e"
+    },
+    "java:com.example.onetoone.presentation.WebUtils#getValue(String)": {
+      "code_hash": "sha256:2ea6f4974f05353e8d1833e4836c6175bd3853874b1dc5a92227e99a12a5316e",
+      "description_hash": "sha256:93f0922bc14977dffec709ce336de491bef6e2a4780ad0785bcdebd8e1323d2d"
+    },
+    "java:com.example.onetoone.presentation.mapper.BaseViewMapper#toListView(List<E>)": {
+      "code_hash": "sha256:a72e1cbf965d27dda81f27435a0d1dba83c61ed60d0bfc4a48579887d45a5c1e",
+      "description_hash": "sha256:e45095aa33194eb0abd89b43cde61478078542b6aa52b7240d9a24ba4fb310ba"
+    },
+    "java:com.example.onetoone.presentation.mapper.BaseViewMapper#toSetView(Set<E>)": {
+      "code_hash": "sha256:fafc6598c7444093b50b926826c000cad65e1036af42d24f3e10f95035a87f7b",
+      "description_hash": "sha256:b7b67ce8a3297e87554d08f21097b543eadd1d2175d8133df92780c1164523d5"
+    },
+    "java:com.example.onetoone.presentation.mapper.BaseViewMapper#toView(E)": {
+      "code_hash": "sha256:a3f54dd9b56b0e2c718439c5830214061e47e805ac30bd0b47722847e8c30968",
+      "description_hash": "sha256:cd18248dc8c261edcff1779146dbeeb1dfbb82f5e4dba4e088fec65e72a7ed06"
+    },
+    "java:com.example.onetoone.presentation.mapper.FeedbackRequestMapper#toEntity(UserAnswerRequest)": {
+      "code_hash": "sha256:dad07fde7b2a6c9f83c809c960a288df66e135504ff568c0cd1537e61bda28f5",
+      "description_hash": "sha256:90091360d79dec5ac4f852cb6a38299b71e6844429f44da17abc553e33c20678"
+    },
+    "java:com.example.onetoone.presentation.mapper.FeedbackViewMapper#setQuestions(List<UserAnswerRequestModel>)": {
+      "code_hash": "sha256:84dd130b8993ffed5ae16da35700264a34cbb1a15fa0acc73c929c70234803a8",
+      "description_hash": "sha256:b7ea22258b0c801d577556598e542075ae9f462831d725a72d368f180a51b546"
+    },
+    "java:com.example.onetoone.presentation.mapper.FeedbackViewMapper#toUserAnswerView(UserAnswerRequestModel)": {
+      "code_hash": "sha256:bad3961f2835e573f11cbdd90c2db0d3207c8ff3d37bf0a788203b7b9dbe749f",
+      "description_hash": "sha256:d5ce7c891143fd3b3e4b84f3852d3de35f19ab45b982d5d2694e3173ab094feb"
+    },
+    "java:com.example.onetoone.presentation.mapper.FeedbackViewMapper#toView(FeedbackResult)": {
+      "code_hash": "sha256:2aeab8bd6b14d239ea3c275567fcc46141fe612c8cb000d790d9cceb2098a1bc",
+      "description_hash": "sha256:97a98136cb8c0af7045df4a8600477ad619077317e9f8fa43accb9bde866dbb1"
+    },
+    "java:com.example.onetoone.presentation.mapper.FullUsersStatisticsViewMapper#toTechnologyStatisticsView(UserTechnologyStatisticsResult)": {
+      "code_hash": "sha256:e6be8b6102d6b72074341108df9a175a34f5cfe1c0976940aedc4b8dd7bda7f3",
+      "description_hash": "sha256:c45143a10a4661898b3a867a23c14563ad1b177e10b3f029cd0f1abe55292f85"
+    },
+    "java:com.example.onetoone.presentation.mapper.FullUsersStatisticsViewMapper#toView(FullUserStatisticsResult)": {
+      "code_hash": "sha256:6b5da377c24bbd2215bb1417520f76afbe6484132c654c7e7d7222f5b8bcaee6",
+      "description_hash": "sha256:38ac38fefe65f1f81965c6fd16205bfffcd33fc6a0aad68155c74aa73ba674db"
+    },
+    "java:com.example.onetoone.presentation.mapper.OneToOneViewMapper#toView(OneToOneResult)": {
+      "code_hash": "sha256:3a67adc1b1aee2a9d975be4f54631b0f9c5e846dd67faeb6318ec46fafa3fab2",
+      "description_hash": "sha256:afcb230072e309dd0005e3d777c6b0952a8bffdeeb50837faf0f99e1c06c237f"
+    },
+    "java:com.example.onetoone.presentation.mapper.QuestionViewMapper#toListView(QuestionListResult)": {
+      "code_hash": "sha256:9a4f8e7f0790b3289667b1d081400c51de920b26f4d12eb6571cb989f9a31ab3",
+      "description_hash": "sha256:92002830cfd22487c748c466e869d17624622770f78059546678ce8916685435"
+    },
+    "java:com.example.onetoone.presentation.mapper.QuestionViewMapper#toView(QuestionResult)": {
+      "code_hash": "sha256:9d21785c2c16b1c0e372ae093e49ac9d79b4eb2a0ace8d883df4ef3f40b1250d",
+      "description_hash": "sha256:00d18c34ba4dc7ed03484e7ab2b33d6db68de4a1daac948ee5dae351048b35e0"
+    },
+    "java:com.example.onetoone.presentation.mapper.TechnologyViewMapper#toView(TechnologyResult)": {
+      "code_hash": "sha256:1ccddbc1343e4fd79caac7ed2f1ac935a7df32b8790566e6b534180a3a7f55cc",
+      "description_hash": "sha256:d414be99e4fb08df1d50ee9d6dc81e59f122a716bda75a9e09759886ed854139"
+    },
+    "java:com.example.onetoone.presentation.mapper.UserViewMapper#toView(UserResult)": {
+      "code_hash": "sha256:2bb8568ab441cefcb3d88efb7fb0d26041f5dfaecb51c57e424374134b4af3c1",
+      "description_hash": "sha256:1375a5e92c68a5d93dc287d28850bc6af8483a1a4daf4c4381a81e182f61134a"
+    },
+    "java:com.example.onetoone.presentation.mapper.UserViewMapper#toViewFromPreRegistrar(PreRegistrationUserResult)": {
+      "code_hash": "sha256:c72f28e9eb9c8ba45d2e9e6271369272f062ea8a903d2de861210f22cbfa5cf4",
+      "description_hash": "sha256:95e4190c30caa92af5b3f10db53cf36ec52d20c4827a0d74607cf32a2881279f"
+    },
+    "java:com.example.onetoone.presentation.mapper.UsersStatisticsViewMapper#toView(UserStatisticsResult)": {
+      "code_hash": "sha256:13104c5c85d04c136eac02b69dedb8417c80a4b4ee963b1252f05e6bf62ef33f",
+      "description_hash": "sha256:3fa2e6d4b0b8f7c1d92f8b2d7317b468743997bfe53db52389f360c586e4eeb9"
+    },
+    "java:com.example.onetoone.presentation.view.common.ErrorModel#<init>(Integer,String)": {
+      "code_hash": "sha256:359bfbb94921841374845a86e79f1b0142c8cb4b671e742bed636e236590032d",
+      "description_hash": "sha256:42dd0b49af4dd4019fb9113388d916ee03765200fa6276aab81911638ee5b33d"
+    },
+    "java:com.example.onetoone.presentation.view.common.ErrorModel#<init>(String)": {
+      "code_hash": "sha256:22dfa07f8ce98fcc811051f051799b23f327f9e36773dfcf745af29910d1858a",
+      "description_hash": "sha256:92f0a9135ad865feeaf55b85f8124d1f72ab345eecee99998c3a1eff694b7ee4"
+    },
+    "java:com.example.onetoone.core.question.QuestionMapper#toEntity(QuestionRequest,Technology)": {
+      "code_hash": "sha256:ee7816b72ea3b4f987fa6dd6ea3e306d8fc056d21cf9e9533648732bc74eb33a",
+      "description_hash": "sha256:30e0477baee9df7c3de45563c86c7d8b2bf5b44dc9f0d29beaaef7f96dbf1b70"
+    },
+    "java:com.example.onetoone.core.question.QuestionMapper#toResult(Question)": {
+      "code_hash": "sha256:e9ab5ae90cc9a2ee7151f36f2363e28c8d722961a3967258ffd1c018635d6cc8",
+      "description_hash": "sha256:f64f4645da86b1577cc15c4573fc8e195f6e8ac342e8b08e38d5599a3bb5e65d"
+    },
+    "java:com.example.onetoone.core.question.QuestionMapper#update(Question,UpdateQuestionCommand)": {
+      "code_hash": "sha256:9a95de584e6b81b9086bcc2344fea8abd56ec2cf0d310053ec789d00a0ea2d52",
+      "description_hash": "sha256:45c16c72467f0686f789c834ed01f3959107a1d0d4eb9dd3e3f9623c0a78d629"
+    },
+    "java:com.example.onetoone.core.question.interactors.CreateQuestionInteractor#execute(CreateQuestionCommand)": {
+      "code_hash": "sha256:f7a19a63af31591d25bfe600832f5c0467822a4a6caa0b6177db172248bbd9d3",
+      "description_hash": "sha256:6a3e01a720743f14472063e8b06ec6cefc0ef9df20c50d408de7ff3203c823bd"
+    },
+    "java:com.example.onetoone.core.question.interactors.CreateQuestionInteractor#prepareData(CreateQuestionCommand)": {
+      "code_hash": "sha256:d03f9b2b4a5dc2b157f8c33da456211c94bfdb3cca2b5e3dbfacf4870feb264b",
+      "description_hash": "sha256:21a68733ab0c9d4d3d55be49a8124267c7a667654f951a4d7b4856f51e17c12b"
+    },
+    "java:com.example.onetoone.core.question.interactors.GetQuestionInteractor#execute(GetQuestionCommand)": {
+      "code_hash": "sha256:c55b49865fe835b2f358f08356997cd04389f16a465ffa9ffd45bd1ff1eeb872",
+      "description_hash": "sha256:224787a3a1e736be54242ffd6bf2ffd62fdbf857dd1a417de564ac53d8874cf2"
+    },
+    "java:com.example.onetoone.core.question.interactors.GetQuestionListInteractor#execute(GetFilteredAndSortedQuestionListCommand)": {
+      "code_hash": "sha256:aae3eee9b746a12d7ace6136f1d4ae3fb6ef9d0c7f0c9c5686e2e4cc3362681b",
+      "description_hash": "sha256:cfe2ea42f1244fdd73490cb2799e0fd14045069143d938bb3d01a8b9194abb38"
+    },
+    "java:com.example.onetoone.core.question.interactors.UpdateQuestionInteractor#execute(UpdateQuestionCommand)": {
+      "code_hash": "sha256:388d81fbeeb4363e31c9fcedeb5dd75c8f3f18139b098f39ac9b6e3cac71dfa7",
+      "description_hash": "sha256:be41bd59eeb55ef93f85c24edf6f1dd84e8d92eae5781c9020a3f29e2ccaae95"
+    },
+    "java:com.example.onetoone.core.service.command_bus.CommandBus#execute(C)": {
+      "code_hash": "sha256:400987327e88cf27e1018afee5bf68af0e257ffb2103a84e5af4f6dea5333394",
+      "description_hash": "sha256:122a88a8653eab21660f3238f2d4b6b42ff1f3a8c7d5459e510af229e0ab374c"
+    },
+    "java:com.example.onetoone.core.service.command_bus.CommandBusImpl#<init>(List<Interactor>)": {
+      "code_hash": "sha256:587ae3bc4575185a4b680e4cd7cbe8c44f8af262b79d64c8d192c911f15d757a",
+      "description_hash": "sha256:7d98903930fc48f2ca00a72ac45e136a6ce766779c48dc32d731c2bf229aeac2"
+    },
+    "java:com.example.onetoone.core.service.command_bus.CommandBusImpl#execute(C)": {
+      "code_hash": "sha256:ebfc43cb473aba0b8de803a2a327ed29ea429da4dafc13a77334dd674009eedd",
+      "description_hash": "sha256:4874a04b6af4b976db8e7dc0117dc19c12792c5d5ec290277d0a023acaf7bd46"
+    },
+    "java:com.example.onetoone.core.service.command_bus.CommandBusImpl#getInteractorCommandClass(Interactor)": {
+      "code_hash": "sha256:d6eb70f3a0a9c4b59e263258b7743d611e4e227e29ccb3d7706111932f51d639",
+      "description_hash": "sha256:3e213ac3eac1321bd1bf556e9056d9fd4057a161827be202021923a5b47481fb"
+    },
+    "java:com.example.onetoone.core.service.common.GetListInteractor#getCriteria(GetFilteredAndSortedListCommand,Supplier<Stream<SearchCriteria>>)": {
+      "code_hash": "sha256:2a0c43c68ed8b78c1c95ad95475366cc72811bed22c0abe8dbb1b439175baa85",
+      "description_hash": "sha256:a4864fa219751977fa8500ed1c8d885d480020650d04df649082ea167bcd2ea7"
+    },
+    "java:com.example.onetoone.core.service.common.GetListInteractor#getListFilter(GetFilteredAndSortedListCommand,Class<?>)": {
+      "code_hash": "sha256:043b26de977b1821411b7ad1e9b998c54b3fca3a8cf178ea64acbd034125a16c",
+      "description_hash": "sha256:ada68ccc82aefdf41cd7551a325ce763709652e2f60a5f048eea3b44ab8c5273"
+    },
+    "java:com.example.onetoone.core.service.common.GetListInteractor#getListFilter(GetFilteredAndSortedListCommand,Class<?>,Supplier<Stream<SearchCriteria>>)": {
+      "code_hash": "sha256:320a4be4cfa0bb6a53b63a49302a62b264ec9fcd3df6ef6f28ad1039c44d8976",
+      "description_hash": "sha256:f76fcc6f003140dfb98a4da614aeb9e2133ea5d3318eb9cf6fb5033fc31991fa"
+    },
+    "java:com.example.onetoone.core.service.common.Interactor#execute(T)": {
+      "code_hash": "sha256:03d5ee35caae755fb6f6d7582ffc4f99c2a909149db3bb5abaf40b225e4155c9",
+      "description_hash": "sha256:1e7de0eec6ad0d7b6a137503901dc2c5007f0615dc9f49f4c98eb83dfc0bcaad"
+    },
+    "java:com.example.onetoone.core.service.common.ListFilter#getDirection(String)": {
+      "code_hash": "sha256:b6a1d53518f7df751ce778fb477c5d6ed6d714812fb67cc9f34ce8f8ee3e9d38",
+      "description_hash": "sha256:96ac0dda8fb8b2d03c6f20d667464c0c11bb9a983415274249ff9b17a1290d91"
+    },
+    "java:com.example.onetoone.core.service.common.ListFilter#getSortBy(String)": {
+      "code_hash": "sha256:2294983e6ad71be9f89c99c22bba64ddb060f23cc56863f7d311812931a1b1be",
+      "description_hash": "sha256:4bd7765c2ca8bec739282cd88e8fd8d45c937d1ee6271a74577f3f35bbb97937"
+    },
+    "java:com.example.onetoone.core.service.common.StaticMessageSource#<init>(MessageSource)": {
+      "code_hash": "sha256:cb0bbdb23b9a6297ad75263b424f35a7c887a3d5fa924f39d77dd50b72bcce30",
+      "description_hash": "sha256:ac4d5d55b09a5ee79e9dbd5e912b8dc54f495d118510cacc19f9500d28159f64"
+    },
+    "java:com.example.onetoone.core.service.common.StaticMessageSource#getMessage(String,)": {
+      "code_hash": "sha256:5cdd23827d6d3585ab121820b1975280cc7c37ddc69d7d40e45e7149b3cfad13",
+      "description_hash": "sha256:1c6132b8bc6c4864148964c94b8182caa0ec0881e96db6acb237fd358af20286"
+    },
+    "java:com.example.onetoone.core.service.error.ServiceException#<init>(Exception,)": {
+      "code_hash": "sha256:7ac6886c02ab8995527a95e8f7eb095f98096bd38bcbef59bac6a7ecd9b033c8",
+      "description_hash": "sha256:3c161696b23a74d19334e90ef649954f693d6c5807e3ee1e9c85bcc79e65f0d2"
+    },
+    "java:com.example.onetoone.core.service.error.ServiceException#fromCode(Integer)": {
+      "code_hash": "sha256:a3bf82c8d3abb52f4f21e1342edae5f39340467d8cf378d25f8cc6252e3f138d",
+      "description_hash": "sha256:d59106bee9c2a50e3ecd12ee84c2c71a0348a0ad6823a5fdd8ae5298b6ea830b"
+    },
+    "java:com.example.onetoone.core.service.error.ServiceException#fromString(Integer)": {
+      "code_hash": "sha256:81f9c9c775d083c95aa4b265b16b6bfff3755b33792ee44a2555a9475180f27a",
+      "description_hash": "sha256:47dabe88247c111f12807a723170374c9a6af87c6d0f4ec4207a296caa3f5d15"
+    },
+    "java:com.example.onetoone.core.service.events.UserAnswerEvent#<init>(List<UserAnswer>,User)": {
+      "code_hash": "sha256:931b5d8c78b402cec092a76597d515bec22ec036a8dd737c9d620275b7acd42c",
+      "description_hash": "sha256:2448ac596353aa5ffdb76e4ebe77bf443177ed621343e29a042db1819bac6e55"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Feedbacks#get(Long)": {
+      "code_hash": "sha256:de09f3eed8f26cab77eea9be90c637aeaaef3189d304aa466e9c0ca8c756249f",
+      "description_hash": "sha256:4e304d132404bba81aed935e0769d6bb5c3cf3ee3bbc33bda53557121933dc7c"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Feedbacks#getByOneToOneIdAndAuthorId(long,long)": {
+      "code_hash": "sha256:94909ed18a2a85d9b38d1585b09de2500a3b45d93627de0bdaa549fc6abe5f89",
+      "description_hash": "sha256:989b0a08302b47fde80792200e46e6a0f870da310d80c4edda0829f2a6a64f62"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Feedbacks#getByOneToOneIdAndRecipientId(Long,Long)": {
+      "code_hash": "sha256:7eb74a520b4a6621411373caf9d34b4fa3b15cad688976e90d62fe99a478e800",
+      "description_hash": "sha256:80b557ec454045a82125705aec7fe85b6f9f6c7eb1205fbcbc72c2caae4b8796"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Feedbacks#put(Feedback)": {
+      "code_hash": "sha256:4e904911b13c6d622fb384a62d00c1a4e217a93d6fb6fe38f601e80e726a7a26",
+      "description_hash": "sha256:f2c205ce4657887a91d41f7b511666b0a2246d2e4175c7021dc4051d68ce6171"
+    },
+    "java:com.example.onetoone.core.service.interfaces.KafkaGateway#sendUserAnswerEvent(UserAnswerEvent)": {
+      "code_hash": "sha256:8ab007dfabebbd246f9782a4acc46c4489a699d33ed03b5cd0edd1b83311fd71",
+      "description_hash": "sha256:b605f3ab206f8d1a8cfb68520f3bc68c764a8dd9ca28e99e514218a1455f749f"
+    },
+    "java:com.example.onetoone.core.service.interfaces.OneToOnes#delete(OneToOne)": {
+      "code_hash": "sha256:0ce04e8dc6efdc006a2b1f5115ad865a04fcb992f4550363ffdaf6d41381254f",
+      "description_hash": "sha256:f69f1aeadb430eb2de06c9cc8c01cab3e7651407ebfa84569b1a36afc914d7d5"
+    },
+    "java:com.example.onetoone.core.service.interfaces.OneToOnes#get(long)": {
+      "code_hash": "sha256:c36933fd5de5d0e9f023a95bf3e0da8e1fa626214db5af3e8c0d2ce9c737f3be",
+      "description_hash": "sha256:1c512634aac13d56f4221581ac0ac79529f7abf40bc5260d6fe8b001eecd7ddb"
+    },
+    "java:com.example.onetoone.core.service.interfaces.OneToOnes#getAll(ListFilter)": {
+      "code_hash": "sha256:5b41209eed34779e8948c734508d6424f69c4c887f31fdf954c39518c81a3681",
+      "description_hash": "sha256:907f650f129faa6873d76fe13fe70db61599885d55137c6d67acfc15cf7dc10c"
+    },
+    "java:com.example.onetoone.core.service.interfaces.OneToOnes#getAllOpen(Integer)": {
+      "code_hash": "sha256:107391d7385402ab20f94be0846a247a5e281339089e0a1f77616ea9318ff8e7",
+      "description_hash": "sha256:b1ed2bf75dc47c25df1933c94d21dc6de297e894985431e8edd578aa013b1854"
+    },
+    "java:com.example.onetoone.core.service.interfaces.OneToOnes#getAllUserOneToOne(Long)": {
+      "code_hash": "sha256:54d6042ec0c0cea75886ce44611bbd705f4958676d50d3526f5a49018a4043b2",
+      "description_hash": "sha256:e4c6cc29b0c6ff1f64b1fd2b63d4ea140ad427f8da614e52e9a234e7c0e6beaf"
+    },
+    "java:com.example.onetoone.core.service.interfaces.OneToOnes#getAllUserOpenOneToOne(Long)": {
+      "code_hash": "sha256:5b938b7a0b01bc482dff0bd2298445a53a2a254d75152a8f868e0f203bc721b0",
+      "description_hash": "sha256:ceeeab6ac71df182fc831c2a85ef47f031aebed6cb671e7616487753b6b56db3"
+    },
+    "java:com.example.onetoone.core.service.interfaces.OneToOnes#getCountByUserId(Long)": {
+      "code_hash": "sha256:2f98cc78f01a569b5fb39fb6f22e60c2f756d43133490cde43dcd417b6dcbf6a",
+      "description_hash": "sha256:05dc143f4f0252f8596f8a27a22b4a6ecea4416113df6d0060f332855af2be41"
+    },
+    "java:com.example.onetoone.core.service.interfaces.OneToOnes#put(OneToOne)": {
+      "code_hash": "sha256:8afe89db0405696752f885a553b7a40ce45ad9a41237d5c06832113dc9d5c68d",
+      "description_hash": "sha256:5a6d948ebd81fc94a1a954d8eb2e79bf92defe5de11d2d2af1f45c7c25ef4034"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Questions#getAll(ListFilter)": {
+      "code_hash": "sha256:444ca2ef2712a174fb29dc3ee88689661e0afbc8255a508c4cfe60ff492d5f9d",
+      "description_hash": "sha256:e85bf43f16731564c2d77b06972a085e18a2218a7e5dbe14c7731032b11faf0e"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Questions#getAllByUserId(long)": {
+      "code_hash": "sha256:2a63c48ad0a29de5bac48a4011faaa60cecf4f584f2def1a2eadd6db506a883f",
+      "description_hash": "sha256:bae3795218ce1d2f5b75e3d1e760bf436a0b90e3b2307db5e6553e5653c2c069"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Questions#getById(long)": {
+      "code_hash": "sha256:3e875dd6a29e73d78374914afeab5d8f8a349690361c6d634f28508d9ec81ab0",
+      "description_hash": "sha256:b11e7380870433503c22f75e239cf18285af48c0490af1863d557f76d5c8f820"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Questions#put(Question)": {
+      "code_hash": "sha256:9e720b7e286d65c6319771e088aef861a18e6d14e7cc4d723cbf70f7b0325a0f",
+      "description_hash": "sha256:86ea982468f119efb33a4a511522f610f4a41664b9b5e68c58e2d9666fcf4b80"
+    },
+    "java:com.example.onetoone.core.service.interfaces.SecurityManager#hasPermission(String)": {
+      "code_hash": "sha256:ba3c18f046710791c655a0965f9cd10a23fd2a6561eeccc1cb65164d1156d486",
+      "description_hash": "sha256:7bc110c25f6db5a8becf229ddd3f976261271ba252140e5ca543b51f2905703c"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Technologies#get(Long)": {
+      "code_hash": "sha256:28589017566098efd6be01b9f3c654e39a4a33f28a9a77106c7733782a5cb90f",
+      "description_hash": "sha256:411547321fb80cb1e9be358dea6272f2fdbea0b5fa1b01fcc7e63c908d7abafa"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Technologies#getAll(ListFilter)": {
+      "code_hash": "sha256:1def677b2d7773c03bc0234717579448299d5f4c274203ff5d65f771f1355087",
+      "description_hash": "sha256:724cc4968a6b7c89d6644d087be5c675fe5bd77f04b4e3eda40e5ae05f1259b7"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Technologies#put(Technology)": {
+      "code_hash": "sha256:2f6799325831c21e983ab81cf64be98a70e90c2f8e6abe4319376f8a5bcbeebb",
+      "description_hash": "sha256:2472765cd66fcc6c04a878b0b8a803e53f05fe7a4f33875175566a78774c55d2"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UserAnswers#getAllByFeedbackId(Long)": {
+      "code_hash": "sha256:2ac9b5a29947504d964271e86c7d05ce3291b0de9bbfaf89f5121a66eaf06a8d",
+      "description_hash": "sha256:829b561f62720a544d3cde80628a09901a313a0d876279f16d5ea6795d94fd04"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UserAnswers#put(UserAnswer)": {
+      "code_hash": "sha256:2a880708f53194c7a043b01525f5e26ee58da79da5291e110398d175d1c61824",
+      "description_hash": "sha256:7b14c6996d262ddf5f75488f3acab17041db04305a6e4ce8f1e35c871aeec3d3"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UserPermissions#findByCode(String)": {
+      "code_hash": "sha256:79eee358b67ea3f523e3b67e8c51693a751d3553ec9199d33de7cffe1bb9d8b4",
+      "description_hash": "sha256:96ac78bdbb0f71d1c3d2dde2efa96057e486499c5ad58508876d63beeabfd32c"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UserPermissions#findById(Long)": {
+      "code_hash": "sha256:bdbcd8e50e29f41a7c289388a6f7122c637d4c8ed31d903d4f2f743ad49d6b1a",
+      "description_hash": "sha256:784f26b36d6bcf035a1478ba7ad99e3df6074a6492a916ec4a6b8fc5e84b5cba"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UserPermissions#findByRoleCode(String)": {
+      "code_hash": "sha256:663eb979ea1e37a6929ebd39a10bd1a3a4683f4ec287c6e11eed078dcf3fefea",
+      "description_hash": "sha256:29887b592be694555b1e1bd5baa473e0da529bff2e32b40cbe52981c2ebb889d"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UserPermissions#getAll(ListFilter)": {
+      "code_hash": "sha256:5086ee4f4672f5da579da4ebc5690744e0b12643d35beb08189837e55d2e106b",
+      "description_hash": "sha256:0aefdd9c67fe466cdb298d010b67f81c69eb7ac48ad477461129b10e7787d04e"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UserRoles#findByCode(String)": {
+      "code_hash": "sha256:16b0b65358d0a1814115209ce67dfddeec7ee997433f4cb1bdb6594050f50adf",
+      "description_hash": "sha256:f3cc01705617221e8348fc4843842d218a186dae0842c0f028c39d80cbb2616c"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UserRoles#findById(Long)": {
+      "code_hash": "sha256:2309176c32be8a79cdc743bf46775b9fc6a4a45569661fe8349583fd29265956",
+      "description_hash": "sha256:620dc20596ca8ce3e8c2da4c924c886c110ce28d2ca64bd69b8135fc6262de2b"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UserRoles#getAll(ListFilter)": {
+      "code_hash": "sha256:d64493ff940566c274245fbd1705f367b548edf570da1ebd7966f09978ecc5ca",
+      "description_hash": "sha256:bf4ad43567b80106ab93d8f88e8aba0c2ca71afd9511103518638f90cc66623e"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UserRoles#getSimpleUserRole()": {
+      "code_hash": "sha256:a574e2a95871ae394cb404f2941fd1ce90405cd9f2ac075329d9ad65d637f568",
+      "description_hash": "sha256:55c1cbf4be476bb66c6551e83d3cc3af648e8275a2d40f7f39650156df5bb6ce"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Users#get(long)": {
+      "code_hash": "sha256:d5266c108de8581547cb1f8672d3fbdb262a1f60d09740f7d5d8ea628ac003ae",
+      "description_hash": "sha256:3114a1531a2e1b1166447500ab20e82a8a4f59f0a95fbbaca1682c05bc3bfd32"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Users#loadUserByEmail(String)": {
+      "code_hash": "sha256:b502560289f745763ecc7bdad788ff40ba895e86925faf29d6974ae8f78b4b49",
+      "description_hash": "sha256:55c5b2c53cde0e63b56605402f9a5fc02f82c010c4a7920841d6cb2a98647baa"
+    },
+    "java:com.example.onetoone.core.service.interfaces.Users#put(User)": {
+      "code_hash": "sha256:ac2230b38654140693b5f88b6400b4a6108f6d5ede98b2f2bca9b7a902da27d8",
+      "description_hash": "sha256:04a8c3085aeebd2055ae8dc1bf9830cd2b750d9f3436cffad96b2b0fe29339a8"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UsersStatistics#get(Long)": {
+      "code_hash": "sha256:f7dde2e676c9d8f3783c77dbd97ad623a661ad404299266fcb807580dc2fe260",
+      "description_hash": "sha256:fb27cf09a38cb28a586672ab3334e4e8788f7604c4089abd243cbea2cdcd70e2"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UsersStatistics#getAll(ListFilter)": {
+      "code_hash": "sha256:9c6bf16de30f805414ce674be530c7741d53beb01711bb5615a619c0845d26c5",
+      "description_hash": "sha256:198df4eca3d701fd6d7cf45f04f82a31fd1e24224b3c2f9b0829e5a89e6336e9"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UsersStatistics#save(UserStatistics)": {
+      "code_hash": "sha256:f78b69be59ad9e5ee751ade99056c51ce893713804fe9ffb1a315471fe79f43f",
+      "description_hash": "sha256:ffa185382f900a1370c8f70f6d2618ac992663cfc516e50be635f5d74d2ce0b1"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UsersTechnologyStatistics#getAll(ListFilter)": {
+      "code_hash": "sha256:9fdf1c80ab78e49e6cc0e46b19f7845aaa5eb6863c110ada28381fe387805e5d",
+      "description_hash": "sha256:7b07908a1e4b32bdf0f4a443b8cb29f267423357d78ab189b717882061e1c672"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UsersTechnologyStatistics#getById(Long)": {
+      "code_hash": "sha256:64a602f8d4fcbf85be78bb3bf8eb4668722b272e3b1eefbd9f5323054c9f66cb",
+      "description_hash": "sha256:53c550b027dfb72ad05209b4f99c124366b5b4941936a8dacb207e904903b2a8"
+    },
+    "java:com.example.onetoone.core.service.interfaces.UsersTechnologyStatistics#save(UserTechnologyStatistics)": {
+      "code_hash": "sha256:3d4c9e7cab98e22f6761d35c89f33605be3d5e7d4528e14503d09779559278e6",
+      "description_hash": "sha256:df7167f221f7ff1056eb66ef7840ab779bab2fe36704652c45f1569a56e046eb"
+    },
+    "java:com.example.onetoone.core.service.interfaces.VerificationTokens#getUserVerificationToken(String)": {
+      "code_hash": "sha256:7ecdec9c4da7e6d3fe53bfb1479ae2c17c3ce0319a64d493dd90566fbc681e1e",
+      "description_hash": "sha256:a054c2770b9d67dbf95276eb258a0db2ea72b62c070785709e54834c0f0b5427"
+    },
+    "java:com.example.onetoone.core.service.interfaces.VerificationTokens#save(VerificationToken)": {
+      "code_hash": "sha256:07bc77bed6b0d99ead25771d24264fd46fcbce1e40720f00a1d6f588e021549f",
+      "description_hash": "sha256:661905d8eeb92ac8c3db0a7f7df1cff51d77ddf58edbd56f403175c9f0a71761"
+    },
+    "java:com.example.onetoone.core.statistics.UserTechnologyStatisticMapper#toFullUserStatisticsResult(UserTechnologyStatistics)": {
+      "code_hash": "sha256:5f25bc6995d689e6ac63cb2e8d3cd607f7cdddcdf0f14f31a909014a7eaf0505",
+      "description_hash": "sha256:403f99968b759fe1b70079eb3109398078db39c04071fb854cdb1a38e9e5e573"
+    },
+    "java:com.example.onetoone.core.statistics.UserTechnologyStatisticMapper#toResult(UserTechnologyStatistics)": {
+      "code_hash": "sha256:d978c958c78c76486e937e9e2185bfc180e35b4348c21f60693ac2704b85c517",
+      "description_hash": "sha256:7a0c79554ab8487b844448d429235583f8911ca1c5764ceb06f9141bfdf2622c"
+    },
+    "java:com.example.onetoone.core.statistics.UserTechnologyStatisticMapper#toTechnologyStatisticsResult(UserTechnologyStatistics)": {
+      "code_hash": "sha256:4c87cefe81ffbd5a7685b3565175268c4210aa4015816eeecbab24dfa272f9ab",
+      "description_hash": "sha256:f8063f64e49938b8b32e9838daca57da42f20a6bd0fb74a55dc353fb4d0dda3d"
+    },
+    "java:com.example.onetoone.core.statistics.UsersStatisticsMapper#toEntity(UsersStatisticsModel)": {
+      "code_hash": "sha256:88c388bdd0121e29d4beeca59b715e4504b2b3548f90b430aad51e6c158adee9",
+      "description_hash": "sha256:d747b0dcc4125d159fb4fe1a97a80b5026c96553d7f92548e28a62de1f97d2fb"
+    },
+    "java:com.example.onetoone.core.statistics.UsersStatisticsMapper#toModel(UserStatistics)": {
+      "code_hash": "sha256:b35c0029e9368a3c7c5b2af301d73db0eff9fd848f7cb63c7a038f57ac6698dc",
+      "description_hash": "sha256:cc88d31b0e4c39759f8b72b067ee96a0d7ce62d34993c6abcf2c5ba402ef91ae"
+    },
+    "java:com.example.onetoone.core.statistics.UsersStatisticsMapper#toResult(UserStatistics)": {
+      "code_hash": "sha256:5c2f643e6de94ff98053cac1368666c0301f8a897af7617853ca4b42959ef4f3",
+      "description_hash": "sha256:78af123795ced24bb1db9118b1a543a29d49f2c507551205b0770072f0be5a17"
+    },
+    "java:com.example.onetoone.core.statistics.entity.UserStatistics#incrementOneToOneCount()": {
+      "code_hash": "sha256:5929473d80a653d1d443b8a3c5aebab1486fc0ef90aaee4478904346583ef61c",
+      "description_hash": "sha256:a7065a06e58503a727f434910a54ee7c9b199577e06251a26d4c6a836d14a6ba"
+    },
+    "java:com.example.onetoone.core.statistics.entity.UserStatistics#incrementTotalQuestionCount(Integer)": {
+      "code_hash": "sha256:3cb63d4a634941af11917cfdc2815ced4261b55267fb93d2990ec067ca523776",
+      "description_hash": "sha256:1897d94d27ed0d161cd4bbff56e05dd6c191634e1cb1f7b263f07b29fb5af7da"
+    },
+    "java:com.example.onetoone.core.statistics.entity.UserStatistics#plusTotalPoint(Integer)": {
+      "code_hash": "sha256:531da0d9297cc6ddcd38f0001b979b0ec3dc4bb1e30b35813308f848f077601f",
+      "description_hash": "sha256:9a5037e4605aa8ad499e737ce0c18ecadaa6d184277f4aa09d81b96c48d491d4"
+    },
+    "java:com.example.onetoone.core.statistics.entity.UserTechnologyStatistics#incrementQuestionCount()": {
+      "code_hash": "sha256:17172bee5f72ea7c83ec4f4dc8c5d31e4e369b96210b384aca6c94d0bfdff79c",
+      "description_hash": "sha256:42742b91f67a525c6600ddfbbd207ebcc537cac77420141c838078c445b11ef6"
+    },
+    "java:com.example.onetoone.core.statistics.entity.UserTechnologyStatistics#plusTotalPoint(Integer)": {
+      "code_hash": "sha256:04047d92137530f2ed5e7c7bb5a3e3d87f165ff67a78607ac9b87a7893d38420",
+      "description_hash": "sha256:3ec4daad361a3df065c330945d1e28c5d26af6213202eeb5076dfb621e5fd2e3"
+    },
+    "java:com.example.onetoone.core.statistics.interactor.GetAllFilteredAndSortedUserStatisticsInteractor#execute(GetFilteredAndSortedUserStatisticsListCommand)": {
+      "code_hash": "sha256:2be444c500bea702de6bb8bc1d398eca8a5e7ead11c6c7dcb9bccbad48c04f31",
+      "description_hash": "sha256:48ada5a2f27ddad0f47ed94774c9207f636f66b531816c26461a49d10bd0a3e9"
+    },
+    "java:com.example.onetoone.core.statistics.interactor.GetFilteredAndSortedUserTechnologyStatisticsInteractor#execute(GetFilteredAndSortedUserTechnologyStatisticsListCommand)": {
+      "code_hash": "sha256:f5f7216b19ac73316bd5c962bea10404e83be0372f5f5fdb846451ad0c98fb2b",
+      "description_hash": "sha256:f0bb9dff6d36eb78ebcd294e45c36abd080f1b7d3c3ca29290e2dad1eb75bcfe"
+    },
+    "java:com.example.onetoone.core.statistics.interactor.GetFullUsersStatisticsInteractor#execute(GetFullUserStatisticsCommand)": {
+      "code_hash": "sha256:4b75aa74e395d5aa1210d97ac8fef093469abac4bb6bd78fd40f6fd7761dcbf2",
+      "description_hash": "sha256:f63b634533e01ef1b2dadb472c80e3302a84221efffeb9a668857e03a50636b7"
+    },
+    "java:com.example.onetoone.core.statistics.interactor.GetUserTechnologyStatisticsInteractor#execute(GetUserTechnologyStatisticsCommand)": {
+      "code_hash": "sha256:fd0735e9996e0d86ebfc51697ee802f7aeddb8c9c1a9cde5d4bc0c4789f2891b",
+      "description_hash": "sha256:bd3d59fc595925e63d71161cac5edad45f76965c76246b5e5b55fd03288e11b8"
+    },
+    "java:com.example.onetoone.core.statistics.interactor.GetUsersStatisticsInterator#execute(GetUserStatisticsCommand)": {
+      "code_hash": "sha256:43bf17a2838692b81af739adc518be5f665f9d626da9ca1bdef245cebdf21051",
+      "description_hash": "sha256:a2741eda3bea87f707988f8e0034e591a95af550ba3f9545182f237ab0275623"
+    },
+    "java:com.example.onetoone.core.technology.TechnologyMapper#toEntity(AddTechnologyCommand)": {
+      "code_hash": "sha256:67f1c9c5b4c0758c8796852da0e34559150ac3cac66b6b86e3229f8a63448570",
+      "description_hash": "sha256:282934c1757c5535eea3ef41bf396547624bb1d3fae62374be4d6397fabdc345"
+    },
+    "java:com.example.onetoone.core.technology.TechnologyMapper#toResult(Technology)": {
+      "code_hash": "sha256:ba27d2ebfe4e9520951e9f70aeb0c4a2949620a125e7c8270f209cb6a99c0050",
+      "description_hash": "sha256:95fd6dbe76341bcd1eff238802c435bf7c7978e48480fdaa83a4f630f041511c"
+    },
+    "java:com.example.onetoone.core.technology.interactors.AddTechnologyInteractor#execute(AddTechnologyCommand)": {
+      "code_hash": "sha256:8d5f47c61fec113e5bb414f15ae74f8f9c30bb5b7410a4c0304b4e615839ad1f",
+      "description_hash": "sha256:44e09014493863203766a37b3997bd718d28aa8fb0b3219782141d9ca979dd71"
+    },
+    "java:com.example.onetoone.core.technology.interactors.GetTechnologyInteractor#execute(GetTechnologyCommand)": {
+      "code_hash": "sha256:8690055fd6de02afa2b0a7d1c9e3ab419405bddec499381c358c9fcb7706d48f",
+      "description_hash": "sha256:2765f9590d8fa45753e87fc5175a477c92723626a62c21138f6e11358a7c00e3"
+    },
+    "java:com.example.onetoone.core.technology.interactors.GetTechnologyListInteractor#execute(GetFilteredAndSortedTechnologyListCommand)": {
+      "code_hash": "sha256:e022c26dc0a02d41cb1cf8099450247895834cf42a81a90e02d6798652855ced",
+      "description_hash": "sha256:9f0dafb2c88da8b5dcdb616ada5b1c3d6ebb8b2aceffafc053c822659eaf0081"
+    },
+    "java:com.example.onetoone.core.user.UserMapper#toEntity(CreateUserCommand)": {
+      "code_hash": "sha256:7a9057b650c277a21ce077b6c4175642c0a5d37db79b734ff074dadc3a56eb37",
+      "description_hash": "sha256:36930abc7f0cb1df8bca2ae60173d1baba8dd37afe5a1f6b814c74d50d60d2bd"
+    },
+    "java:com.example.onetoone.core.user.UserMapper#toEntity(PreRegistrationUserCommand)": {
+      "code_hash": "sha256:4ff293dc47f5283cd3d3ecab5ea762f234c1f63635b99e713f78673f5b0403cd",
+      "description_hash": "sha256:b36ab2c9cc60410037ad0fa1b872d4a8acd1dcc6f09a4e55e37525b8e41bf8d8"
+    },
+    "java:com.example.onetoone.core.user.UserMapper#toEntity(UserRegistrationCommand)": {
+      "code_hash": "sha256:0178b720daf7dd29f5a144598ce87aa21cf02f2743829a5485aef1de8bc581a4",
+      "description_hash": "sha256:7175d3eaca63350376e9206a37ada9cfd69abfe9da6e2659ddf95232a5c176ca"
+    },
+    "java:com.example.onetoone.core.user.UserMapper#toPreRegistrationUserResult(User)": {
+      "code_hash": "sha256:b027a3f4ec6f248662ca734ded65468aed96358d2b0176d7c1af13d1d3597ea4",
+      "description_hash": "sha256:b42c7f128a037f52e2d57aa06adc6a49e30a55d4c0d94b90e5d15af46f304271"
+    },
+    "java:com.example.onetoone.core.user.UserMapper#toResult(User)": {
+      "code_hash": "sha256:8907be8815d6bab411e9ade67194db90a0e3439dc16be3bc9247d7c0e8d8a5ad",
+      "description_hash": "sha256:8d8698366a723b904851b8934d9237dea5551ac87c5fc2f74e3ec9fadd7fbf06"
+    },
+    "java:com.example.onetoone.core.user.UserMapper#toUserRegistrationResult(User)": {
+      "code_hash": "sha256:f7bcc88007fba07b39f3201576b407168ce312bb3755f407c044328c6bf71172",
+      "description_hash": "sha256:d63cfa56db3127592bd85d2c50e99b276cdea7ac3d1b3f5e266294d73b2e8e70"
+    },
+    "java:com.example.onetoone.core.user.UserPermissionsMapper#toModel(List<UserPermission>)": {
+      "code_hash": "sha256:38fe3cce3994ccb9812bd09191b015dc552ff4f813cb5baa28fbd59463e3c290",
+      "description_hash": "sha256:b00c99b9229cfa6ba5ee071e81a31d1b7cd0d7758263c7fbb158d4b198f23ebb"
+    },
+    "java:com.example.onetoone.core.user.UserPermissionsMapper#toModel(Set<UserPermission>)": {
+      "code_hash": "sha256:a61a2c4ab6bfe9f869fffb74c9026fd54201441a61d0578d8ce0d816f4279b03",
+      "description_hash": "sha256:b92cd2710614727b6f854e67feea921d13dfe2c5a1b8ea0979705f11742ee629"
+    },
+    "java:com.example.onetoone.core.user.UserPermissionsMapper#toModel(UserPermission)": {
+      "code_hash": "sha256:e7bd10194f64c656049c0ebf896dd1c9e32b257f233381d3dfc84d2996d13958",
+      "description_hash": "sha256:2fc79e185f336482d011243bd7cfd5653f2c8c5b887ab6fcb49cf2f81fbd92dd"
+    },
+    "java:com.example.onetoone.core.user.UserRoleMapper#getPermissions(String)": {
+      "code_hash": "sha256:a31a3c6ef4cb17d967d8283f81d6a1e904576138bc6f8485aca1f500df8e0c0f",
+      "description_hash": "sha256:3ee4cc0403190c39206b0b4b070d517c220445bd8f5b443f483e1db29ae26ba3"
+    },
+    "java:com.example.onetoone.core.user.UserRoleMapper#toModel(UserRole)": {
+      "code_hash": "sha256:ff540cf35f32f60b075efeaee5d474ea2593a1773f4df97c60feb8401f0db98f",
+      "description_hash": "sha256:47f63f220f53d64e6e1ddc1730faed46a1cd5018ceb80989a4208d9191aecd56"
+    },
+    "java:com.example.onetoone.core.user.entities.VerificationToken#setExpirationDate(Long)": {
+      "code_hash": "sha256:343863a4fea64dfb3188222aaaa700b23d15386950c585af223a107cb23ee006",
+      "description_hash": "sha256:62683c3c00a0509a61353273941343ae4995aa76446d21fd575b0cb1e44e14b8"
+    },
+    "java:com.example.onetoone.core.user.interactors.CreateUserInteractor#execute(CreateUserCommand)": {
+      "code_hash": "sha256:c35f473a9e180fffcecccf0ce2ad24e78ced3a44219c76c8fbc69bbf6e3e255a",
+      "description_hash": "sha256:19efb17abbf1b55c0d9f608a2182db96fee951c42144e9800654bff6cebe9da3"
+    },
+    "java:com.example.onetoone.core.user.interactors.GetUserInteractor#execute(GetUserCommand)": {
+      "code_hash": "sha256:9dc185cea612dad3fe6b4d285699c01fae93e935501c6a4bfd2b2799fe91dd20",
+      "description_hash": "sha256:0caf90d1dedc2bc06a71d988574eca2081bfa390d42648d55bc531de5010a363"
+    },
+    "java:com.example.onetoone.core.user.interactors.GetUserPermissionsByCodeInteractor#execute(GetUserPermissionByCodeCommand)": {
+      "code_hash": "sha256:46c9e3435b82b917ce04940504e412dd063b52d1b392c63618861c395bc76cfa",
+      "description_hash": "sha256:b69bbf41c3d99c62eeb4b0a73753b824775a0f04f9cc20d2395a1075b218bd8a"
+    },
+    "java:com.example.onetoone.core.user.interactors.GetUserPermissionsListInteractor#execute(GetFilteredAndSortedUserPermissionsListCommand)": {
+      "code_hash": "sha256:a578b9ea32dfbe9aa42798572ca02661a0936ca576aa7623b64ff9bd299fda0d",
+      "description_hash": "sha256:643cb946d5c3c9141b217512dd231f97b0287bd10d6e8b900236cb692e873f71"
+    },
+    "java:com.example.onetoone.core.user.interactors.GetUserRoleByCodeInteractor#execute(GetUserRoleByCodeCommand)": {
+      "code_hash": "sha256:d0939db8b307cf92c29c82b39a847fb0f396142257739c4cf0ca3c1879184f35",
+      "description_hash": "sha256:c46894f7189b270dbdb980402b272e004d62d1b5152a6f36226b28ff457adf51"
+    },
+    "java:com.example.onetoone.core.user.interactors.GetUserRoleListInteractor#execute(GetFilteredAndSortedUserRolesListCommand)": {
+      "code_hash": "sha256:008f1aabb1d10f39fcd1e248468e7dc92982599c5477200dcd66b83744bc08b3",
+      "description_hash": "sha256:6db3b1737d0b6eb55e32f8f9c7e752f7edafb65b408480bb11d40157011f6b35"
+    },
+    "java:com.example.onetoone.core.user.interactors.PreRegistrationUserInteractor#execute(PreRegistrationUserCommand)": {
+      "code_hash": "sha256:1b42ac049ad45d247038c08d152b6c16120ba39d7610be2a3df1521993537545",
+      "description_hash": "sha256:fb25a7fec51bc80035c2925dcee16881ecf0238e657f7b83bcd91138f075aa51"
+    },
+    "java:com.example.onetoone.core.user.interactors.PreRegistrationUserInteractor#getTemporaryPassword()": {
+      "code_hash": "sha256:70c9f78534f38db720973e8f91deef8e9c40fdc74c41326df212d2f5c7c410be",
+      "description_hash": "sha256:3099286fa53147345f177eaef81b2bb60478e4f47e599074d6eea0cb1cfd8e19"
+    },
+    "java:com.example.onetoone.core.user.interactors.UserRegistrationInteractor#execute(UserRegistrationCommand)": {
+      "code_hash": "sha256:6036a90d0f61e64ecd1066fd0635375523d6f3fe17ddc7403d40383998a135bd",
+      "description_hash": "sha256:c5f4f9cdace35954e05cb6064bcfdc0f69c35639545f60b7c5cab0314de2219c"
+    }
+  }
+}
